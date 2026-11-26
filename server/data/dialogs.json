@@ -43,15 +43,15 @@
           "speechBubbles": [
             {
               "hostId": "ambassador",
-              "text": "In dieser Stadt entstehen Regeln nicht hinter verschlossenen Türen – sie entstehen im Gespräch."
+              "text": "In dieser Stadt entstehen Regeln nicht hinter verschlossenen Türen. Sie entstehen im Gespräch."
             },
             {
               "hostId": "ambassador",
-              "text": "Neue Vorschläge werden veröffentlicht. Bürger und Bürgerinnen kommentieren. Ideen werden diskutiert, verändert, manchmal verworfen."
+              "text": "Neue Vorschläge werden veröffentlicht, alle Bürger und Bürgerinnen können kommentieren. \n\nIdeen werden diskutiert, verändert oder wieder gestrichen."
             },
             {
               "hostId": "ambassador",
-              "text": "Der Mittelpunkt dieser Debatten ist TikTalk.\n\nEine Plattform, auf der aus Vorschlägen Trends werden können – und aus Trends mitunter offizielle Entscheidungen."
+              "text": "Diskutiert wird vor allem auf TikTalk.\n\nEine Plattform, auf der aus Vorschlägen Trends werden können... und aus Trends oft offizielle Entscheidungen."
             }
           ],
           "options": [
@@ -62,7 +62,7 @@
             },
             {
               "id": "tiktalk_ernst",
-              "label": "TikTalk – dein Ernst?",
+              "label": "TikTalk?! Dein Ernst?!",
               "nextStep": 2
             }
           ]
@@ -73,11 +73,11 @@
           "speechBubbles": [
             {
               "hostId": "ambassador",
-              "text": "Lange Zeit galt TikTalk als durchaus lebhaft, aber produktiv.\n\nMan wusste: Es wird diskutiert, es wird kommentiert – und irgendwann kehrt wieder Ordnung ein."
+              "text": "Lange lief das ganz gut: viel Hin und Her, aber am Ende meistens ein Ergebnis."
             },
             {
               "hostId": "ambassador",
-              "text": "Doch in den letzten Monaten hat sich etwas verschoben.\n\nBestimmte Diskussionen werden unnötig kompliziert.\n\nManche Beiträge sind schwer zu verstehen.\n\nUnd manchmal läuft eine Diskussion einfach weiter – und am Ende ist längst unklar, worum es eigentlich geht."
+              "text": "Doch seit ein paar Monaten ist etwas anders.\n\nBestimmte Diskussionen werden unnötig kompliziert.\n\nEinige Beiträge verbreiten sich, obwohl unklar ist, worum es eigentlich geht.\n\nUnd manchmal besteht ein Beitrag nur noch aus einem riesigen Textblock ohne Punkt und Komma."
             }
           ],
           "options": [
@@ -94,7 +94,7 @@
           "speechBubbles": [
             {
               "hostId": "ambassador",
-              "text": "Im Media Lab von Regelreich spricht man inzwischen von drei besonders aktiven Profilen.\n\nSie treten unter Pseudonymen auf.\n\nSie behaupten, sie würden Debatten nur ‚ein bisschen ordnen‘.\n\nIntern werden sie ‘Die notorischen Drei’ genannt."
+              "text": "Im Media Lab von Regelreich spricht man inzwischen von drei besonders aktiven Profilen.\n\nSie posten unter falschen Namen.\n\nSie behaupten, sie würden Diskussionen nur ‚beschleunigen‘."
             }
           ],
           "options": [
@@ -111,7 +111,7 @@
           "speechBubbles": [
             {
               "hostId": "ambassador",
-              "text": "Conni Plex. Konsti Los. Lee Ott.\n\nSie arbeiten verdeckt – und sie haben ein bemerkenswertes Talent."
+              "text": "Conni Plex. Konsti Tekst. Lee Ott.\n\nSie arbeiten verdeckt. Und sie haben ein ziemlich fieses Talent."
             }
           ],
           "options": [
@@ -128,11 +128,11 @@
           "speechBubbles": [
             {
               "hostId": "ambassador",
-              "text": "Diskussionen in einen Irrgarten zu verwandeln.\n\nMal länger, mal verwinkelter – und selten hilfreich."
+              "text": "Diskussionen in einen Irrgarten zu verwandeln: Wie ein Navi, das keinen Empfang hat."
             },
             {
               "hostId": "ambassador",
-              "text": "Du bist hier, um bei einem Sommerpraktikum im Media Lab bei der Aufklärung zu helfen.\n\nDeine Aufgabe: Herausfinden, wie sie das tun.\n\nDamit Diskussionen hier nicht jedes Mal in Chaos enden."
+              "text": "Du bist hier, um ein Sommerpraktikum im Media Lab zu machen und hilfst uns, die drei zu durchschauen.\n\nDamit Diskussionen hier nicht jedes Mal in Chaos enden."
             }
           ],
           "options": [
@@ -159,7 +159,7 @@
             },
             {
               "hostId": "ambassador",
-              "text": "Keine Sorge.\n\nSie wissen nur, dass jemand kommt – nicht, wer.",
+              "text": "Keine Sorge.\n\nPraktikum heißt: Für die bist du noch komplett unter dem Radar.",
               "showOnOptionId": "hoffe_unbekannt"
             }
           ],
@@ -182,15 +182,15 @@
           "speechBubbles": [
             {
               "hostId": "uwe",
-              "text": "Ah. Du musst fürs Sommerpraktikum hier sein.\n\nIch bin Uwe-R. Blick. Ich beobachte, was zwischen den Zeilen passiert."
+              "text": "Ah. Du musst fürs Sommerpraktikum hier sein.\n\nIch bin Uwe-R. Sicht. Ich beobachte, was zwischen den Zeilen passiert."
             },
             {
               "hostId": "clara",
-              "text": "Und ich bin Klara Blick. Ich sortiere, was davon übrig bleibt, wenn der Nebel weg ist."
+              "text": "Und ich bin Klara Blick. Ich prüfe, was davon am Ende wirklich stimmt."
             },
             {
               "hostId": "clara",
-              "text": "Wir haben schon auf Verstärkung gehofft – TikTalk produziert schneller Debatten, als wir Kaffee kochen können."
+              "text": "Wir haben schon auf Verstärkung gehofft! \n\nTikTalk produziert schneller Debatten, als wir Kaffee kochen können."
             }
           ],
           "options": [
@@ -212,22 +212,22 @@
           "speechBubbles": [
             {
               "hostId": "uwe",
-              "text": "Arbeit ja. Panik nein.",
+              "text": "Arbeit ja. Aber keine Sorge: Wir haben ein System.",
               "showOnOptionId": "workload"
             },
             {
               "hostId": "clara",
-              "text": "Wir analysieren Debatten. Und Debatten lassen sich sortieren.",
+              "text": "Und mit System lässt sich selbst das größte Kommentar-Chaos sortieren.",
               "showOnOptionId": "workload"
             },
             {
               "hostId": "uwe",
-              "text": "Der Kaffee ist solide.",
+              "text": "Der Kaffee? Glatte 10 von 10.",
               "showOnOptionId": "coffee"
             },
             {
               "hostId": "clara",
-              "text": "Aber spannender sind die Debatten.",
+              "text": "Die Diskussionen auf TikTalk dagegen? Gerade eher 5 von 10. Deshalb sind wir hier.",
               "showOnOptionId": "coffee"
             }
           ],
@@ -249,15 +249,15 @@
             },
             {
               "hostId": "clara",
-              "text": "Uns interessiert weniger das WAS – sondern das WIE."
+              "text": "Uns interessiert weniger das WAS, sondern das WIE."
             },
             {
               "hostId": "uwe",
-              "text": "In den letzten Monaten sind uns drei Profile besonders aufgefallen: Conni Plex. Konsti Los. Lee Ott."
+              "text": "In den letzten Monaten sind uns drei Profile besonders aufgefallen: Conni Plex. Konsti Tekst. Lee Ott."
             },
             {
               "hostId": "clara",
-              "text": "Intern nennen wir sie die notorischen Drei."
+              "text": "Intern nennen wir sie nur: das Chaos-Trio."
             }
           ],
           "options": [
@@ -274,7 +274,7 @@
           "speechBubbles": [
             {
               "hostId": "uwe",
-              "text": "Fanclub eher nicht.\n\nAber sie haben eines gemeinsam: Sie wissen genau, wie man Debatten kompliziert macht."
+              "text": "Fanclub eher nicht.\n\nAber sie haben eines gemeinsam: Sie wissen genau, wie man Diskussionen unnötig kompliziert macht."
             },
             {
               "hostId": "clara",
@@ -305,17 +305,17 @@
             },
             {
               "hostId": "clara",
-              "text": "Aber ja. Du wirst ihre Muster analysierengenauer unter die Lupe nehmen.",
+              "text": "Aber ja. Du wirst ihre Tricks genauer unter die Lupe nehmen.",
               "showOnOptionId": "solve_cases"
             },
             {
               "hostId": "uwe",
-              "text": "Ja – du wirst ihre Muster genauer unter die Lupe nehmen.",
+              "text": "Ja, du wirst ihre Tricks genauer unter die Lupe nehmen.",
               "showOnOptionId": "detective_work"
             },
             {
               "hostId": "clara",
-              "text": "Mit weniger Trenchcoat. Aber mit genauso viel Blick fürs Detail.",
+              "text": "Mit weniger Verfolgungsjagden. Aber mit genauso viel Blick fürs Detail.",
               "showOnOptionId": "detective_work"
             }
           ],
@@ -342,10 +342,6 @@
             {
               "hostId": "uwe",
               "text": "Vom Praktikum zum Profi."
-            },
-            {
-              "hostId": "clara",
-              "text": "Und am Ende ganz nach oben."
             }
           ],
           "options": [
@@ -367,23 +363,11 @@
           "speechBubbles": [
             {
               "hostId": "uwe",
-              "text": "So ist der Plan.",
-              "showOnOptionId": "real_progress"
+              "text": "So ist der Plan."
             },
             {
               "hostId": "clara",
-              "text": "Kompetenz hat hier eine eigene Etagenstruktur.",
-              "showOnOptionId": "real_progress"
-            },
-            {
-              "hostId": "uwe",
-              "text": "So ist der Plan.",
-              "showOnOptionId": "to_corner_office"
-            },
-            {
-              "hostId": "clara",
-              "text": "Kompetenz hat hier eine eigene Etagenstruktur.",
-              "showOnOptionId": "to_corner_office"
+              "text": "Bei uns gilt: Je mehr du draufhast, desto höher sitzt du."
             }
           ],
           "options": [
@@ -453,7 +437,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Willkommen im Keller.\n\nHier beginnt jede gute Analyse – zwischen Staub, alten Protokollen und überraschend viel Kaffee."
+              "text": "Willkommen im Keller.\n\nHier beginnt jede gute Analyse: zwischen schwachem Licht, Staub und alten Protokollen."
             }
           ],
           "options": [
@@ -480,11 +464,11 @@
             },
             {
               "hostId": "conni",
-              "text": "Die Stadt hat heute eine neue Taubenstatistik veröffentlicht.\n\nIm Rahmen einer informellen Beobachtungssituation wurde mir berichtet, dass sich im unmittelbaren Balkonumfeld kurzfristig drei Tauben positioniert hatten, wobei derzeit nicht eindeutig geklärt werden kann, inwiefern diese Einzelbeobachtung als belastbare Grundlage für eine Einschätzung des allgemeinen Taubenaufkommens im urbanen Raum unter Berücksichtigung kurzfristiger Beobachtungsparameter herangezogen werden kann."
+              "text": "Die Stadt testet eine neue Anzeige für öffentliche Uhren.\n\nMir wurde zugetragen, dass die Anzeige am Bahnhof gestern kurzzeitig eine Unterbrechung aufwies, deren Ursache bislang nicht abschließend geklärt werden konnte und deren Bedeutung für die Gesamtfunktion der Zeitanzeige noch zu bewerten wäre."
             },
             {
               "hostId": "selected",
-              "text": "Ein kurzer Hinweis – aber formuliert, als wäre es eine wissenschaftliche Analyse."
+              "text": "Eine Uhr bleibt kurz stehen, und schon wird daraus ein Satz mit drei Nebensätzen."
             }
           ],
           "options": [
@@ -501,11 +485,11 @@
           "speechBubbles": [
             {
               "hostId": "conni",
-              "text": "Die Stadt testet eine neue Anzeige für öffentliche Uhren.\n\nMir wurde zugetragen, dass die Anzeige am Bahnhof gestern kurzzeitig eine Unterbrechung aufwies, deren Ursache bislang nicht eindeutig geklärt werden konnte und die möglicherweise im Zusammenhang mit temporären Abweichungen im Anzeigeverhalten steht, wobei sich daraus derzeit keine eindeutigen Rückschlüsse auf die generelle Funktionsstabilität öffentlicher Anzeigesysteme ziehen lassen."
+              "text": "Der Schulbus hat ab sofort eine neue, lautere Hupe.\n\nIm Kontext der akustischen Neukonfiguration wurde bei meinem kleinen Bruder eine Schreckreaktion beobachtet, in deren Folge es zu einem unbeabsichtigten Bodenkontakt seines Pausenbrots kam. Eine abschließende Bewertung der Gesamtsituation steht noch aus."
             },
             {
               "hostId": "selected",
-              "text": "Eine kurze Störung – und schon wird daraus ein Satz mit drei Nebensätzen."
+              "text": "Eine neue Hupe… mehr ist nicht passiert. \n\nAber mit den ganzen Fachwörtern fühlt es sich an wie ein Forschungsbericht."
             }
           ],
           "options": [
@@ -522,17 +506,17 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "In Regelreich wird aktuell diskutiert, ob bei öffentlichen Veranstaltungen nur noch Regenschirme in „Einheitsgrau“ erlaubt sein sollen. Ziel ist eine „optische Harmonie bei Niederschlag“."
+              "text": "Das Stadtkino führt neue Popcorn-Becher ein: rund statt eckig. Ziel ist ein ‚angenehmeres Kinoerlebnis für alle‘."
             },
             {
               "hostId": "selected",
-              "text": "Conni Plex formuliert gern unnötig kompliziert. Markiere alle Textstellen, die in Connis Stil einen Beitrag schwer verständlich machen (z. B. Fachwörter, lange Schachtelsätze, unnötige Nebenbemerkungen)."
+              "text": "Conni Plex macht aus Nachrichten gern Fachchinesisch. Gern auch mit ein paar Nebensätzen obendrauf. \n\nMarkiere alle drei Stellen, an denen Conni aus Popcorn eine Doktorarbeit macht."
             }
           ],
           "options": [
             {
               "id": "submit_confident",
-              "label": "Komplexitäts-Level: hoch."
+              "label": "Komplexitäts-Level: Hoch."
             },
             {
               "id": "submit_unsure",
@@ -544,38 +528,26 @@
             "sentences": [
               {
                 "id": "s1",
-                "text": "Die Stadt beabsichtigt, bei öffentlichen Veranstaltungen"
+                "text": "Seit Montag sind die alten Becher Geschichte,"
               },
               {
                 "id": "s2",
-                "text": "eine Vereinheitlichung der Regenschirmfarbgebung (‚Einheitsgrau‘) zu prüfen."
+                "text": "die, wie aus gut informierten Kreisen verlautet, in allen Sälen gleichzeitig durch Exemplare ersetzt wurden, deren Form nunmehr rund ist."
               },
               {
                 "id": "s3",
-                "text": "Gestern war eine ältere Dame"
+                "text": "Begründung der Kinoleitung: Die neuen sollen leiser knistern."
               },
               {
                 "id": "s4",
-                "text": "im Zuge eines Niederschlagsereignisses betroffen,"
+                "text": "Die neue Behältnisgeometrie wurde jedoch top-down implementiert, ohne dass die Stakeholder partizipativ eingebunden wurden."
               },
               {
                 "id": "s5",
-                "text": "weil ihr bisheriger Schirm"
-              },
-              {
-                "id": "s6",
-                "text": "nach derzeitigem Diskussionsstand perspektivisch nicht mehr der städtischen Rechtssprechung genügen würde."
-              },
-              {
-                "id": "s7",
-                "text": "Der Vorschlag soll nächste Woche zur Abstimmung gestellt werden."
+                "text": "Spillover-Effekte auf weitere gesellschaftlich-relevante Bereiche sind nicht auszuschließen."
               }
             ],
-            "correctSentenceIds": [
-              "s2",
-              "s4",
-              "s6"
-            ],
+            "correctSentenceIds": ["s2", "s4", "s5"],
             "success": {
               "id": "rightA",
               "nextStep": 32
@@ -585,6 +557,7 @@
               "branchIds": [
                 "wrongOnlyEscalation",
                 "wrongOnlyOutrage",
+                "wrongOnlyJargon",
                 "wrongTwoCorrect",
                 "wrongOvermarked",
                 "wrongOnlyFalse"
@@ -599,22 +572,21 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Dann legen wir jetzt noch eine Schippe drauf.",
-              "showOnOptionId": "continue_to_activity2"
+              "text": "Okay, nächstes Level."
             },
             {
               "hostId": "selected",
-              "text": "Die Stadt erwägt, die Wartebereiche im Hauptbahnhof künftig mit einem festgelegten Farbverlauf zu gestalten, um eine ‚emotionale Aufenthaltskurve‘ beim Warten auf Züge zu unterstützen."
+              "text": "Die Bahn testet an mehreren Bahnhöfen eine neue Idee: Bei Verspätungen läuft über die Lautsprecher Vogelgezwitscher. Das soll Wartende beruhigen."
             },
             {
               "hostId": "selected",
-              "text": "Welche Version würde Conni Plex am ehesten posten, um denselben Inhalt möglichst kompliziert auszudrücken?"
+              "text": "Welche Version würde Conni Plex am ehesten posten, um die Sache so richtig kompliziert zu machen?"
             }
           ],
           "options": [
             {
               "id": "submit_easy",
-              "label": "Das verklausuliert stilvoll."
+              "label": "Das verschachtelt stilvoll."
             },
             {
               "id": "submit_unsure2",
@@ -624,20 +596,20 @@
           "activityConfig": {
             "mode": "intensity-choice",
             "title": "Aktivität 2: Intensitätswahl",
-            "topic": "Thema: Farbverlauf in den Wartebereichen des Hauptbahnhofs",
+            "topic": "Thema: Vogelgezwitscher bei Verspätungen",
             "randomizeChoices": true,
             "choices": [
               {
                 "id": "a",
-                "text": "„Die Stadt plant einen einheitlichen Farbverlauf für Wartebereiche im Hauptbahnhof.”"
+                "text": "„An einigen Bahnhöfen läuft bei Verspätungen jetzt Vogelgezwitscher aus den Lautsprechern.”"
               },
               {
                 "id": "b",
-                "text": "„Im Zusammenhang mit der geplanten Gestaltung der Wartebereiche wird ein festgelegter Farbverlauf diskutiert.”"
+                "text": "„Im Zusammenhang mit Verspätungen wird an einigen Bahnhöfen Vogelgezwitscher eingesetzt.”"
               },
               {
                 "id": "c",
-                "text": "„Im Zuge der intendierten Optimierung der ‚emotionalen Aufenthaltskurve‘ soll ein standardisierter Farbverlauf implementiert werden, dessen Effekte auf das subjektive Wartenerleben noch zu evaluieren wären.”"
+                "text": "„Im Zuge einer Optimierung des subjektiven Warteerlebens bei Verspätungen erfolgt eine akustische Intervention in Form von Vogelgezwitscher, deren Wirksamkeit noch zu evaluieren wäre.”"
               }
             ],
             "correctChoiceId": "c",
@@ -647,10 +619,7 @@
             },
             "failure": {
               "id": "wrongB",
-              "branchIds": [
-                "wrongBMedium",
-                "wrongBLow"
-              ],
+              "branchIds": ["wrongBMedium", "wrongBLow"],
               "nextStep": 41
             }
           }
@@ -665,7 +634,7 @@
             },
             {
               "hostId": "selected",
-              "text": "Sie verschachtelt. Sie verkompliziert. Und sie verpackt einfache Punkte in schwere Sprache."
+              "text": "Sie verschachtelt. Sie dreht die Fachsprache auf volle Lautstärke. Und wenn das nicht reicht, hängt sie noch ein paar Nebensätze dran."
             }
           ],
           "options": [
@@ -682,12 +651,12 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Gemütlich trifft es.\n\nDie wirklich chaotischen Diskussionen entstehen meist weiter oben.",
+              "text": "Gemütlich trifft es.\n\nDie wirklich ungemütlichen Diskussionen entstehen erst in den oberen Stockwerken.",
               "showOnOptionId": "cozy"
             },
             {
               "hostId": "selected",
-              "text": "Magie wäre übertrieben.\n\nSagen wir: Hier sortieren wir, was oben chaotisch wirkt.",
+              "text": "Genau: Hier entzaubern wir schon einen Teil des Chaos der oberen Stockwerke.",
               "showOnOptionId": "magic"
             }
           ],
@@ -716,7 +685,7 @@
             },
             {
               "hostId": "selected",
-              "text": "Wenn ein Beitrag plötzlich sehr kompliziert klingt, und man zweimal lesen muss, was eigentlich gemeint ist, ist Conni meist nicht weit."
+              "text": "Wenn ein Beitrag plötzlich sehr kompliziert klingt, und alle das Gefühl haben, dass sie ihn fünf Mal lesen müssen, ist Conni meist nicht weit."
             }
           ],
           "options": [
@@ -738,17 +707,17 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Sagen wir: Sie hat ein gutes Gespür dafür, wie man einfache Dinge möglichst komplex klingen lässt.",
+              "text": "Richtig! \n\nSie weiß genau, wie man einfache Dinge kompliziert klingen lässt: Fachwörter, Schachtelsätze, Umwege.",
               "showOnOptionId": "drama"
             },
             {
               "hostId": "selected",
-              "text": "Gut erkannt!\n\nSie hat ein gutes Gespür dafür, wie man einfache Dinge möglichst komplex klingen lässt.",
+              "text": "Gut erkannt!\n\nSie weiß genau, wie man einfache Dinge kompliziert klingen lässt: Fachwörter, Schachtelsätze, Umwege.",
               "showOnOptionId": "name_reason"
             },
             {
               "hostId": "selected",
-              "text": "Conni braucht nur einen einfachen Gedanken – den Rest erledigt ihre Formulierung meist von selbst."
+              "text": "Conni verknotet nur einen kleinen Satz. \n\nVerheddern tut sich dann die ganze Kommentarspalte."
             }
           ],
           "options": [
@@ -765,7 +734,28 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Indem sie einfache Aussagen in lange, verschachtelte Sätze verpackt – am besten mit ein paar Fachbegriffen extra.\n\nPlötzlich wirkt alles komplex, technisch und schwer zugänglich."
+              "text": "Sie verpackt Nachrichten so, dass man sie mehrmals lesen muss: lange Sätze, viele Fachwörter.\nDer eigentliche Punkt? Irgendwo versteckt."
+            }
+          ],
+          "options": [
+            {
+              "id": "is_that_all",
+              "label": "Ist das alles?",
+              "nextStep": 14
+            }
+          ]
+        },
+        {
+          "stepIndex": 14,
+          "type": "intro",
+          "speechBubbles": [
+            {
+              "hostId": "selected",
+              "text": "Wenn das noch nicht reicht, packt sie noch ein paar Nebensätze obendrauf. ‚Im Rahmen einer ersten Einschätzung …‘ klingt viel wichtiger als ‚Ich glaube …‘."
+            },
+            {
+              "hostId": "selected",
+              "text": "Und schon wirkt eine Kleinigkeit wie ein wissenschaftliches Gutachten."
             },
             {
               "hostId": "selected",
@@ -786,7 +776,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Conni arbeitet immer ähnlich.\n\nViele Fachwörter. Viele Nebensätze.\n\nUnd am Ende merkt man: Es ging um etwas ziemlich Einfaches."
+              "text": "Conni arbeitet immer ähnlich. \n\nEine kleine Nachricht. Ganz viel Fachsprache. Und wenn nötig noch ein paar Nebensätze obendrauf."
             },
             {
               "hostId": "selected",
@@ -812,13 +802,18 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Eine schwere Formulierung hast du erkannt. Aber schau nochmal genauer hin: Wo wird die Sprache zusätzlich verkompliziert?",
+              "text": "Das Amtsdeutsch hast du erkannt. Aber schau nochmal genauer hin: Wo fängt das Fachgelaber eigentlich an?",
               "showOnOptionId": "wrongOnlyEscalation"
             },
             {
               "hostId": "selected",
-              "text": "Eine schwere Formulierung hast du erkannt. Aber schau nochmal genauer hin: Wo wird die Sprache zusätzlich verkompliziert?",
+              "text": "Guter Blick für den Schachtelsatz. Aber Conni hört selten bei einem Satz auf. Was macht sie danach daraus?",
               "showOnOptionId": "wrongOnlyOutrage"
+            },
+            {
+              "hostId": "selected",
+              "text": "Die Fachsprache hast du entdeckt. Aber wo hat sie damit angefangen?",
+              "showOnOptionId": "wrongOnlyJargon"
             },
             {
               "hostId": "selected",
@@ -827,19 +822,19 @@
             },
             {
               "hostId": "selected",
-              "text": "Hier bist du etwas voreilig mit dem Marker. Nicht jede Information ist schon kompliziert. Conni braucht erst unnötige Fachbegriffe.",
+              "text": "Hier warst du etwas zu schnell mit dem Markieren. Nicht jede Info ist gleich kompliziert. Achte darauf, wo es verschachtelt wird.",
               "showOnOptionId": "wrongOvermarked"
             },
             {
               "hostId": "selected",
-              "text": "Das wirkt erstaunlich klar – zu klar. Conni arbeitet selten ohne Umwege. Lies nochmal mit diesem Gedanken.",
+              "text": "Das wirkt erstaunlich klar… zu klar! Conni arbeitet selten ohne Umwege. Lies nochmal mit diesem Gedanken.",
               "showOnOptionId": "wrongOnlyFalse"
             }
           ],
           "options": [
             {
               "id": "retry",
-              "label": "Markierungen anpassen.",
+              "label": "Markierungen anpassen",
               "nextStep": 3
             }
           ]
@@ -850,7 +845,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Sehr gut! Der Inhalt ist eigentlich simpel – aber die Formulierung macht ihn unnötig schwer. Das ist Conni in Reinform!",
+              "text": "Sehr gut! Erst ein Schachtelsatz, dann Fachsprache, am Ende ein Satz wie aus dem Amtsblatt: Das ist Conni pur!",
               "showOnOptionId": "rightA"
             }
           ],
@@ -868,7 +863,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Das ist etwas umständlich, ja. Aber noch bleibt es verständlich. Conni würde daraus eine wissenschaftliche Abhandlung machen."
+              "text": "Das ist umständlich, ja. Aber man versteht es noch. Conni würde daraus gleich eine wissenschaftliche Abhandlung machen."
             }
           ],
           "options": [
@@ -885,7 +880,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Genau. Hier wird aus einem Farbverlauf plötzlich ein juristiches Gutachten. Das ist klassische Conni: aus simpel wird sperrig.",
+              "text": "Genau. Aus ein bisschen Gezwitscher wird plötzlich ein Gutachten. Klassische Conni: von Gezwitscher zu Fachchinesisch in einem Satz.",
               "showOnOptionId": "rightB"
             }
           ],
@@ -903,7 +898,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Sehr klar. Fast schon beneidenswert. Aber Conni dreht normalerweise noch etwas am Komplexitäts-Regler."
+              "text": "Sehr klar. Respekt. Aber Conni dreht normalerweise noch etwas am Komplexitäts-Regler."
             }
           ],
           "options": [
@@ -920,7 +915,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Fallakte 1 ist somit abgeschlossen."
+              "text": "Fallakte 1: abgeschlossen."
             },
             {
               "hostId": "selected",
@@ -935,7 +930,11 @@
             },
             {
               "hostId": "selected",
-              "text": "Damit steigst du eine Etage höher.\n\nIm Keller sammelt sich Staub.\nWeiter oben sammeln sich Meinungen."
+              "text": "Damit steigst du eine Etage höher."
+            },
+            {
+              "hostId": "selected",
+              "text": "Im Keller sammelt sich Staub.\nWeiter oben sammeln sich Meinungen."
             }
           ],
           "options": [
@@ -980,7 +979,7 @@
           "options": [
             {
               "id": "lively",
-              "label": "Klingt lebendig.",
+              "label": "Klingt aufregend.",
               "nextStep": 10
             },
             {
@@ -996,17 +995,17 @@
           "speechBubbles": [
             {
               "hostId": "konsti",
-              "text": "Man prüft gerade eine neue Regelung für Schulen. In den Klassen, die das schon machen, ist es längst Standard. Es wäre nur konsequent, das jetzt stadtweit einzuführen."
+              "text": "Man prüft gerade so eine neue Regelung für Hefte und Ordner. In den Klassen, die das schon haben, ist es längst Standard. Es wäre nur logisch, das jetzt stadtweit einzuführen."
             },
             {
               "hostId": "selected",
-              "text": "„Man“, „Eine neue Regelung“, „das“ – und schon fragt man sich: wer und was genau eigentlich?"
+              "text": "‚Eine neue Regelung‘? Spannend…\n\nAber: Was denn genau? Keine Erklärung, keine Details. \n\nFühlt sich aber trotzdem so an, als müsste man es wissen."
             }
           ],
           "options": [
             {
               "id": "next",
-              "label": "Hä?",
+              "label": "Sneaky.",
               "nextStep": 2
             }
           ]
@@ -1017,21 +1016,26 @@
           "speechBubbles": [
             {
               "hostId": "konsti",
-              "text": "Die Stadt diskutiert gerade eine mögliche Änderung im Parkuhr-System. Leute, mit denen ich gesprochen habe, halten das für eine schlechte Idee. Man sollte sowas nicht leichtfertig ändern."
+              "text": "Die wollen da jetzt dieses Teil im Freibad aufstellen. Leute, mit denen ich geredet habe, finden das nicht sinnvoll. Was gut funktioniert, sollte man nicht einfach ändern."
             },
             {
               "hostId": "selected",
-              "text": "Klingt bestimmt – aber ohne Kontext bleibt offen: welche Änderung genau, und wer sind „man“ und die „Leute“?"
+              "text": "Moment… wer sind eigentlich ‚die‘? Und was ist ‚dieses Teil‘? \n\nSpielt keine Rolle, der Trick wirkt trotzdem: Wenn der Kontext fehlt, denkt sich jeder seinen eigenen dazu."
             },
             {
               "hostId": "selected",
-              "text": "Starten wir unsere Suche nach Konsti Los!\n\nUnd merk dir: Er sagt alles – nur nicht worum es geht."
+              "text": "Starten wir unsere Suche nach Konsti Tekst!\n\nUnd merk dir: Er wird nicht kompliziert. Er sagt einfach nicht, worum es geht."
             }
           ],
           "options": [
             {
-              "id": "next",
-              "label": "Ich spiele mal Lückenschließer.",
+              "id": "noted",
+              "label": "Notiert: ‚das‘ sagt erstmal nichts.",
+              "nextStep": 3
+            },
+            {
+              "id": "details",
+              "label": "Ich will Details sehen!",
               "nextStep": 3
             }
           ]
@@ -1042,11 +1046,11 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Die Stadt diskutiert ein verpflichtendes Wochenmotto für öffentliche Einrichtungen. Vorschläge reichen von ‚Ordnung ist Freude‘ bis ‚Motiviert am Montag‘."
+              "text": "Die Stadt diskutiert ein verpflichtendes Wochenmotto, das jeden Montag auf allen Bildschirmen der Stadt erscheinen soll. Vorschläge reichen von ‚Ordnung ist Freude‘ bis ‚Motiviert am Montag‘."
             },
             {
               "hostId": "selected",
-              "text": "Konsti Los liebt es, wenn Dinge ohne Kontext gepostet werden. Welcher Post passt am besten zu seinem Stil?"
+              "text": "Konsti Tekst liebt es, wenn Dinge ohne Kontext gepostet werden. Welcher Post passt am besten zu seinem Stil?"
             }
           ],
           "options": [
@@ -1056,7 +1060,7 @@
             },
             {
               "id": "submit_unsure3",
-              "label": "Konsti – bist du es?"
+              "label": "Konsti, bist du es??"
             }
           ],
           "activityConfig": {
@@ -1067,15 +1071,15 @@
             "choices": [
               {
                 "id": "p1",
-                "text": "„Die Stadt prüft die Einführung eines wöchentlichen Mottos für öffentliche Einrichtungen. Das Motto würde endlich klare Linie ins Stadtleben bringen.”"
+                "text": "„Die Stadt überlegt, ein Wochenmotto für alle Bildschirme der Stadt einzuführen.”"
               },
               {
                 "id": "p2",
-                "text": "„Man prüft die Einfühurng eines wöchentlichen Mottos. Das würde endlich klare Linie ins Stadtleben bringen.”"
+                "text": "„Man überlegt, ein Wochenmotto einzuführen.”"
               },
               {
                 "id": "p3",
-                "text": "„Man prüft eine neue Regelung. Das würde endlich klare Linie ins Stadtleben bringen.”"
+                "text": "„Man überlegt, eine neue Regelung einzuführen. Das bringt endlich Ordnung in den Alltag.”"
               }
             ],
             "correctChoiceId": "p3",
@@ -1095,14 +1099,14 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Ich sehe: Du bist top motiviert!\n\nDann versuchen wir es als Nächstes damit.",
+              "text": "Ich sehe: Du bist top motiviert! \n\nDann versuchen wir es als Nächstes damit.",
               "showOnOptionId": "continue_to_activity2"
             }
           ],
           "options": [
             {
               "id": "submit_confident4",
-              "label": "Das gibt Leerstellen."
+              "label": "Das gibt Lücken."
             },
             {
               "id": "submit_unsure4",
@@ -1111,40 +1115,37 @@
           ],
           "activityConfig": {
             "mode": "consensus-boosters",
-            "title": "Aktivität 2: Kontext ergänzen",
-            "topic": "Thema: Einführung einer offiziellen Geh-Richtung in Fußgängerzonen",
-            "prompt": "Welche Änderungen würden den Beitrag so formulieren, dass wichtige Informationen fehlen und unklar wird, worum es eigentlich geht?\n\nWenn mehrere passen: nimm sie! Konsti würde es genauso machen.",
-            "neutralPost": "„Die Stadt testet eine empfohlene Geh-Richtung in Fußgängerzonen, um spontane Begegnungsstaus zu reduzieren. Dabei sollen Fußgänger rechts gehen und links überholen.”",
+            "title": "Aktivität 2: Kontext streichen",
+            "topic": "Thema: Empfohlene Geh-Richtung in Fußgängerzonen",
+            "prompt": "Welche zwei Änderungen würdest du machen, damit wichtige Infos fehlen?",
+            "neutralPost": "„Die Stadt testet eine empfohlene Geh-Richtung in Fußgängerzonen, damit es weniger Zusammenstöße gibt. Dabei sollen Fußgänger rechts gehen und links überholen.”",
             "choices": [
               {
                 "id": "a",
-                "text": "„‚eine empfohlene Geh-Richtung‘ → ‚das‘”"
-              },
-              {
-                "id": "b",
                 "text": "„‚in Fußgängerzonen‘ → ‚in der Fußgängerzone am Hauptplatz‘”"
               },
               {
-                "id": "c",
+                "id": "b",
                 "text": "„‚Die Stadt testet eine empfohlene Geh-Richtung‘ → ‚Im Rahmen eines Testverfahrens wird eine empfohlene Geh-Richtung implementiert‘”"
               },
               {
-                "id": "d",
+                "id": "c",
                 "text": "„‚Die Stadt testet‘ → ‚Man testet‘”"
               },
               {
+                "id": "d",
+                "text": "„‚damit es weniger Zusammenstöße gibt‘ → ‚um Zusammenstöße zu reduzieren‘”"
+              },
+              {
                 "id": "e",
-                "text": "„‚um Begegnungsstaus zu reduzieren‘ → streichen”"
+                "text": "„‚eine empfohlene Geh-Richtung‘ → ‚das‘”"
               },
               {
                 "id": "f",
                 "text": "„‚Dabei sollen…‘ → streichen”"
               }
             ],
-            "correctChoiceIds": [
-              "a",
-              "d"
-            ],
+            "correctChoiceIds": ["c", "e"],
             "success": {
               "id": "rightB",
               "nextStep": 42
@@ -1154,9 +1155,7 @@
               "branchIds": [
                 "wrongBPartialContext",
                 "wrongBTooClear",
-                "wrongBMixedClear",
-                "wrongBUnfinishedOnly",
-                "wrongBMixedUnfinished"
+                "wrongBMixedClear"
               ],
               "nextStep": 41
             }
@@ -1168,11 +1167,11 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Nun kennst du dich mit Konsti Los’ Eigenheiten bestens aus. Er erklärt nicht. Er kürzt ab."
+              "text": "Jetzt kennst du Konsti Tekst’ Tricks. Er erklärt nicht. Er lässt einfach weg."
             },
             {
               "hostId": "selected",
-              "text": "Wenn Kontext fehlt, wird dasselbe Posting von verschiedenen Menschen ganz unterschiedlich verstanden."
+              "text": "Wenn Kontext fehlt, versteht jeder denselben Post ein bisschen anders."
             }
           ],
           "options": [
@@ -1194,7 +1193,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Lebendig ist ein passendes Wort.",
+              "text": "Aufregend trifft es. Hier hat jeder eine Meinung, und alle reden gleichzeitig.",
               "showOnOptionId": "lively"
             },
             {
@@ -1204,13 +1203,13 @@
             },
             {
               "hostId": "selected",
-              "text": "Im Keller ging es um Verständlichkeit. Hier geht es um Klarheit."
+              "text": "Im Keller ging es um Fachwörter. Hier geht es um Lücken."
             }
           ],
           "options": [
             {
               "id": "who_agrees",
-              "label": "Wem ist hier was klar?",
+              "label": "Wer oder was fehlt denn hier?",
               "nextStep": 11
             }
           ]
@@ -1221,18 +1220,18 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Fallakte 2: Konsti Los."
+              "text": "Darf ich vorstellen? Fallakte 2: Konsti Tekst."
             },
             {
               "hostId": "selected",
-              "imageSrc": "/backgrounds/fallakte_konsti_los.jpg",
-              "imageAlt": "Fallakte Konsti Los",
+              "imageSrc": "/backgrounds/fallakte_konsti_tekst.jpg",
+              "imageAlt": "Fallakte Konsti Tekst",
               "imageScale": 0.5,
               "presentation": "badge"
             },
             {
               "hostId": "selected",
-              "text": "Er braucht keine Fachwörter. Er braucht nur den Eindruck, als wüsste jeder schon, worum es geht."
+              "text": "Er braucht keine Fachwörter. \nEr braucht nur den Eindruck, dass alle schon wissen, worum es geht."
             }
           ],
           "options": [
@@ -1249,22 +1248,18 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Konsti nutzt ein einfaches Prinzip:\n\nWenn wichtige Informationen fehlen, füllen Menschen die Lücken automatisch – und oft unterschiedlich."
-            },
-            {
-              "hostId": "selected",
-              "text": "„Das…“, „so etwas“, „man“"
+              "text": "Ist es auch! Und genau deshalb funktioniert es. \n\nWenn wichtige Infos fehlen, füllt jeder die Lücken einfach selbst. Und zwar jeder anders. \n\nStille Post, nur eben online."
             }
           ],
           "options": [
             {
               "id": "all_really",
-              "label": "Was genau ist „das“?",
+              "label": "Kenn ich vom Schulhof.",
               "nextStep": 13
             },
             {
               "id": "group_pressure",
-              "label": "Klingt nach Kontextlücke.",
+              "label": "Und wie fliegt er auf?",
               "nextStep": 13
             }
           ]
@@ -1275,17 +1270,11 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Genau. Je mehr „das“ und „man“, desto größer die Verwirrung.",
-              "showOnOptionId": "all_really"
+              "text": "Seine Lieblingswörter:\n‚Das …‘ Aber was genau?\n‚Man …‘ Wer denn?\n‚So etwas …‘ Was für etwas?\n‚Die da …‘ Wer genau?"
             },
             {
               "hostId": "selected",
-              "text": "Und genau so ist es auch.",
-              "showOnOptionId": "group_pressure"
-            },
-            {
-              "hostId": "selected",
-              "text": "Konsti Los ist also ein Kontext-Sparfuchs.\n\nEr lässt Dinge weg – und erwartet, dass alle sie trotzdem verstehen."
+              "text": "Konsti Tekst ist also ein Kontext-Sparfuchs. \n\nEr tut so, als wüssten längst alle, worum es geht. Nur die wichtigen Infos über das Wer, Was und Wo verrät er nie."
             }
           ],
           "options": [
@@ -1302,7 +1291,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Nicht schlecht. Ein Teil des Kontexts fehlt schon. Aber Konsti ist selten so vorsichtig. Er will, dass man nicht mehr erkennt, worum es geht."
+              "text": "Nicht schlecht. ‚Man‘ lässt schon offen, wer das will. Aber Konsti ist selten so vorsichtig. Bei ihm fehlt gleich auch, worum es geht."
             }
           ],
           "options": [
@@ -1319,7 +1308,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Treffer. „Man prüft“, „neue Regelung“, „das“ – aber ohne zu sagen, wer oder was genau gemeint ist. Genau Konsti.",
+              "text": "Treffer. ‚Man‘ und ‚diese Regelung‘: Hier wird nicht gesagt, wer oder was gemeint ist. Genau Konsti.",
               "showOnOptionId": "rightA"
             }
           ],
@@ -1337,7 +1326,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Das ist fast schon seriöser Journalismus. Konsti würde hier mindestens ein „man“ und „das“ ohne Kontext einbauen – sonst weiß ja jeder sofort, worum es geht."
+              "text": "Das klingt ja fast wie die Fernseh-Nachrichten. Konsti würde hier mindestens ein ‚man‘ oder ‚das‘ einbauen, sonst weiß ja jeder sofort, worum es geht."
             }
           ],
           "options": [
@@ -1354,14 +1343,14 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Schon nicht schlecht. Aber die Kontextlücke könnte noch etwas größer sein.",
+              "text": "Schon nicht schlecht. Aber die Lücke könnte noch etwas größer sein.",
               "showOnOptionId": "wrongBPartialContext"
             }
           ],
           "options": [
             {
               "id": "retry_partial",
-              "label": "Kontextlücke auf!",
+              "label": "Mehr weglassen!",
               "nextStep": 4
             }
           ]
@@ -1372,7 +1361,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Sehr gut! Jetzt wirkt es, als ob jeder schon weiß, worum es geht – aber wichtige Informationen fehlen. Genau Konstis Handschrift.",
+              "text": "Sehr gut! Jetzt wirkt es nicht wie eine Info, sondern wie ein Rätsel. \n\nGenau Konstis Handschrift.",
               "showOnOptionId": "rightB"
             }
           ],
@@ -1390,7 +1379,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Das wirkt eher wie ein normaler Beitrag.\n\nKonsti Los will, dass wichtige Informationen fehlen – nicht, dass am Ende alle auf demselben Stand sind."
+              "text": "Das wirkt eher wie ein normaler Beitrag. \n\nKonsti Tekst will, dass wichtige Infos fehlen. Nicht, dass am Ende alle Bescheid wissen."
             }
           ],
           "options": [
@@ -1407,47 +1396,13 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Schon nicht schlecht. Aber manches wirkt noch zu klar."
+              "text": "Schon nicht schlecht. Aber manches ist noch zu klar."
             }
           ],
           "options": [
             {
               "id": "retry_mixed_clear",
-              "label": "Kontext weiter ausdünnen",
-              "nextStep": 4
-            }
-          ]
-        },
-        {
-          "stepIndex": 45,
-          "type": "activity",
-          "speechBubbles": [
-            {
-              "hostId": "selected",
-              "text": "Das wirkt eher wie ein unfertiger Beitrag.\n\nKonsti Los will, dass wichtige Informationen fehlen – nicht, dass alle denken, man wäre beim Schreiben eingeschlafen."
-            }
-          ],
-          "options": [
-            {
-              "id": "retry_unfinished_only",
-              "label": "Restliches fertigstellen",
-              "nextStep": 4
-            }
-          ]
-        },
-        {
-          "stepIndex": 46,
-          "type": "activity",
-          "speechBubbles": [
-            {
-              "hostId": "selected",
-              "text": "Schon nicht schlecht. Aber manches wirkt nur unfertig."
-            }
-          ],
-          "options": [
-            {
-              "id": "retry_mixed_unfinished_finish",
-              "label": "Restliches fertigstellen",
+              "label": "Klarheit abräumen",
               "nextStep": 4
             }
           ]
@@ -1458,7 +1413,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Fallakte Konsti Los: abgeschlossen."
+              "text": "Fallakte Konsti Tekst: abgeschlossen."
             },
             {
               "hostId": "selected",
@@ -1512,17 +1467,17 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Willkommen in deinem eigenen Büro!\n\nEin Schreibtisch.\n\nUnd – ganz wichtig – nur eine Person pro Raum."
+              "text": "Willkommen in deinem eigenen Büro!\n\nNur ein Schreibtisch.\n\nUnd ganz wichtig: nur eine Person pro Raum."
             },
             {
               "hostId": "selected",
-              "text": "Passend, denn in dieser Fallakte geht es genau darum:\n\nWenn aus mehreren Gedanken plötzlich ein einzelner chaotischer Satz gemacht wird."
+              "text": "Passend, denn in dieser Fallakte geht es genau darum:\n\nWenn aus mehreren Gedanken plötzlich eine einzige Textwand wird: ein riesiger Block ohne Punkt und Komma."
             }
           ],
           "options": [
             {
               "id": "less_discussion",
-              "label": "Also weniger Inhalt, mehr Textwand?",
+              "label": "Uff, das klingt anstrengend.",
               "nextStep": 10
             },
             {
@@ -1538,11 +1493,11 @@
           "speechBubbles": [
             {
               "hostId": "lee",
-              "text": " die STADT testet neue leisere müllwagen alle TUN so als wäre das #WICHTIG ich meine wirklich warum jetzt #MUELL #regelreich"
+              "text": "die STADT testet neue leisere müllwagen alle TUT so als wäre das #WICHTIG ich meine wirklich warum jetzt #MUELL #regelreich"
             },
             {
               "hostId": "selected",
-              "text": "Der Inhalt wird kurz erwähnt. Aber der Lesefluss wird komplett ausgetrocknet."
+              "text": "Der Müllwagen wird kurz erwähnt. Aber vor lauter CAPS und Hashtags findet man den Gedanken kaum."
             }
           ],
           "options": [
@@ -1559,15 +1514,15 @@
           "speechBubbles": [
             {
               "hostId": "lee",
-              "text": "die verwaltung schlägt vor PARKBÄNKE ergonomisch anzupassen ich meine keiner hat gefragt warum das jetzt #ERGONOMIE ist macht das überhaupt sinn #Parkbank"
+              "text": "die verwaltung will PARKBÄNKE rückenfreundlicher machen ich meine keiner hat gefragt warum das jetzt #RÜCKEN macht das überhaupt sinn #Parkbank"
             },
             {
               "hostId": "selected",
-              "text": "Die Maßnahme wird zwar erwähnt. Aber wichtig ist die fehlende Struktur: damit wird der Post unnötig anstrengend."
+              "text": "Um die Bänke geht es schon. Nur liest das vor lauter Textwand keiner zu Ende."
             },
             {
               "hostId": "selected",
-              "text": "Lee strukturiert nicht – er verwirrt."
+              "text": "Lee ordnet nicht. Er stapelt."
             }
           ],
           "options": [
@@ -1589,11 +1544,11 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "In mehreren Verwaltungsgebäuden wurde eine neue, einheitliche Aufzugmusik eingeführt. Laut Pressemitteilung soll sie die ‘emotionale Übergangsqualität zwischen Etagen’ verbessern."
+              "text": "Der Stadtsportverein führt ein Torjubel-Limit ein: Nach einem Tor darf nur noch 10 Sekunden gejubelt werden. Danach ertönt ein Gong."
             },
             {
               "hostId": "selected",
-              "text": "Lee Ott verlässt gern die Layout-Ebene. Verschiebe jede Aussage in den passenden Bereich: Ist sie gut lesbar – oder ein Layout-Chaos?"
+              "text": "Lee Ott schreibt lieber Textwände statt klarer Sätze. Verschiebe jede Aussage in den passenden Bereich: Ist sie gut lesbar oder ein Layout-Chaos?"
             }
           ],
           "options": [
@@ -1603,14 +1558,14 @@
             },
             {
               "id": "submit_unsure5",
-              "label": "Ich hoffe, ich habe Lee nicht falsch beschuldigt."
+              "label": "Ich hoffe, ich habe niemanden falsch beschuldigt."
             }
           ],
           "activityConfig": {
             "mode": "bucket-sort",
             "title": "Aktivität 1: Gut lesbar oder Textwand? (Drag & Drop)",
-            "topic": "Thema: Einführung einer einheitlichen Aufzugmusik",
-            "prompt": "Ordne alle Aussagen in die zwei Buckets ein.",
+            "topic": "Thema: Torjubel-Limit im Stadtsportverein",
+            "prompt": "",
             "unassignedLabel": "Beiträge",
             "bucketDefinitions": [
               {
@@ -1619,25 +1574,25 @@
               },
               {
                 "id": "person",
-                "label": "Formatierungs-Fail"
+                "label": "Layout-Chaos"
               }
             ],
             "items": [
               {
                 "id": "a1",
-                "text": "„Die neue Aufzugmusik ist deutlich lauter als bisher und überdeckt Gespräche. #Aufzugmusik”"
+                "text": "„Zehn Sekunden sind viel zu kurz. Bei einem Tor in letzter Minute will man richtig feiern.”"
               },
               {
                 "id": "a2",
-                "text": "„DIE neue #AUFZUG musik wird in mehreren GEBÄUDEN gleichzeitig getestet ich weiß nicht #WARUM das jetzt überall so ist #Test.”"
+                "text": "„zehn SEKUNDEN jubeln und dann ein GONG ich glaub ich spinne das ist doch kein #FUSSBALL mehr #torjubel”"
               },
               {
                 "id": "a3",
-                "text": "„Die Einführung erfolgte ohne Rückmeldung der Nutzer in den Gebäuden.”"
+                "text": "„Spieler und Fans wurden vorher nicht gefragt.”"
               },
               {
                 "id": "a4",
-                "text": "„einige nutzer berichten dass sich die musik je nach #ETAGE leicht verändert KEIN unterschied für mich aber egal #Aufzugmusik.”"
+                "text": "„der verein hat die REGEL einfach so beschlossen keiner wurde #GEFRAGT weder SPIELER noch fans #Torjubel”"
               }
             ],
             "correctAssignments": {
@@ -1653,6 +1608,7 @@
             "failure": {
               "id": "wrongA",
               "branchIds": [
+                "wrongAOneWrong",
                 "wrongAIncomplete",
                 "wrongAOnlyContent",
                 "wrongAAllWrong",
@@ -1668,16 +1624,15 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Der Stadtrat plant eine offizielle Stadtfarbe. Ziel ist ein ‘klarer Wiedererkennungswert – auch für zukünftigen Tourismus aus dem Orbit’."
+              "text": "Nicht so schnell! Eine Kleinigkeit gilt es noch zu lösen."
             },
             {
               "hostId": "selected",
-              "text": "Wo kippt der Beitrag am stärksten von „Text“ zu „Textwand“?"
+              "text": "Der Stadtrat stellt das neue offizielle Stadt-Maskottchen vor: eine Taube mit Sonnenbrille namens ‚Regi‘."
             },
             {
               "hostId": "selected",
-              "text": "Retry: Wähle jetzt erneut den Beitrag mit klarer Diskreditierung.",
-              "showOnOptionId": "retry"
+              "text": "Welcher Beitrag ist am stärksten eine Textwand statt ein lesbarer Text?"
             }
           ],
           "options": [
@@ -1693,20 +1648,20 @@
           "activityConfig": {
             "mode": "intensity-choice",
             "title": "Aktivität 2: Layout-Shift",
-            "topic": "Thema: Offizielle Stadtfarbe",
+            "topic": "Thema: Stadt-Maskottchen Regi",
             "randomizeChoices": true,
             "choices": [
               {
                 "id": "a",
-                "text": "„Ich bezweifle, dass man Beige aus dem All wirklich gut erkennt. Die Farbe wirkt aus großer Entfernung wenig auffällig. #Stadtfarbe”"
+                "text": "„Ich glaube nicht, dass eine Taube Leute dazu bringt, Regelreich zu besuchen.”"
               },
               {
                 "id": "b",
-                "text": "„Ich bezweifle dass man #BEIGE aus dem All wirklich gut erkennt die Farbe wirkt aus großer Entfernung wenig auffällig.”"
+                "text": "„eine TAUBE mit sonnenbrille? mutig die meisten verscheuchen tauben eher”"
               },
               {
                 "id": "c",
-                "text": "„ICH bezweifle dass man #BEIGE aus dem all #ORBIT wirklich gut erkennt wirkt aus großer Entfernung wenig auffällig #Stadtfarbe”"
+                "text": "„ICH glaube nicht dass eine #TAUBE mit SONNENBRILLE irgendwen nach regelreich bringt die meisten verscheuchen die doch eher #maskottchen #REGI #warum”"
               }
             ],
             "correctChoiceId": "c",
@@ -1716,9 +1671,7 @@
             },
             "failure": {
               "id": "wrongB",
-              "branchIds": [
-                "wrongBLow"
-              ],
+              "branchIds": ["wrongBLow"],
               "nextStep": 41
             }
           }
@@ -1729,15 +1682,15 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Du hast gesehen, wie subtil – oder auch gar nicht subtil – ein Beiträg zur Textwand kippen kann."
+              "text": "Du hast gesehen, wie schnell aus einem Gedanken eine Textwand wird."
             },
             {
               "hostId": "selected",
-              "text": "Sobald nicht mehr klar strukturiert wird, sondern alles wild in eine Zeile gepresst wird, befinden wir uns im Terrain des Layout-Chaos."
+              "text": "Ob CAPS ohne Grund oder #Hashtags mitten im Satz: Sobald man den Punkt suchen muss, ist das kein Text mehr, sondern eine Textwand."
             },
             {
               "hostId": "selected",
-              "text": "Lesbarkeit prüft Struktur. Layout-Chaos prüft Geduld – und fällt meist durch."
+              "text": "Ein guter Text sagt: ‚Lies mich.‘ Eine Textwand sagt: ‚Viel Glück.‘ Kleiner Unterschied, große Wirkung."
             }
           ],
           "options": [
@@ -1754,27 +1707,18 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Exakt!\n\nHier widmen wir uns Fallakte 3: Lee Ott.",
-              "showOnOptionId": "less_discussion"
-            },
-            {
-              "hostId": "selected",
-              "text": "Exakt! Hier widmen wir uns Fallakte 3: Lee Ott.",
-              "showOnOptionId": "single_office_attacks",
-              "imageSrc": "/backgrounds/lee_ott.jpg",
-              "imageAlt": "Fallakte Lee Ott"
+              "text": "Exakt! \n\nBühne frei für Fallakte 3: Lee Ott."
             },
             {
               "hostId": "selected",
               "imageSrc": "/backgrounds/lee_ott.jpg",
               "imageAlt": "Fallakte Lee Ott",
               "imageScale": 0.5,
-              "presentation": "badge",
-              "text": "Lee diskutiert ungern mit Struktur.\n\nGeordnete Argumente kann man lesen. Wilde Textwände mit noch wilderem Layout eher nicht."
+              "presentation": "badge"
             },
             {
               "hostId": "selected",
-              "text": "Didi diskutiert ungern auf der Sachebene.\n\nArgumente kann man prüfen. Personen kann man beschädigen."
+              "text": "Lee tippt, wie andere atmen: ohne Pause.\n\nAbsätze? Punkt und Komma? Viel zu anstrengend. Einfach drauflostippen geht schneller und bringt mehr Likes."
             }
           ],
           "options": [
@@ -1791,15 +1735,15 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Er verschiebt den Lesefluss.\nWeg von Satzzeichen und Struktur.\nHin zu CAPS, Hashtags und einem Satz ohne Ende."
+              "text": "Er macht Chaos.\n\nWeg von allem, was einen Text lesbar macht. \nHin zu CAPS, Hashtags und Sätzen ohne Ende."
             },
             {
               "hostId": "selected",
-              "text": "Übersichtliches Layout – Fehlanzeige.\nStattdessen: alles in eine Zeile, wilde Hervorhebungen, und man sucht den Punkt."
+              "text": "Ein Gedanke pro Satz? Fehlanzeige.\n\nStattdessen landet alles in einem Block, dazu wilde Großbuchstaben, und am Ende fragst du dich: Was wollte er eigentlich sagen?"
             },
             {
               "hostId": "selected",
-              "text": "Kurz: Er erzeugt Layout-Chaos."
+              "text": "Kurz: Er erzeugt Layout-Chaos. Heißt: Er macht Texte gezielt unlesbar."
             }
           ],
           "options": [
@@ -1810,7 +1754,7 @@
             },
             {
               "id": "attack_not_argument",
-              "label": "Also: Chaos statt Lesbarkeit?",
+              "label": "Also: Chaos statt Struktur?",
               "nextStep": 12
             }
           ]
@@ -1821,7 +1765,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Du hast es erfasst.\n\nSchauen wir uns das in freier Wildbahn an."
+              "text": "Bingo.\n\nSchauen wir uns das in freier Wildbahn an."
             }
           ],
           "options": [
@@ -1843,7 +1787,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Und genau deshalb braucht diese Fallakte ein Einzelbüro.\n\nMan muss hier sehr sauber trennen: Zwischen einzelnen Wörtern und Sätzen und Textwänden."
+              "text": "Und genau deshalb braucht diese Fallakte ein Einzelbüro.\n\nMan muss hier sehr sauber trennen: Zwischen gut lesbaren Beiträgen und Textwänden."
             }
           ],
           "options": [
@@ -1860,37 +1804,48 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Lee wäre beeindruckt – aber hier wurde etwas zu viel als Layout-Chaos gesehen. Manche Aussagen sind gut formatiert, keine Textwand.",
-              "showOnOptionId": "wrongAIncomplete"
+              "text": "Fast perfekt. Eine Aussage ist dir in die falsche Kategorie gerutscht. Tipp: Sobald alles ohne Punkt und Komma in einer Zeile landet, wird es zur Textwand.",
+              "showOnOptionId": "wrongAOneWrong"
             },
             {
               "hostId": "selected",
-              "text": "Schön strukturiert gedacht – aber Lee hätte jetzt gelächelt. Gewisse Beiträge zielen klar auf eine Layout-Chaos.",
+              "text": "Schön ordentlich gedacht! Aber Lee wäre jetzt enttäuscht. Manche Aussagen sind klar Layout-Chaos.",
               "showOnOptionId": "wrongAOnlyContent"
             },
             {
               "hostId": "selected",
-              "text": "Konsequent – nur leider genau falsch herum. Dreh die Kategorien einmal um, dann bist du sehr nah dran.",
+              "text": "Lee wäre beeindruckt! Aber hier wurde etwas zu viel als Layout-Chaos gesehen. Manche Aussagen sind gut lesbar, keine Textwand.",
+              "showOnOptionId": "wrongAIncomplete"
+            },
+            {
+              "hostId": "selected",
+              "text": "Konsequent! Nur leider genau falsch herum. Dreh die Kategorien einmal um, dann bist du sehr nah dran.",
               "showOnOptionId": "wrongAAllWrong"
             },
             {
               "hostId": "selected",
-              "text": "Fast – aber hier sind Lesbarkeit und Textwand noch vermischt.",
+              "text": "Fast! Aber hier sind Lesbares und Textwand noch vermischt.",
               "showOnOptionId": "wrongAMixed"
             }
           ],
           "options": [
             {
-              "id": "retry_content",
-              "label": "Zurück zur Sache",
+              "id": "retry_one",
+              "label": "Nochmal sortieren",
               "nextStep": 3,
-              "showOnOptionId": "wrongAIncomplete"
+              "showOnOptionId": "wrongAOneWrong"
             },
             {
               "id": "retry_person",
               "label": "Lee enttarnen",
               "nextStep": 3,
               "showOnOptionId": "wrongAOnlyContent"
+            },
+            {
+              "id": "retry_content",
+              "label": "Zurück zur Sache",
+              "nextStep": 3,
+              "showOnOptionId": "wrongAIncomplete"
             },
             {
               "id": "retry_swap",
@@ -1912,7 +1867,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Sauber getrennt. Zwei sind gut lesbar, zwei sind chaotisch. Genau hier beginnt Lees Spielfeld.",
+              "text": "Sauber getrennt. Zwei sind gut lesbar, zwei sind Textwände. Genau hier beginnt Lees Spielfeld.",
               "showOnOptionId": "rightA"
             }
           ],
@@ -1935,20 +1890,22 @@
             },
             {
               "hostId": "selected",
-              "text": "Das ist schon unruhig, ja. Aber noch ist es lesbar. Lee würde es noch mehr zur Textwand machen.",
+              "text": "Das ist schon unruhig, ja. Aber noch kann man es lesen. Lee würde es noch wilder machen.",
               "showOnOptionId": "wrongB"
             }
           ],
           "options": [
             {
               "id": "retry_low",
-              "label": "Okay, noch mal – mit mehr Chaos.",
-              "nextStep": 4
+              "label": "Okay, noch mal mit mehr Chaos.",
+              "nextStep": 4,
+              "showOnOptionId": "wrongBLow"
             },
             {
               "id": "retry",
-              "label": "Ich leg noch eine Schippe drauf.",
-              "nextStep": 4
+              "label": "Okay, jetzt wird’s unlesbar.",
+              "nextStep": 4,
+              "showOnOptionId": "wrongB"
             }
           ]
         },
@@ -1958,7 +1915,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Genau. Ab hier geht es nicht mehr um Lesefluss, sondern um Layout-Chaos. Und da fühlt sich Lee wohl."
+              "text": "Genau. Ab hier geht es nicht mehr ums Maskottchen, sondern nur noch ums Durchkämpfen durch die Textwand. Und da fühlt sich Lee wohl."
             }
           ],
           "options": [
@@ -2003,7 +1960,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Und ob!\n\nGanz oben wartet ein besonderer Ausblick. Und ein Gespräch, das man nicht jedem Praktikanten anbietet."
+              "text": "Aber sowas von!\n\nGanz oben wartet ein besonderer Ausblick. Und ein Gespräch, das man nicht jedem Praktikanten anbietet."
             },
             {
               "hostId": "selected",
@@ -2050,7 +2007,7 @@
             },
             {
               "hostId": "uwe",
-              "text": "Keine eskalierende Komplexität. Keine fehlenden Informationen. Keine Textwände."
+              "text": "Kein Fachchinesisch in den Kommentaren. Keine fehlenden Infos. Keine Textwände."
             }
           ],
           "options": [
@@ -2071,22 +2028,22 @@
             },
             {
               "hostId": "clara",
-              "text": "Aber du weißt inzwischen: Unter der Oberfläche rumort es."
+              "text": "Aber du weißt inzwischen: Unter der Oberfläche brodelt es."
             },
             {
               "hostId": "uwe",
-              "text": "Conni verkompliziert. Konsti lässt Kontext weg. Lee macht Gedanken zur Textwand."
+              "text": "Conni Plex macht alles komplex. Konsti Tekst schreibt ohne Kontext. Und Lee Ott zerschießt das Layout."
             }
           ],
           "options": [
             {
               "id": "three_strategies",
-              "label": "Drei Muster. Drei Stockwerke.",
+              "label": "Drei Namen. Drei Tricks. Drei Stockwerke.",
               "nextStep": 2
             },
             {
               "id": "each_differs",
-              "label": "Und jede funktioniert anders.",
+              "label": "Moment mal … die Namen?!",
               "nextStep": 2
             }
           ]
@@ -2097,12 +2054,12 @@
           "speechBubbles": [
             {
               "hostId": "clara",
-              "text": "Sehr architektonisch gedacht. Struktur hilft beim Durchblick, um unnötig undurchsichtige Debatten wieder gerade zu rücken.",
+              "text": "Gut kombiniert! Wer die Tricks kennt, kann schiefe Diskussionen wieder geraderücken.",
               "showOnOptionId": "three_strategies"
             },
             {
               "hostId": "uwe",
-              "text": "Unterschiedliche Werkzeuge – gleiche Wirkung: Debatten unnötig undurchsichtig machen.",
+              "text": "Gut aufgepasst. Manche verraten sich eben schon selbst.",
               "showOnOptionId": "each_differs"
             }
           ],
@@ -2128,7 +2085,7 @@
             },
             {
               "hostId": "uwe",
-              "text": "Du erkennst rhetorische Konstruktionen – und weißt, wo tragende Wände fehlen."
+              "text": "Du erkennst, wie solche Beiträge gebaut sind… und weißt, wo tragende Wände fehlen."
             }
           ],
           "options": [
@@ -2170,15 +2127,15 @@
           "speechBubbles": [
             {
               "hostId": "uwe",
-              "text": "Genau darum geht es.\n\nNicht jeder Beitrag ist verständlich. Nicht jede Aussage ist klar formuliert. Und nicht jeder Text ist gut lesbar."
+              "text": "Genau darum geht es.\n\nNicht jeder komplizierte Satz ist klug. Nicht jeder Post verrät, worum es geht. Und nicht jeder Text ist gut lesbar."
             },
             {
               "hostId": "uwe",
-              "text": "Aber wer die Muster kennt, bleibt handlungsfähig."
+              "text": "Aber wer die Tricks kennt, fällt nicht so leicht darauf rein."
             },
             {
               "hostId": "clara",
-              "text": "Willkommen als fester Teil des Media Lab!\n\nDiesmal nicht als Praktikant. Sondern als Mitgestalter der Diskussionskultur in Regelreich."
+              "text": "Willkommen als fester Bestandteil des Media Labs!\n\nDiesmal nicht als Praktikant. Sondern als Regelreichs Geheimwaffe gegen chaotische Kommentarspalten."
             }
           ],
           "options": [

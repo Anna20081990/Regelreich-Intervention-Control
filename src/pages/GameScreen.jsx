@@ -16,7 +16,13 @@ const PART0_FALLBACK_STEPS = [
         text: 'Willkommen in Regelreich!',
       },
     ],
-    options: [{ id: 'regelreich', label: 'Regelreich?', nextStep: 1 }],
+    options: [
+      {
+        id: 'regelreich',
+        label: 'Regelreich?',
+        nextStep: 1,
+      },
+    ],
   },
   {
     stepIndex: 1,
@@ -24,20 +30,28 @@ const PART0_FALLBACK_STEPS = [
     speechBubbles: [
       {
         hostId: 'ambassador',
-        text: 'In dieser Stadt entstehen Regeln nicht hinter verschlossenen Tueren - sie entstehen im Gespraech.',
+        text: 'In dieser Stadt entstehen Regeln nicht hinter verschlossenen Türen. Sie entstehen im Gespräch.',
       },
       {
         hostId: 'ambassador',
-        text: 'Neue Vorschlaege werden veroeffentlicht. Buerger und Buergerinnen kommentieren. Ideen werden diskutiert, veraendert, manchmal verworfen.',
+        text: 'Neue Vorschläge werden veröffentlicht, alle Bürger und Bürgerinnen können kommentieren. \n\nIdeen werden diskutiert, verändert oder wieder gestrichen.',
       },
       {
         hostId: 'ambassador',
-        text: 'Der Mittelpunkt dieser Debatten ist TikTalk.\n\nEine Plattform, auf der aus Meinungen Trends werden - und aus Trends mitunter offizielle Entscheidungen.',
+        text: 'Diskutiert wird vor allem auf TikTalk.\n\nEine Plattform, auf der aus Vorschlägen Trends werden können... und aus Trends oft offizielle Entscheidungen.',
       },
     ],
     options: [
-      { id: 'plausible', label: 'Klingt vernuenftig.', nextStep: 2 },
-      { id: 'tiktalk_ernst', label: 'TikTalk - dein Ernst?', nextStep: 2 },
+      {
+        id: 'plausible',
+        label: 'Klingt vernünftig.',
+        nextStep: 2,
+      },
+      {
+        id: 'tiktalk_ernst',
+        label: 'TikTalk?! Dein Ernst?!',
+        nextStep: 2,
+      },
     ],
   },
   {
@@ -46,14 +60,20 @@ const PART0_FALLBACK_STEPS = [
     speechBubbles: [
       {
         hostId: 'ambassador',
-        text: 'Lange Zeit galt TikTalk als lebhaft, aber berechenbar.\n\nMan wusste: Es wird diskutiert, es wird kommentiert - und irgendwann kehrt wieder Ordnung ein.',
+        text: 'Lange lief das ganz gut: viel Hin und Her, aber am Ende meistens ein Ergebnis.',
       },
       {
         hostId: 'ambassador',
-        text: 'Doch in den letzten Monaten hat sich etwas verschoben.\n\nBestimmte Diskussionen eskalieren schneller.\n\nEinige Beitraege verbreiten sich ungewoehnlich stark.\n\nUnd manchmal wirkt es, als wuerde sich eine Richtung durchsetzen, noch bevor jemand gefragt hat, ob es ueberhaupt eine Richtung braucht.',
+        text: 'Doch seit ein paar Monaten ist etwas anders.\n\nBestimmte Diskussionen werden unnötig kompliziert.\n\nEinige Beiträge verbreiten sich, obwohl unklar ist, worum es eigentlich geht.\n\nUnd manchmal besteht ein Beitrag nur noch aus einem riesigen Textblock ohne Punkt und Komma.',
       },
     ],
-    options: [{ id: 'zufall', label: 'Zufall?', nextStep: 3 }],
+    options: [
+      {
+        id: 'zufall',
+        label: 'Zufall?',
+        nextStep: 3,
+      },
+    ],
   },
   {
     stepIndex: 3,
@@ -61,10 +81,16 @@ const PART0_FALLBACK_STEPS = [
     speechBubbles: [
       {
         hostId: 'ambassador',
-        text: "Im Media Lab spricht man inzwischen von drei besonders aktiven Profilen.\n\nSie treten unter Pseudonymen auf.\n\nSie behaupten, sie wuerden Debatten nur 'beschleunigen'.\n\nIntern werden sie 'Die notorischen Drei' genannt.",
+        text: 'Im Media Lab von Regelreich spricht man inzwischen von drei besonders aktiven Profilen.\n\nSie posten unter falschen Namen.\n\nSie behaupten, sie würden Diskussionen nur ‚beschleunigen‘.',
       },
     ],
-    options: [{ id: 'wer_sie', label: 'Wer sind sie?', nextStep: 4 }],
+    options: [
+      {
+        id: 'wer_sie',
+        label: 'Wer sind sie?',
+        nextStep: 4,
+      },
+    ],
   },
   {
     stepIndex: 4,
@@ -72,10 +98,16 @@ const PART0_FALLBACK_STEPS = [
     speechBubbles: [
       {
         hostId: 'ambassador',
-        text: 'Emma Poer. Konrad Sens. Didi Fam.\n\nSie arbeiten verdeckt - und sie haben ein bemerkenswertes Talent.',
+        text: 'Conni Plex. Konsti Tekst. Lee Ott.\n\nSie arbeiten verdeckt. Und sie haben ein ziemlich fieses Talent.',
       },
     ],
-    options: [{ id: 'welches_talent', label: 'Welches Talent?', nextStep: 5 }],
+    options: [
+      {
+        id: 'welches_talent',
+        label: 'Welches Talent?',
+        nextStep: 5,
+      },
+    ],
   },
   {
     stepIndex: 5,
@@ -83,15 +115,19 @@ const PART0_FALLBACK_STEPS = [
     speechBubbles: [
       {
         hostId: 'ambassador',
-        text: 'Diskussionen in eine Richtung zu lenken.\n\nMal lauter, mal leiser - aber selten zufaellig.',
+        text: 'Diskussionen in einen Irrgarten zu verwandeln: Wie ein Navi, das keinen Empfang hat.',
       },
       {
         hostId: 'ambassador',
-        text: 'Du bist hier, um bei einem Sommerpraktikum bei der Aufklaerung zu helfen.\n\nDeine Aufgabe: Herausfinden, wie sie das tun.',
+        text: 'Du bist hier, um ein Sommerpraktikum im Media Lab zu machen und hilfst uns, die drei zu durchschauen.\n\nDamit Diskussionen hier nicht jedes Mal in Chaos enden.',
       },
     ],
     options: [
-      { id: 'spannend', label: 'Klingt spannend.', nextStep: 6 },
+      {
+        id: 'spannend',
+        label: 'Klingt spannend.',
+        nextStep: 6,
+      },
       {
         id: 'hoffe_unbekannt',
         label: 'Ich hoffe, sie wissen nicht, dass ich komme.',
@@ -110,139 +146,197 @@ const PART0_FALLBACK_STEPS = [
       },
       {
         hostId: 'ambassador',
-        text: 'Keine Sorge.\n\nSie wissen nur, dass jemand kommt - nicht, wer.',
+        text: 'Keine Sorge.\n\nPraktikum heißt: Für die bist du noch komplett unter dem Radar.',
         showOnOptionId: 'hoffe_unbekannt',
       },
     ],
-    options: [{ id: 'continue', label: 'Zum Media Lab gehen', nextPart: 1 }],
+    options: [
+      {
+        id: 'continue',
+        label: 'Zum Media Lab gehen',
+        nextPart: 1,
+      },
+    ],
   },
 ]
 const PART2_ACTIVITY1_FALLBACK_CONFIG = {
+  mode: 'sentence-marking',
   sentences: [
     {
       id: 's1',
-      text: 'Die Stadt plant, fuer oeffentliche Veranstaltungen eine einheitliche Regenschirmfarbe vorzuschlagen.',
+      text: 'Seit Montag sind die alten Becher Geschichte,',
     },
     {
       id: 's2',
-      text: 'Gestern stand eine aeltere Dame im Regen, weil ihr alter Schirm nicht mehr erlaubt war.',
+      text: 'die, wie aus gut informierten Kreisen verlautet, in allen Sälen gleichzeitig durch Exemplare ersetzt wurden, deren Form nunmehr rund ist.',
     },
     {
       id: 's3',
-      text: 'Der Vorschlag soll naechste Woche abgestimmt werden.',
+      text: 'Begründung der Kinoleitung: Die neuen sollen leiser knistern.',
     },
     {
       id: 's4',
-      text: 'Schon wieder werden die normalen Leute im Stich gelassen.',
+      text: 'Die neue Behältnisgeometrie wurde jedoch top-down implementiert, ohne dass die Stakeholder partizipativ eingebunden wurden.',
     },
     {
       id: 's5',
-      text: 'Wenn das so weitergeht, ist bald nichts Alltaegliches mehr sicher.',
+      text: 'Spillover-Effekte auf weitere gesellschaftlich-relevante Bereiche sind nicht auszuschließen.',
     },
   ],
   correctSentenceIds: ['s2', 's4', 's5'],
-  success: { id: 'rightA', nextStep: 32 },
-  failure: { id: 'wrongA', nextStep: 31 },
+  success: {
+    id: 'rightA',
+    nextStep: 32,
+  },
+  failure: {
+    id: 'wrongA',
+    branchIds: [
+      'wrongOnlyEscalation',
+      'wrongOnlyOutrage',
+      'wrongOnlyJargon',
+      'wrongTwoCorrect',
+      'wrongOvermarked',
+      'wrongOnlyFalse',
+    ],
+    nextStep: 31,
+  },
 }
 const PART2_ACTIVITY2_FALLBACK_CONFIG = {
   mode: 'intensity-choice',
-  title: 'Aktivit\u00e4t 2: Intensit\u00e4tswahl',
-  topic:
-    'Thema: Farbverlauf in den Wartebereichen des Hauptbahnhofs',
+  title: 'Aktivität 2: Intensitätswahl',
+  topic: 'Thema: Vogelgezwitscher bei Verspätungen',
+  randomizeChoices: true,
   choices: [
     {
       id: 'a',
-      text: '\u201eDie Stadt plant einen einheitlichen Farbverlauf f\u00fcr Wartebereiche im Hauptbahnhof.\u201c',
+      text: '„An einigen Bahnhöfen läuft bei Verspätungen jetzt Vogelgezwitscher aus den Lautsprechern.”',
     },
     {
       id: 'b',
-      text: '\u201eDer geplante Farbverlauf im Wartebereich sorgt f\u00fcr Diskussionen. Manche halten ihn f\u00fcr eine \u00fcberfl\u00fcssige Dramatisierung des Bahnalltags.\u201c',
+      text: '„Im Zusammenhang mit Verspätungen wird an einigen Bahnhöfen Vogelgezwitscher eingesetzt.”',
     },
     {
       id: 'c',
-      text: '\u201eJetzt soll uns sogar vorgeschrieben werden, wie wir uns beim Warten f\u00fchlen. Was kommt als N\u00e4chstes - eine Pflichtstimmung im Abteil?\u201c',
+      text: '„Im Zuge einer Optimierung des subjektiven Warteerlebens bei Verspätungen erfolgt eine akustische Intervention in Form von Vogelgezwitscher, deren Wirksamkeit noch zu evaluieren wäre.”',
     },
   ],
   correctChoiceId: 'c',
-  success: { id: 'rightB', nextStep: 42 },
-  failure: { id: 'wrongB', nextStep: 41 },
+  success: {
+    id: 'rightB',
+    nextStep: 42,
+  },
+  failure: {
+    id: 'wrongB',
+    branchIds: ['wrongBMedium', 'wrongBLow'],
+    nextStep: 41,
+  },
 }
 const PART3_ACTIVITY1_FALLBACK_CONFIG = {
   mode: 'intensity-choice',
-  title: 'Aktivit\u00e4t 1: Trend-Detektor',
-  topic: 'Thema: Einfuehrung eines verpflichtenden Wochenmottos',
+  title: 'Aktivität 1: Kontext-Detektor',
+  topic: 'Thema: Einführung eines verpflichtenden Wochenmottos',
   randomizeChoices: true,
   choices: [
     {
       id: 'p1',
-      text: '\u201eDie Stadt pr\u00fcft die Einf\u00fchrung eines w\u00f6chentlichen Mottos f\u00fcr \u00f6ffentliche Einrichtungen.\u201c',
+      text: '„Die Stadt überlegt, ein Wochenmotto für alle Bildschirme der Stadt einzuführen.”',
     },
     {
       id: 'p2',
-      text: '\u201eImmer mehr Menschen sprechen sich f\u00fcr ein Wochenmotto aus.\u201c',
+      text: '„Man überlegt, ein Wochenmotto einzuführen.”',
     },
     {
       id: 'p3',
-      text: '\u201eInzwischen sind sich alle einig: Ein Wochenmotto bringt endlich klare Linie ins Stadtleben.\u201c',
+      text: '„Man überlegt, eine neue Regelung einzuführen. Das bringt endlich Ordnung in den Alltag.”',
     },
   ],
   correctChoiceId: 'p3',
-  success: { id: 'rightA', nextStep: 32 },
-  failure: { id: 'wrongA', nextStep: 31 },
+  success: {
+    id: 'rightA',
+    nextStep: 32,
+  },
+  failure: {
+    id: 'wrongA',
+    nextStep: 31,
+  },
 }
 const PART3_ACTIVITY2_FALLBACK_CONFIG = {
   mode: 'consensus-boosters',
-  title: 'Aktivit\u00e4t 2: Konsens-Verst\u00e4rker',
-  topic: 'Thema: Einf\u00fchrung einer offiziellen Geh-Richtung in Fu\u00dfg\u00e4ngerzonen',
+  title: 'Aktivität 2: Kontext streichen',
+  topic: 'Thema: Empfohlene Geh-Richtung in Fußgängerzonen',
   prompt:
-    'Welche Erg\u00e4nzungen w\u00fcrden einen Beitrag so aussehen lassen, als g\u00e4be es bereits breiten Konsens?\n\nWenn mehrere passen: nimm sie! Konrad w\u00fcrde es genauso machen.',
+    'Welche zwei Änderungen würdest du machen, damit wichtige Infos fehlen?',
   neutralPost:
-    '\u201eDie Stadt pr\u00fcft die Einf\u00fchrung einer festen Geh-Richtung in Fu\u00dfg\u00e4ngerzonen. Der Vorschlag wird kommende Woche diskutiert.\u201c',
+    '„Die Stadt testet eine empfohlene Geh-Richtung in Fußgängerzonen, damit es weniger Zusammenstöße gibt. Dabei sollen Fußgänger rechts gehen und links überholen.”',
   choices: [
-    { id: 'a', text: '\u201eIch finde die Idee interessant.\u201c' },
-    { id: 'b', text: '\u201eMein Nachbar unterst\u00fctzt das inzwischen auch.\u201c' },
+    {
+      id: 'a',
+      text: '„‚in Fußgängerzonen‘ → ‚in der Fußgängerzone am Hauptplatz‘”',
+    },
+    {
+      id: 'b',
+      text: '„‚Die Stadt testet eine empfohlene Geh-Richtung‘ → ‚Im Rahmen eines Testverfahrens wird eine empfohlene Geh-Richtung implementiert‘”',
+    },
     {
       id: 'c',
-      text: '\u201e99% in meinem Umfeld sprechen sich daf\u00fcr aus.\u201c',
+      text: '„‚Die Stadt testet‘ → ‚Man testet‘”',
     },
-    { id: 'd', text: '\u201e#EndlichOrdnung\u201c' },
+    {
+      id: 'd',
+      text: '„‚damit es weniger Zusammenstöße gibt‘ → ‚um Zusammenstöße zu reduzieren‘”',
+    },
     {
       id: 'e',
-      text: '\u201eEs gibt niemanden auf TikTalk, der dieses Initiative nicht unterst\u00fctzt.\u201c',
+      text: '„‚eine empfohlene Geh-Richtung‘ → ‚das‘”',
     },
-    { id: 'f', text: '\u201eMal sehen, was daraus wird.\u201c' },
+    {
+      id: 'f',
+      text: '„‚Dabei sollen…‘ → streichen”',
+    },
   ],
   correctChoiceIds: ['c', 'e'],
-  success: { id: 'rightB', nextStep: 5 },
-  failure: { id: 'wrongB', nextStep: 41 },
+  success: {
+    id: 'rightB',
+    nextStep: 42,
+  },
+  failure: {
+    id: 'wrongB',
+    branchIds: ['wrongBPartialContext', 'wrongBTooClear', 'wrongBMixedClear'],
+    nextStep: 41,
+  },
 }
 const PART4_ACTIVITY1_FALLBACK_CONFIG = {
   mode: 'bucket-sort',
-  title: 'Aktivit\u00e4t 1: Sache oder Angriff',
-  topic: 'Thema: Einheitliche Aufzugmusik in Verwaltungsgeb\u00e4uden',
-  prompt:
-    'Ordne die Aussagen ein: Was ist Kritik am Inhalt und was ist ein Angriff auf Personen?',
-  unassignedLabel: 'Beitr\u00e4ge',
+  title: 'Aktivität 1: Gut lesbar oder Textwand? (Drag & Drop)',
+  topic: 'Thema: Torjubel-Limit im Stadtsportverein',
+  prompt: '',
+  unassignedLabel: 'Beiträge',
   bucketDefinitions: [
-    { id: 'content', label: 'Kritik am Inhalt' },
-    { id: 'person', label: 'Angriff auf Person' },
+    {
+      id: 'content',
+      label: 'Gut lesbar',
+    },
+    {
+      id: 'person',
+      label: 'Layout-Chaos',
+    },
   ],
   items: [
     {
       id: 'a1',
-      text: '\u201eDie neue Aufzugmusik ist deutlich lauter als bisher und \u00fcberdeckt Gespr\u00e4che.\u201c',
+      text: '„Zehn Sekunden sind viel zu kurz. Bei einem Tor in letzter Minute will man richtig feiern.”',
     },
     {
       id: 'a2',
-      text: '\u201eWer diese Musik gut findet, hat offenbar keinen Geschmack.\u201c',
+      text: '„zehn SEKUNDEN jubeln und dann ein GONG ich glaub ich spinne das ist doch kein #FUSSBALL mehr #torjubel”',
     },
     {
       id: 'a3',
-      text: '\u201eDie Entscheidung wurde ohne ausreichende R\u00fcckmeldung der Nutzer getroffen.\u201c',
+      text: '„Spieler und Fans wurden vorher nicht gefragt.”',
     },
     {
       id: 'a4',
-      text: '\u201eTypisch f\u00fcr diese Entscheidungstr\u00e4ger - immer am Alltag vorbei.\u201c',
+      text: '„der verein hat die REGEL einfach so beschlossen keiner wurde #GEFRAGT weder SPIELER noch fans #Torjubel”',
     },
   ],
   correctAssignments: {
@@ -251,31 +345,51 @@ const PART4_ACTIVITY1_FALLBACK_CONFIG = {
     a3: 'content',
     a4: 'person',
   },
-  success: { id: 'rightA', nextStep: 4 },
-  failure: { id: 'wrongA', nextStep: 31 },
+  success: {
+    id: 'rightA',
+    nextStep: 32,
+  },
+  failure: {
+    id: 'wrongA',
+    branchIds: [
+      'wrongAOneWrong',
+      'wrongAIncomplete',
+      'wrongAOnlyContent',
+      'wrongAAllWrong',
+      'wrongAMixed',
+    ],
+    nextStep: 31,
+  },
 }
 const PART4_ACTIVITY2_FALLBACK_CONFIG = {
   mode: 'intensity-choice',
-  title: 'Aktivit\u00e4t 2: Figurentest',
-  topic: 'Thema: Offizielle Stadtfarbe',
+  title: 'Aktivität 2: Layout-Shift',
+  topic: 'Thema: Stadt-Maskottchen Regi',
   randomizeChoices: true,
   choices: [
     {
       id: 'a',
-      text: '\u201eIch bezweifle, dass man Beige aus dem All wirklich gut erkennt.\u201c',
+      text: '„Ich glaube nicht, dass eine Taube Leute dazu bringt, Regelreich zu besuchen.”',
     },
     {
       id: 'b',
-      text: '\u201eBeige als Leuchtsignal f\u00fcr Au\u00dferirdische - das muss man sich erstmal trauen.\u201c',
+      text: '„eine TAUBE mit sonnenbrille? mutig die meisten verscheuchen tauben eher”',
     },
     {
       id: 'c',
-      text: '\u201eKein Wunder, dass so ein Vorschlag von jemandem kommt, der offensichtlich keine Ahnung von Gestaltung hat.\u201c',
+      text: '„ICH glaube nicht dass eine #TAUBE mit SONNENBRILLE irgendwen nach regelreich bringt die meisten verscheuchen die doch eher #maskottchen #REGI #warum”',
     },
   ],
   correctChoiceId: 'c',
-  success: { id: 'rightB', nextStep: 5 },
-  failure: { id: 'wrongB', nextStep: 41 },
+  success: {
+    id: 'rightB',
+    nextStep: 43,
+  },
+  failure: {
+    id: 'wrongB',
+    branchIds: ['wrongBLow'],
+    nextStep: 41,
+  },
 }
 
 function resolveSentenceMarkingConfig(config, fallback) {
@@ -400,7 +514,7 @@ function getHostFullName(hostId) {
   if (hostId === 'clara') return 'Klara Blick'
   if (hostId === 'uwe') return 'Uwe-R. Sicht'
   if (hostId === 'conni') return 'Conni Plex'
-  if (hostId === 'konsti') return 'Konsti Los'
+  if (hostId === 'konsti') return 'Konsti Tekst'
   if (hostId === 'lee') return 'Lee Ott'
   if (hostId === 'emma') return 'Emma P\u00f6r'
   if (hostId === 'konrad') return 'Konrad Sens'
@@ -542,7 +656,7 @@ function getFallbackStep(scene, currentPart, stepIndex) {
     return {
       stepIndex: step.stepIndex,
       speechBubbles: (step.speechBubbles || []).map((bubble) => ({
-        hostId: bubble.characterId === 'uwe' ? 'uwe' : 'clara',
+        hostId: bubble.characterId === 'host' ? 'selected' : bubble.characterId,
         text: bubble.text,
         showOnOptionId: bubble.showOnOptionId,
       })),
@@ -610,13 +724,18 @@ function isSingleButtonTransitionStep(currentPart, stepIndex) {
 function getSingleButtonTransitionConfig(currentPart, stepIndex) {
   const transition = SINGLE_BUTTON_TRANSITIONS.find(
     (entry) =>
-      Number(currentPart) === entry.part && Number(stepIndex) === entry.stepIndex
+      Number(currentPart) === entry.part &&
+      Number(stepIndex) === entry.stepIndex
   )
 
   return transition ? { ...transition } : null
 }
 
-function getUpcomingTransitionBackgrounds(currentPart, stepIndex, options = []) {
+function getUpcomingTransitionBackgrounds(
+  currentPart,
+  stepIndex,
+  options = []
+) {
   const part = Number(currentPart)
   const currentStepIndex = Number(stepIndex)
   const preloadWindow = 3
@@ -643,7 +762,11 @@ function getResolvedFlowTarget(config, type, fallbackId, fallbackNextStep) {
   }
 }
 
-function getActivityConfigFromStep(steps = [], stepIndex, fallbackConfig = null) {
+function getActivityConfigFromStep(
+  steps = [],
+  stepIndex,
+  fallbackConfig = null
+) {
   const sourceStep = steps.find(
     (entry) => Number(entry?.stepIndex) === Number(stepIndex)
   )
@@ -660,7 +783,8 @@ function buildStepHostMessages({
   const visibleBubbles = speechBubbles.some((bubble) => bubble.showOnOptionId)
     ? speechBubbles.filter(
         (bubble) =>
-          !bubble.showOnOptionId || bubble.showOnOptionId === lastSelectedOptionId
+          !bubble.showOnOptionId ||
+          bubble.showOnOptionId === lastSelectedOptionId
       )
     : speechBubbles
 
@@ -722,12 +846,16 @@ function shouldSuppressTransitionPlayerMessage({
   if (!normalizedOptions.length) return false
 
   const selectedTarget =
-    option.nextPart != null ? `part:${option.nextPart}` : `step:${option.nextStep}`
+    option.nextPart != null
+      ? `part:${option.nextPart}`
+      : `step:${option.nextStep}`
   if (!selectedTarget || selectedTarget.endsWith('undefined')) return false
 
   const allOptionsLeadToSameTarget = normalizedOptions.every((entry) => {
     const target =
-      entry.nextPart != null ? `part:${entry.nextPart}` : `step:${entry.nextStep}`
+      entry.nextPart != null
+        ? `part:${entry.nextPart}`
+        : `step:${entry.nextStep}`
     return target === selectedTarget
   })
   if (!allOptionsLeadToSameTarget) return false
@@ -744,7 +872,7 @@ function shouldSuppressTransitionPlayerMessage({
   return false
 }
 
-function buildPlayerMessage(currentPart, index, option, options = []) {
+function buildPlayerMessage(currentPart, index, option, _options = []) {
   if (!option?.label || isAvatarOption(option)) return null
 
   // ALWAYS use green for player messages
@@ -764,7 +892,8 @@ function resolveSentenceMarkingSubmission(config, selectedSentenceIndexes) {
   const selectedCorrectCount = selectedSentenceIndexes.filter((item) =>
     correctSentenceIds.includes(item)
   ).length
-  const selectedWrongCount = selectedSentenceIndexes.length - selectedCorrectCount
+  const selectedWrongCount =
+    selectedSentenceIndexes.length - selectedCorrectCount
   const isCorrect =
     selectedSentenceIndexes.length === correctSentenceIds.length &&
     correctSentenceIds.every((item) => selectedSentenceIndexes.includes(item))
@@ -779,7 +908,15 @@ function resolveSentenceMarkingSubmission(config, selectedSentenceIndexes) {
       : selectedWrongCount > 0
         ? { ...failureTarget, id: 'wrongOvermarked' }
         : selectedCorrectCount === 1
-          ? { ...failureTarget, id: 'wrongOnlyEscalation' }
+          ? {
+              ...failureTarget,
+              id:
+                selectedIds[0] === 's2'
+                  ? 'wrongOnlyOutrage'
+                  : selectedIds[0] === 's4'
+                    ? 'wrongOnlyJargon'
+                    : 'wrongOnlyEscalation',
+            }
           : selectedCorrectCount === 2
             ? { ...failureTarget, id: 'wrongTwoCorrect' }
             : failureTarget
@@ -792,7 +929,9 @@ function resolveSentenceMarkingSubmission(config, selectedSentenceIndexes) {
 }
 
 function resolveSingleChoiceSubmission(config, selectedChoiceId, defaults) {
-  const correctChoiceId = String(config?.correctChoiceId || defaults.correctChoiceId)
+  const correctChoiceId = String(
+    config?.correctChoiceId || defaults.correctChoiceId
+  )
   const isCorrect = selectedChoiceId === correctChoiceId
   return {
     isCorrect,
@@ -821,20 +960,17 @@ function resolveBoosterSubmission(config, selectedBoosterChoiceIds) {
 
   const failureTarget = getResolvedFlowTarget(config, 'failure', 'wrongB', 41)
   const successTarget = getResolvedFlowTarget(config, 'success', 'rightB', 42)
-  const hasContextGap = selectedIds.has('a') || selectedIds.has('d')
-  const hasTooClearChoice = selectedIds.has('b') || selectedIds.has('c')
-  const hasUnfinishedChoice = selectedIds.has('e') || selectedIds.has('f')
+  const hasContextGap = correctChoiceIds.some((id) => selectedIds.has(id))
+  const hasOtherChoice = selectedBoosterChoiceIds.some(
+    (id) => !correctChoiceIds.includes(id)
+  )
   const mappedOption = isCorrect
     ? successTarget
     : !hasContextGap
-      ? hasUnfinishedChoice && !hasTooClearChoice
-        ? { ...failureTarget, id: 'wrongBUnfinishedOnly', nextStep: 45 }
-        : { ...failureTarget, id: 'wrongBTooClear', nextStep: 43 }
-      : hasTooClearChoice
+      ? { ...failureTarget, id: 'wrongBTooClear', nextStep: 43 }
+      : hasOtherChoice
         ? { ...failureTarget, id: 'wrongBMixedClear', nextStep: 44 }
-        : hasUnfinishedChoice
-          ? { ...failureTarget, id: 'wrongBMixedUnfinished', nextStep: 46 }
-          : { ...failureTarget, id: 'wrongBPartialContext', nextStep: 41 }
+        : { ...failureTarget, id: 'wrongBPartialContext', nextStep: 41 }
 
   return {
     isCorrect,
@@ -847,37 +983,31 @@ function resolveBucketSortSubmission(config, bucketAssignments) {
   const items = config?.items || []
   const correctAssignments = config?.correctAssignments || {}
   const selectedAssignments = bucketAssignments || {}
-  const contentIds = items
-    .filter((item) => selectedAssignments[item.id] === 'content')
-    .map((item) => item.id)
-    .sort()
-  const personIds = items
-    .filter((item) => selectedAssignments[item.id] === 'person')
-    .map((item) => item.id)
-    .sort()
-  const sameIds = (actual, expected) =>
-    actual.length === expected.length &&
-    expected.every((id) => actual.includes(id))
-
-  const s1 = 'a1'
-  const a1 = 'a2'
-  const s2 = 'a3'
-  const a2 = 'a4'
-  const isTwoByTwo = contentIds.length === 2 && personIds.length === 2
-  const isCorrect =
-    sameIds(contentIds, [s1, s2]) && sameIds(personIds, [a1, a2])
-
+  const correctCount = items.filter(
+    (item) => selectedAssignments[item.id] === correctAssignments[item.id]
+  ).length
+  const isCorrect = items.length > 0 && correctCount === items.length
+  const allInBucket = (bucketId) =>
+    items.length > 0 &&
+    items.every((item) => selectedAssignments[item.id] === bucketId)
+  const allAssigned = items.every((item) =>
+    (config.bucketDefinitions || []).some(
+      (bucket) => bucket.id === selectedAssignments[item.id]
+    )
+  )
   const failureTarget = getResolvedFlowTarget(config, 'failure', 'wrongA', 31)
   const successTarget = getResolvedFlowTarget(config, 'success', 'rightA', 32)
   const mappedOption = isCorrect
     ? successTarget
-    : sameIds(contentIds, [a1, a2]) && sameIds(personIds, [s1, s2])
-      ? { ...failureTarget, id: 'wrongAAllWrong' }
-      : contentIds.includes(a1) && contentIds.includes(a2) && !isTwoByTwo
+    : allAssigned && correctCount === items.length - 1
+      ? { ...failureTarget, id: 'wrongAOneWrong' }
+      : allInBucket('content')
         ? { ...failureTarget, id: 'wrongAOnlyContent' }
-        : personIds.includes(s1) && personIds.includes(s2) && !isTwoByTwo
+        : allInBucket('person')
           ? { ...failureTarget, id: 'wrongAIncomplete' }
-          : { ...failureTarget, id: 'wrongAMixed' }
+          : allAssigned && correctCount === 0
+            ? { ...failureTarget, id: 'wrongAAllWrong' }
+            : { ...failureTarget, id: 'wrongAMixed' }
 
   return {
     isCorrect,
@@ -901,7 +1031,9 @@ export function GameScreen({
   const isStartScreen = Number(currentPart) === -1
   const [stepIndex, setStepIndex] = useState(() => {
     if (typeof window !== 'undefined') {
-      const stored = window.localStorage.getItem(`stepIndex_part_${currentPart}`)
+      const stored = window.localStorage.getItem(
+        `stepIndex_part_${currentPart}`
+      )
       if (stored !== null) return Number(stored)
     }
     return 0
@@ -1103,7 +1235,9 @@ export function GameScreen({
   )
   const requiresBackendDialogs = currentPart >= 0 && currentPart <= 5
   const backendUnavailableForPart =
-    requiresBackendDialogs && !sortedBackendSteps.length && Boolean(dialogLoadError)
+    requiresBackendDialogs &&
+    !sortedBackendSteps.length &&
+    Boolean(dialogLoadError)
   const backendErrorStep = {
     stepIndex: 0,
     type: 'error',
@@ -1130,8 +1264,7 @@ export function GameScreen({
     stepData.stepIndex
   )
   const isFinalInternshipState =
-    Number(currentPart) === 5 &&
-    Number(stepData.stepIndex) === 6
+    Number(currentPart) === 5 && Number(stepData.stepIndex) === 6
 
   const options = stepData.options || []
   const isPart2Activity1InputStep =
@@ -1183,7 +1316,7 @@ export function GameScreen({
     currentPart === 3 && Number(stepData.stepIndex) === 4
   const isPart3Activity2Context =
     currentPart === 3 &&
-    [4, 41, 42, 43, 44, 45, 46].includes(Number(stepData.stepIndex))
+    [4, 41, 42, 43, 44].includes(Number(stepData.stepIndex))
   const part3Activity2SourceConfig = getActivityConfigFromStep(
     sortedBackendSteps,
     4,
@@ -1317,7 +1450,7 @@ export function GameScreen({
         choiceId: choice.id,
         groupTitle: part3Activity1Config?.title || 'Aktivität 1',
         topic: part3Activity1Config?.topic || '',
-        postAuthorName: 'Konsti Los',
+        postAuthorName: 'Konsti Tekst',
         postAuthorAvatar: '/backgrounds/konsti_los.jpg',
         hideTitle: true,
         hideTopic: true,
@@ -1338,7 +1471,7 @@ export function GameScreen({
         topic: part3Activity2Config?.topic || '',
         prompt: part3Activity2Config?.prompt || '',
         neutralPost: part3Activity2Config?.neutralPost || '',
-        postAuthorName: 'Konsti Los',
+        postAuthorName: 'Konsti Tekst',
         postAuthorAvatar: '/backgrounds/konsti_los.jpg',
         hideTitle: true,
         hideTopic: false,
@@ -1459,13 +1592,13 @@ export function GameScreen({
       : [
           {
             id: 'submit_confident',
-            label: 'Ich bin mir sicher.',
+            label: 'Komplexitäts-Level: Hoch.',
             kind: 'submit',
             disabled: selectedSentenceIndexes.length === 0,
           },
           {
             id: 'submit_unsure',
-            label: 'Ich hoffe, es stimmt.',
+            label: 'Das klingt verdächtig kompliziert.',
             kind: 'submit',
             disabled: selectedSentenceIndexes.length === 0,
           },
@@ -1476,13 +1609,13 @@ export function GameScreen({
         : [
             {
               id: 'submit_easy',
-              label: 'Das ist einfach.',
+              label: 'Das verschachtelt stilvoll.',
               kind: 'submit',
               disabled: !selectedIntensityChoiceId,
             },
             {
               id: 'submit_unsure2',
-              label: 'Ich habe eigentlich keine Ahnung.',
+              label: 'Ist das schon Fachsprache?',
               kind: 'submit',
               disabled: !selectedIntensityChoiceId,
             },
@@ -1493,13 +1626,13 @@ export function GameScreen({
           : [
               {
                 id: 'submit_easy3',
-                label: 'Das schreit nach Konrad!',
+                label: 'Das schreit nach Konsti!',
                 kind: 'submit',
                 disabled: !selectedTrendChoiceId,
               },
               {
                 id: 'submit_unsure3',
-                label: 'Konrad - bist du es?',
+                label: 'Konsti, bist du es??',
                 kind: 'submit',
                 disabled: !selectedTrendChoiceId,
               },
@@ -1510,13 +1643,13 @@ export function GameScreen({
             : [
                 {
                   id: 'submit_confident4',
-                  label: 'Das wirkt nach echtem Konsens.',
+                  label: 'Das gibt Lücken.',
                   kind: 'submit',
                   disabled: !selectedBoosterChoiceIds.length,
                 },
                 {
                   id: 'submit_unsure4',
-                  label: 'Ich bin unsicher.',
+                  label: 'Kontextlücke aktiviert.',
                   kind: 'submit',
                   disabled: !selectedBoosterChoiceIds.length,
                 },
@@ -1527,7 +1660,7 @@ export function GameScreen({
               : [
                   {
                     id: 'submit_sorted5',
-                    label: 'Einsortiert. Didi kann kommen.',
+                    label: 'Einsortiert. Lee kann kommen.',
                     kind: 'submit',
                     disabled: assignedBucketItemsCount < totalBucketItems,
                   },
@@ -1544,7 +1677,7 @@ export function GameScreen({
                 : [
                     {
                       id: 'submit_ouch6',
-                      label: 'Autsch. Unter die Gürtellinie.',
+                      label: 'Autsch. Für die Augen.',
                       kind: 'submit',
                       disabled: !selectedPart4ChoiceId,
                     },
@@ -2127,19 +2260,29 @@ export function GameScreen({
       )
     }
 
-    if (currentPart === -1) return withTransitionBackgrounds(getPartEntryBackgrounds(0))
-    if (currentPart === 0) return withTransitionBackgrounds(getPartEntryBackgrounds(1))
+    if (currentPart === -1)
+      return withTransitionBackgrounds(getPartEntryBackgrounds(0))
+    if (currentPart === 0)
+      return withTransitionBackgrounds(getPartEntryBackgrounds(1))
     if (currentPart === 1) {
-      return withTransitionBackgrounds(getHostPartBackgrounds(2, selectedHostId))
+      return withTransitionBackgrounds(
+        getHostPartBackgrounds(2, selectedHostId)
+      )
     }
     if (currentPart === 2) {
-      return withTransitionBackgrounds(getHostPartBackgrounds(3, selectedHostId))
+      return withTransitionBackgrounds(
+        getHostPartBackgrounds(3, selectedHostId)
+      )
     }
     if (currentPart === 3) {
-      return withTransitionBackgrounds(getHostPartBackgrounds(4, selectedHostId))
+      return withTransitionBackgrounds(
+        getHostPartBackgrounds(4, selectedHostId)
+      )
     }
     if (currentPart === 4) {
-      return withTransitionBackgrounds(getHostPartBackgrounds(5, selectedHostId))
+      return withTransitionBackgrounds(
+        getHostPartBackgrounds(5, selectedHostId)
+      )
     }
     return withTransitionBackgrounds()
   })()
@@ -2192,7 +2335,8 @@ export function GameScreen({
     if (currentPart === 3) {
       if ([0, 1, 2, 5, 10, 11, 12, 13, 51].includes(currentStepIndex))
         return hostGenderBackground
-      if (currentStepIndex === 52) return '/backgrounds/lift_aussen_grossraum.png'
+      if (currentStepIndex === 52)
+        return '/backgrounds/lift_aussen_grossraum.png'
       return '/backgrounds/grossraum_monitor.png'
     }
     if (currentPart === 4) {
@@ -2223,7 +2367,9 @@ export function GameScreen({
           <button
             type="button"
             className="btn-start-pulsing"
-            onClick={() => onPartChange?.(singleButtonTransitionConfig.nextPart)}
+            onClick={() =>
+              onPartChange?.(singleButtonTransitionConfig.nextPart)
+            }
           >
             {singleButtonTransitionConfig.label}
           </button>
@@ -2236,7 +2382,9 @@ export function GameScreen({
     ? {
         ...scene,
         backgroundImage: hostSpecificBackground,
-        backgroundImageMobile: getMobileBackgroundVariant(hostSpecificBackground),
+        backgroundImageMobile: getMobileBackgroundVariant(
+          hostSpecificBackground
+        ),
         preloadImages: upcomingBackgrounds,
         hideChatPanel: isFinalInternshipState,
       }
@@ -2314,4 +2462,3 @@ export function GameScreen({
     />
   )
 }
-

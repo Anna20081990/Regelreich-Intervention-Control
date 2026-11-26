@@ -28,13 +28,13 @@ function resolveDisplaySpeakerName(hostId, speakerName) {
   const id = String(hostId || '').toLowerCase()
 
   if (id === 'conni' || normalizedName.toLowerCase().includes('conni')) return 'Conni Plex'
-  if (id === 'konsti' || normalizedName.toLowerCase().includes('konsti')) return 'Konsti Los'
+  if (id === 'konsti' || normalizedName.toLowerCase().includes('konsti')) return 'Konsti Tekst'
   if (id === 'lee' || normalizedName.toLowerCase().includes('lee')) return 'Lee Ott'
   if (id === 'emma' || normalizedName.toLowerCase().includes('emma')) return 'Conni Plex'
-  if (id === 'konrad' || normalizedName.toLowerCase().includes('konrad')) return 'Konsti Los'
+  if (id === 'konrad' || normalizedName.toLowerCase().includes('konrad')) return 'Konsti Tekst'
   if (id === 'didi' || normalizedName.toLowerCase().includes('didi')) return 'Lee Ott'
   if (id === 'clara' || normalizedName.toLowerCase().includes('clara')) return 'Klara Blick'
-  if (id === 'uwe' || normalizedName.toLowerCase().includes('uwe')) return 'Uwe-R. Blick'
+  if (id === 'uwe' || normalizedName.toLowerCase().includes('uwe')) return 'Uwe-R. Sicht'
   if (id === 'ambassador' || normalizedName.toLowerCase().includes('botschafter')) {
     return 'Botschafter Regelreich'
   }

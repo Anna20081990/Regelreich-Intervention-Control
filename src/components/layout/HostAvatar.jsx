@@ -32,7 +32,7 @@ function ClaraAvatar() {
 }
 
 function UweAvatar() {
-  return <img src="/backgrounds/uwe_blick_new.png" className="host-avatar__img" alt="Uwe R. Blick" />
+  return <img src="/backgrounds/uwe_blick_new.png" className="host-avatar__img" alt="Uwe-R. Sicht" />
 }
 
 function AmbassadorAvatar() {
@@ -44,7 +44,7 @@ function ConniAvatar() {
 }
 
 function KonstiAvatar() {
-  return <img src="/backgrounds/konsti_los.jpg" className="host-avatar__img" alt="Konsti Los" />
+  return <img src="/backgrounds/konsti_los.jpg" className="host-avatar__img" alt="Konsti Tekst" />
 }
 
 function LeeAvatar() {

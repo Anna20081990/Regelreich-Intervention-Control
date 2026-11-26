@@ -1,8 +1,4 @@
-/**
- * Teil 1: Konversation mit drei Interaktionsschleifen (erfunden, Skript folgt später).
- * Jeder Schritt: Sprechblasen (Größe dynamisch nach Textumfang) + Antwortoptionen.
- * nextStep = Index des nächsten Schritts, nextPart = Wechsel zu anderem Teil.
- */
+/** Fallback für Teil 1 nach dem Kontrollgruppen-Skript vom 23.11.2026. */
 export const PART1_CONVERSATION = [
   {
     stepIndex: 0,
@@ -16,19 +12,27 @@ export const PART1_CONVERSATION = [
       {
         characterId: 'clara',
         speakerName: 'Klara Blick',
-        text: 'Und ich bin Klara Blick. Ich sortiere, was davon übrig bleibt, wenn der Lärm weg ist.',
+        text: 'Und ich bin Klara Blick. Ich prüfe, was davon am Ende wirklich stimmt.',
         anchor: 'left',
       },
       {
         characterId: 'clara',
         speakerName: 'Klara Blick',
-        text: 'Wir haben schon auf Verstärkung gehofft – TikTalk produziert schneller Debatten, als wir Kaffee kochen können.',
+        text: 'Wir haben schon auf Verstärkung gehofft! \n\nTikTalk produziert schneller Debatten, als wir Kaffee kochen können.',
         anchor: 'left',
       },
     ],
     options: [
-      { id: 'workload', label: 'Das klingt nach viel Arbeit.', nextStep: 1 },
-      { id: 'coffee', label: 'Ich hoffe, es gibt wenigstens guten Kaffee.', nextStep: 1 },
+      {
+        id: 'workload',
+        label: 'Das klingt nach viel Arbeit.',
+        nextStep: 1,
+      },
+      {
+        id: 'coffee',
+        label: 'Ich hoffe, es gibt wenigstens guten Kaffee.',
+        nextStep: 1,
+      },
     ],
   },
   {
@@ -37,34 +41,38 @@ export const PART1_CONVERSATION = [
       {
         characterId: 'uwe',
         speakerName: 'Uwe-R. Sicht',
-        text: 'Arbeit ja. Panik nein.',
-        anchor: 'right',
+        text: 'Arbeit ja. Aber keine Sorge: Wir haben ein System.',
         showOnOptionId: 'workload',
+        anchor: 'right',
       },
       {
         characterId: 'clara',
         speakerName: 'Klara Blick',
-        text: 'Wir analysieren Muster. Und Muster lassen sich sortieren.',
-        anchor: 'left',
+        text: 'Und mit System lässt sich selbst das größte Kommentar-Chaos sortieren.',
         showOnOptionId: 'workload',
+        anchor: 'left',
       },
       {
         characterId: 'uwe',
         speakerName: 'Uwe-R. Sicht',
-        text: 'Der Kaffee ist solide.',
-        anchor: 'right',
+        text: 'Der Kaffee? Glatte 10 von 10.',
         showOnOptionId: 'coffee',
+        anchor: 'right',
       },
       {
         characterId: 'clara',
         speakerName: 'Klara Blick',
-        text: 'Aber spannender sind die Debatten.',
-        anchor: 'left',
+        text: 'Die Diskussionen auf TikTalk dagegen? Gerade eher 5 von 10. Deshalb sind wir hier.',
         showOnOptionId: 'coffee',
+        anchor: 'left',
       },
     ],
     options: [
-      { id: 'what_media_lab', label: 'Was genau macht das Media Lab?', nextStep: 2 },
+      {
+        id: 'what_media_lab',
+        label: 'Was genau macht das Media Lab?',
+        nextStep: 2,
+      },
     ],
   },
   {
@@ -75,30 +83,32 @@ export const PART1_CONVERSATION = [
         speakerName: 'Uwe-R. Sicht',
         text: 'Wir beobachten TikTalk nicht wegen der Themen.',
         anchor: 'right',
-        showOnOptionId: 'what_media_lab',
       },
       {
         characterId: 'clara',
         speakerName: 'Klara Blick',
-        text: 'Sondern wegen der Dynamiken.',
+        text: 'Uns interessiert weniger das WAS, sondern das WIE.',
         anchor: 'left',
-        showOnOptionId: 'what_media_lab',
       },
       {
         characterId: 'uwe',
         speakerName: 'Uwe-R. Sicht',
-        text: 'In den letzten Monaten sind uns drei Profile besonders aufgefallen: Emma Pör. Konrad Sens. Didi Fam.',
+        text: 'In den letzten Monaten sind uns drei Profile besonders aufgefallen: Conni Plex. Konsti Tekst. Lee Ott.',
         anchor: 'right',
       },
       {
         characterId: 'clara',
         speakerName: 'Klara Blick',
-        text: 'Intern nennen wir sie die notorischen Drei.',
+        text: 'Intern nennen wir sie nur: das Chaos-Trio.',
         anchor: 'left',
       },
     ],
     options: [
-      { id: 'not_fanclub', label: 'Ich ahne, das ist kein Fanclub.', nextStep: 3 },
+      {
+        id: 'not_fanclub',
+        label: 'Ich ahne, das ist kein Fanclub.',
+        nextStep: 3,
+      },
     ],
   },
   {
@@ -107,7 +117,7 @@ export const PART1_CONVERSATION = [
       {
         characterId: 'uwe',
         speakerName: 'Uwe-R. Sicht',
-        text: 'Sie haben eines gemeinsam: Sie wissen genau, wie man Debatten verschiebt.',
+        text: 'Fanclub eher nicht.\n\nAber sie haben eines gemeinsam: Sie wissen genau, wie man Diskussionen unnötig kompliziert macht.',
         anchor: 'right',
       },
       {
@@ -118,8 +128,16 @@ export const PART1_CONVERSATION = [
       },
     ],
     options: [
-      { id: 'solve_cases', label: 'Und ich soll die lösen?', nextStep: 4 },
-      { id: 'detective_work', label: 'Das klingt fast wie Detektivarbeit.', nextStep: 4 },
+      {
+        id: 'solve_cases',
+        label: 'Und ich soll die lösen?',
+        nextStep: 4,
+      },
+      {
+        id: 'detective_work',
+        label: 'Das klingt fast wie Detektivarbeit.',
+        nextStep: 4,
+      },
     ],
   },
   {
@@ -129,33 +147,37 @@ export const PART1_CONVERSATION = [
         characterId: 'uwe',
         speakerName: 'Uwe-R. Sicht',
         text: 'Ganz so dramatisch ist es nicht.',
-        anchor: 'right',
         showOnOptionId: 'solve_cases',
+        anchor: 'right',
       },
       {
         characterId: 'clara',
         speakerName: 'Klara Blick',
-        text: 'Aber ja. Du wirst ihre Strategien analysieren.',
-        anchor: 'left',
+        text: 'Aber ja. Du wirst ihre Tricks genauer unter die Lupe nehmen.',
         showOnOptionId: 'solve_cases',
+        anchor: 'left',
       },
       {
         characterId: 'uwe',
         speakerName: 'Uwe-R. Sicht',
-        text: 'Mit weniger Trenchcoat.',
-        anchor: 'right',
+        text: 'Ja, du wirst ihre Tricks genauer unter die Lupe nehmen.',
         showOnOptionId: 'detective_work',
+        anchor: 'right',
       },
       {
         characterId: 'clara',
         speakerName: 'Klara Blick',
-        text: 'Aber mit ähnlich viel Beobachtung.',
-        anchor: 'left',
+        text: 'Mit weniger Verfolgungsjagden. Aber mit genauso viel Blick fürs Detail.',
         showOnOptionId: 'detective_work',
+        anchor: 'left',
       },
     ],
     options: [
-      { id: 'what_do_i_get', label: 'Und was bekomme ich dafür?', nextStep: 5 },
+      {
+        id: 'what_do_i_get',
+        label: 'Und was bekomme ich dafür?',
+        nextStep: 5,
+      },
     ],
   },
   {
@@ -176,19 +198,21 @@ export const PART1_CONVERSATION = [
       {
         characterId: 'uwe',
         speakerName: 'Uwe-R. Sicht',
-        text: 'Vom Praktikum zur Analyse.',
+        text: 'Vom Praktikum zum Profi.',
         anchor: 'right',
-      },
-      {
-        characterId: 'clara',
-        speakerName: 'Klara Blick',
-        text: 'Und am Ende ganz nach oben.',
-        anchor: 'left',
       },
     ],
     options: [
-      { id: 'real_progress', label: 'Also ein echter Aufstieg?', nextStep: 6 },
-      { id: 'to_corner_office', label: 'Vom Keller ins Corner Office?', nextStep: 6 },
+      {
+        id: 'real_progress',
+        label: 'Also ein echter Aufstieg?',
+        nextStep: 6,
+      },
+      {
+        id: 'to_corner_office',
+        label: 'Vom Keller in die Chefetage?',
+        nextStep: 6,
+      },
     ],
   },
   {
@@ -199,32 +223,20 @@ export const PART1_CONVERSATION = [
         speakerName: 'Uwe-R. Sicht',
         text: 'So ist der Plan.',
         anchor: 'right',
-        showOnOptionId: 'real_progress',
       },
       {
         characterId: 'clara',
         speakerName: 'Klara Blick',
-        text: 'Kompetenz hat hier eine eigene Etagenstruktur.',
+        text: 'Bei uns gilt: Je mehr du draufhast, desto höher sitzt du.',
         anchor: 'left',
-        showOnOptionId: 'real_progress',
-      },
-      {
-        characterId: 'uwe',
-        speakerName: 'Uwe-R. Sicht',
-        text: 'Exakt.',
-        anchor: 'right',
-        showOnOptionId: 'to_corner_office',
-      },
-      {
-        characterId: 'clara',
-        speakerName: 'Klara Blick',
-        text: 'Wer Muster erkennt, kommt nach oben.',
-        anchor: 'left',
-        showOnOptionId: 'to_corner_office',
       },
     ],
     options: [
-      { id: 'who_guides_me', label: 'Und wer begleitet mich?', nextStep: 7 },
+      {
+        id: 'who_guides_me',
+        label: 'Und wer begleitet mich?',
+        nextStep: 7,
+      },
     ],
   },
   {
@@ -244,8 +256,16 @@ export const PART1_CONVERSATION = [
       },
     ],
     options: [
-      { id: 'clara', label: 'Klara Blick', nextStep: 8 },
-      { id: 'uwe', label: 'Uwe-R. Sicht', nextStep: 8 },
+      {
+        id: 'clara',
+        label: 'Klara Blick',
+        nextStep: 8,
+      },
+      {
+        id: 'uwe',
+        label: 'Uwe-R. Sicht',
+        nextStep: 8,
+      },
     ],
   },
   {
@@ -259,12 +279,23 @@ export const PART1_CONVERSATION = [
       },
     ],
     options: [
-      { id: 'finally', label: 'Na endlich!', nextPart: 2 },
-      { id: 'what_awaits_me', label: 'Was mich wohl erwartet…', nextPart: 2 },
+      {
+        id: 'finally',
+        label: 'Na endlich!',
+        nextPart: 2,
+      },
+      {
+        id: 'what_awaits_me',
+        label: 'Was mich wohl erwartet…',
+        nextPart: 2,
+      },
     ],
   },
 ]
 
 export function getPart1Step(stepIndex) {
-  return PART1_CONVERSATION[stepIndex] ?? PART1_CONVERSATION[0]
+  return (
+    PART1_CONVERSATION.find((step) => step.stepIndex === stepIndex) ??
+    PART1_CONVERSATION[0]
+  )
 }
