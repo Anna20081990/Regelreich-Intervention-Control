@@ -1,5 +1,5 @@
 /**
- * Szenen-Konfiguration für alle 5 Teile (inkl. Teil 5 – Corner Office).
+ * Szenen-Konfiguration für alle 5 Teile (inkl. Teil 5 – Kuppelsaal).
  * Default-Hintergrund: ein Bild für alle Teile; später pro Teil eigenes Bild möglich.
  */
 const DEFAULT_BACKGROUND = '/backgrounds/default-scene.png'
@@ -36,8 +36,9 @@ export const SCENES = [
       { id: 'uwe', name: 'Uwe-R. Sicht', avatarUrl: null, position: { x: '72%', y: '62%' }, align: 'right' },
     ],
     speechBubbles: [
-      { characterId: 'clara', speakerName: 'Clara', text: 'Willkommen vor dem Media Lab! Schön, dass ihr da seid. Hier startet euer Sommerpraktikum.', anchor: 'left' },
-      { characterId: 'uwe', speakerName: 'Uwe-R.', text: 'Moment, noch Fragen – dann wählt erst mal, mit wem ihr arbeiten wollt.', anchor: 'right' },
+      { characterId: 'uwe', speakerName: 'Uwe-R. Sicht', text: 'Ah. Du musst fürs Sommerpraktikum hier sein.\nIch bin Uwe-R. Sicht. Ich beobachte, was zwischen den Zeilen passiert.', anchor: 'right' },
+      { characterId: 'clara', speakerName: 'Klara Blick', text: 'Und ich bin Klara Blick. Ich prüfe, was davon am Ende wirklich stimmt.', anchor: 'left' },
+      { characterId: 'clara', speakerName: 'Klara Blick', text: 'Wir haben schon auf Verstärkung gehofft! \nTikTalk produziert schneller Debatten, als wir Kaffee kochen können.', anchor: 'left' },
     ],
     interaction: {
       options: [
@@ -55,7 +56,7 @@ export const SCENES = [
       { id: 'host', name: 'Host', avatarUrl: null, position: { x: '35%', y: '65%' }, align: 'left' },
     ],
     speechBubbles: [
-      { characterId: 'host', speakerName: 'Host', text: 'Im Keller geht es um Fallakte 1: Emma Pör. Hier liegt der Fokus auf emotionaler Zuspitzung – Stichwort Empörung.', anchor: 'left' },
+      { characterId: 'host', speakerName: 'Host', text: 'Willkommen im Keller.\nHier beginnt jede gute Analyse: zwischen schwachem Licht, Staub und alten Protokollen.', anchor: 'left' },
     ],
     interaction: {
       options: [
@@ -73,7 +74,7 @@ export const SCENES = [
       { id: 'host', name: 'Host', avatarUrl: null, position: { x: '50%', y: '63%' }, align: 'left' },
     ],
     speechBubbles: [
-      { characterId: 'host', speakerName: 'Host', text: 'Im Großraumbüro warten wir auf Fallakte 2: Konrad Sens. Thema: Mitläufereffekt und der Illusion von Konsens.', anchor: 'left' },
+      { characterId: 'host', speakerName: 'Host', text: 'Willkommen in deinem neuen Büro!\nHier ist es heller.\nUnd meistens etwas voller.', anchor: 'left' },
     ],
     interaction: {
       options: [
@@ -91,7 +92,8 @@ export const SCENES = [
       { id: 'host', name: 'Host', avatarUrl: null, position: { x: '65%', y: '64%' }, align: 'right' },
     ],
     speechBubbles: [
-      { characterId: 'host', speakerName: 'Host', text: 'Im Einzelbüro geht es um Didi Fam: Diskreditierung und Diffamierung. Angriffe auf Personen statt auf Argumente.', anchor: 'right' },
+      { characterId: 'host', speakerName: 'Host', text: 'Willkommen in deinem eigenen Büro!\nNur ein Schreibtisch.\nUnd ganz wichtig: nur eine Person pro Raum.', anchor: 'right' },
+      { characterId: 'host', speakerName: 'Host', text: 'Passend, denn in dieser Fallakte geht es genau darum:\nWenn es plötzlich nicht mehr um ein Thema geht, sondern um eine einzelne Person.', anchor: 'right' },
     ],
     interaction: {
       options: [
@@ -102,7 +104,7 @@ export const SCENES = [
   },
   {
     id: 5,
-    name: 'Corner Office – Abschluss',
+    name: 'Kuppelsaal – Abschluss',
     backgroundImage: '/backgrounds/Kuppelsaal_new.jpg',
     backgroundPlaceholder: 'linear-gradient(150deg, #1a2a4a 0%, #2d4a6e 35%, #4a6fa5 70%, #87CEEB 100%)',
     characters: [
@@ -110,8 +112,8 @@ export const SCENES = [
       { id: 'uwe', name: 'Uwe-R. Sicht', avatarUrl: null, position: { x: '75%', y: '62%' }, align: 'right' },
     ],
     speechBubbles: [
-      { characterId: 'clara', speakerName: 'Clara', text: 'Ihr habt alle drei Fallakten durchgearbeitet. Das Praktikum ist offiziell abgeschlossen.', anchor: 'left' },
-      { characterId: 'uwe', speakerName: 'Uwe-R.', text: 'Wir bieten euch eine feste Stelle im Media Lab an. Was sagt ihr?', anchor: 'right' },
+      { characterId: 'clara', speakerName: 'Klara Blick', text: 'Willkommen ganz oben!\nVon hier aus sieht Regelreich erstaunlich friedlich aus.', anchor: 'left' },
+      { characterId: 'uwe', speakerName: 'Uwe-R. Sicht', text: 'Kein Gefühlschaos in den Kommentaren. Keine künstlichen Mehrheiten. Keine persönlichen Angriffe.', anchor: 'right' },
     ],
     interaction: {
       options: [

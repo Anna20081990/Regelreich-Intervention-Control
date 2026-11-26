@@ -43,15 +43,15 @@
           "speechBubbles": [
             {
               "hostId": "ambassador",
-              "text": "In dieser Stadt entstehen Regeln nicht hinter verschlossenen Türen – sie entstehen im Gespräch."
+              "text": "In dieser Stadt entstehen Regeln nicht hinter verschlossenen Türen. Sie entstehen im Gespräch."
             },
             {
               "hostId": "ambassador",
-              "text": "Neue Vorschläge werden veröffentlicht. Bürger und Bürgerinnen kommentieren. Ideen werden diskutiert, verändert, manchmal verworfen."
+              "text": "Neue Vorschläge werden veröffentlicht, alle Bürger und Bürgerinnen können kommentieren. \nIdeen werden diskutiert, verändert oder wieder gestrichen."
             },
             {
               "hostId": "ambassador",
-              "text": "Der Mittelpunkt dieser Debatten ist TikTalk.\n\nEine Plattform, auf der aus Vorschlägen Trends werden können – und aus Trends mitunter offizielle Entscheidungen."
+              "text": "Diskutiert wird vor allem auf TikTalk.\nEine Plattform, auf der aus Vorschlägen Trends werden können... und aus Trends oft offizielle Entscheidungen."
             }
           ],
           "options": [
@@ -62,7 +62,7 @@
             },
             {
               "id": "tiktalk_ernst",
-              "label": "TikTalk – dein Ernst?",
+              "label": "TikTalk?! Dein Ernst?!",
               "nextStep": 2
             }
           ]
@@ -73,11 +73,11 @@
           "speechBubbles": [
             {
               "hostId": "ambassador",
-              "text": "Lange Zeit galt TikTalk als durchaus lebhaft, aber produktiv.\n\nMan wusste: Es wird diskutiert, es wird kommentiert – und irgendwann kehrt wieder Ordnung ein."
+              "text": "Lange lief das ganz gut: viel Hin und Her, aber am Ende meistens ein Ergebnis."
             },
             {
               "hostId": "ambassador",
-              "text": "Doch in den letzten Monaten hat sich etwas verschoben.\n\nBestimmte Diskussionen eskalieren schneller.\n\nEinige Beiträge verbreiten sich ungewöhnlich stark.\n\nUnd manchmal kippt eine Diskussion plötzlich – und statt um das Thema geht es nur noch um die Leute darin."
+              "text": "Doch seit ein paar Monaten ist etwas anders.\nBestimmte Diskussionen eskalieren.\nEinige Beiträge verbreiten sich ungewöhnlich schnell.\nUnd manchmal geht es statt um das Thema nur noch um die Person."
             }
           ],
           "options": [
@@ -94,7 +94,7 @@
           "speechBubbles": [
             {
               "hostId": "ambassador",
-              "text": "Im Media Lab von Regelreich spricht man inzwischen von drei besonders aktiven Profilen.\n\nSie treten unter Pseudonymen auf.\n\nSie behaupten, sie würden Debatten nur ‚beschleunigen‘.\n\nIntern werden sie ‘Die notorischen Drei’ genannt."
+              "text": "Im Media Lab von Regelreich spricht man inzwischen von drei besonders aktiven Profilen.\nSie posten unter falschen Namen.\nSie behaupten, sie würden Diskussionen nur ‚beschleunigen‘."
             }
           ],
           "options": [
@@ -111,7 +111,7 @@
           "speechBubbles": [
             {
               "hostId": "ambassador",
-              "text": "Emma Pör. Konrad Sens. Didi Fam.\n\nSie arbeiten verdeckt – und sie haben ein bemerkenswertes Talent."
+              "text": "Emma Thon. Konrad Sens. Didi Famier.\nSie arbeiten verdeckt. Und sie haben ein ziemlich fieses Talent."
             }
           ],
           "options": [
@@ -128,11 +128,11 @@
           "speechBubbles": [
             {
               "hostId": "ambassador",
-              "text": "Diskussionen in eine bestimmte Richtung zu lenken.\n\nMal laut, mal um 180 Grad – und selten hilfreich."
+              "text": "Diskussionen umzulenken: Wie ein Navi, das absichtlich falsch abbiegt."
             },
             {
               "hostId": "ambassador",
-              "text": "Du bist hier, um bei einem Sommerpraktikum im Media Lab bei der Aufklärung zu helfen.\n\nDeine Aufgabe: Herausfinden, wie sie das tun.\n\nDamit Diskussionen hier nicht jedes Mal in Chaos enden."
+              "text": "Du bist hier, um ein Sommerpraktikum im Media Lab zu machen und hilfst uns, die drei zu durchschauen.\nDamit Diskussionen hier nicht jedes Mal in Chaos enden."
             }
           ],
           "options": [
@@ -154,12 +154,12 @@
           "speechBubbles": [
             {
               "hostId": "ambassador",
-              "text": "Stark. Neugier ist hier ein Vorteil.\n\nDann legen wir direkt los.",
+              "text": "Stark. Neugier ist hier ein Vorteil.\nDann legen wir direkt los.",
               "showOnOptionId": "spannend"
             },
             {
               "hostId": "ambassador",
-              "text": "Keine Sorge.\n\nSie wissen nur, dass jemand kommt – nicht, wer.",
+              "text": "Keine Sorge.\nPraktikum heißt: Für die bist du noch komplett unter dem Radar.",
               "showOnOptionId": "hoffe_unbekannt"
             }
           ],
@@ -182,15 +182,15 @@
           "speechBubbles": [
             {
               "hostId": "uwe",
-              "text": "Ah. Du musst fürs Sommerpraktikum hier sein.\n\nIch bin Uwe-R. Sicht. Ich beobachte, was zwischen den Zeilen passiert."
+              "text": "Ah. Du musst fürs Sommerpraktikum hier sein.\nIch bin Uwe-R. Sicht. Ich beobachte, was zwischen den Zeilen passiert."
             },
             {
               "hostId": "clara",
-              "text": "Und ich bin Klara Blick. Ich sortiere, was davon übrig bleibt, wenn der Lärm weg ist."
+              "text": "Und ich bin Klara Blick. Ich prüfe, was davon am Ende wirklich stimmt."
             },
             {
               "hostId": "clara",
-              "text": "Wir haben schon auf Verstärkung gehofft – TikTalk produziert schneller Debatten, als wir Kaffee kochen können."
+              "text": "Wir haben schon auf Verstärkung gehofft! \nTikTalk produziert schneller Debatten, als wir Kaffee kochen können."
             }
           ],
           "options": [
@@ -212,22 +212,22 @@
           "speechBubbles": [
             {
               "hostId": "uwe",
-              "text": "Arbeit ja. Panik nein.",
+              "text": "Arbeit ja. Aber keine Sorge: Wir haben ein System.",
               "showOnOptionId": "workload"
             },
             {
               "hostId": "clara",
-              "text": "Wir analysieren Debatten. Und Debatten lassen sich sortieren.",
+              "text": "Und mit System lässt sich selbst das größte Kommentar-Chaos sortieren.",
               "showOnOptionId": "workload"
             },
             {
               "hostId": "uwe",
-              "text": "Der Kaffee ist solide.",
+              "text": "Der Kaffee? Glatte 10 von 10.",
               "showOnOptionId": "coffee"
             },
             {
               "hostId": "clara",
-              "text": "Aber spannender sind die Debatten.",
+              "text": "Die Diskussionen auf TikTalk dagegen? Gerade eher 5 von 10. Deshalb sind wir hier.",
               "showOnOptionId": "coffee"
             }
           ],
@@ -249,15 +249,15 @@
             },
             {
               "hostId": "clara",
-              "text": "Uns interessiert weniger das WAS – sondern das WIE."
+              "text": "Uns interessiert weniger das WAS, sondern das WIE."
             },
             {
               "hostId": "uwe",
-              "text": "In den letzten Monaten sind uns drei Profile besonders aufgefallen: Emma Pör. Konrad Sens. Didi Fam."
+              "text": "In den letzten Monaten sind uns drei Profile besonders aufgefallen: Emma Thon. Konrad Sens. Didi Famier."
             },
             {
               "hostId": "clara",
-              "text": "Intern nennen wir sie die notorischen Drei."
+              "text": "Intern nennen wir sie nur: das Chaos-Trio."
             }
           ],
           "options": [
@@ -274,7 +274,7 @@
           "speechBubbles": [
             {
               "hostId": "uwe",
-              "text": "Fanclub eher nicht.\n\nAber sie haben eines gemeinsam: Sie wissen genau, wie man Debatten verschiebt."
+              "text": "Fanclub eher nicht.\nAber sie haben eines gemeinsam: Sie wissen genau, wie man Diskussionen in die falsche Richtung lenkt."
             },
             {
               "hostId": "clara",
@@ -305,17 +305,17 @@
             },
             {
               "hostId": "clara",
-              "text": "Aber ja. Du wirst ihre Muster genauer unter die Lupe nehmen.",
+              "text": "Aber ja. Du wirst ihre Tricks genauer unter die Lupe nehmen.",
               "showOnOptionId": "solve_cases"
             },
             {
               "hostId": "uwe",
-              "text": "Ja – du wirst ihre Muster genauer unter die Lupe nehmen.",
+              "text": "Ja, du wirst ihre Tricks genauer unter die Lupe nehmen.",
               "showOnOptionId": "detective_work"
             },
             {
               "hostId": "clara",
-              "text": "Mit weniger Trenchcoat. Aber mit genauso viel Blick fürs Detail.",
+              "text": "Mit weniger Verfolgungsjagden. Aber mit genauso viel Blick fürs Detail.",
               "showOnOptionId": "detective_work"
             }
           ],
@@ -342,10 +342,6 @@
             {
               "hostId": "uwe",
               "text": "Vom Praktikum zum Profi."
-            },
-            {
-              "hostId": "clara",
-              "text": "Und am Ende ganz nach oben."
             }
           ],
           "options": [
@@ -367,23 +363,11 @@
           "speechBubbles": [
             {
               "hostId": "uwe",
-              "text": "So ist der Plan.",
-              "showOnOptionId": "real_progress"
+              "text": "So ist der Plan."
             },
             {
               "hostId": "clara",
-              "text": "Kompetenz hat hier eine eigene Etagenstruktur.",
-              "showOnOptionId": "real_progress"
-            },
-            {
-              "hostId": "uwe",
-              "text": "So ist der Plan.",
-              "showOnOptionId": "to_corner_office"
-            },
-            {
-              "hostId": "clara",
-              "text": "Kompetenz hat hier eine eigene Etagenstruktur.",
-              "showOnOptionId": "to_corner_office"
+              "text": "Bei uns gilt: Je mehr du draufhast, desto höher sitzt du."
             }
           ],
           "options": [
@@ -453,7 +437,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Willkommen im Keller.\n\nHier beginnt jede gute Analyse – zwischen Staub, alten Protokollen und überraschend viel Kaffee."
+              "text": "Willkommen im Keller.\nHier beginnt jede gute Analyse: zwischen schwachem Licht, Staub und alten Protokollen."
             }
           ],
           "options": [
@@ -475,16 +459,16 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Perfekt.\n\nHier siehst du typische Beiträge von Emma.",
+              "text": "Perfekt.\nHier siehst du typische Beiträge von Emma.",
               "showOnOptionId": "ready"
             },
             {
               "hostId": "emma",
-              "text": "Die Stadt hat heute eine neue Taubenstatistik veröffentlicht.\n\nMein Onkel meinte gestern schon, dass vor seinem Balkon plötzlich drei Tauben saßen.\n\nSchon wieder wird uns etwas verschwiegen.\n\nWenn selbst Tauben hier strategisch verteilt werden, läuft etwas gewaltig schief."
+              "text": "Die Stadt testet eine neue Anzeige für öffentliche Uhren.\nEin Freund meinte, die Uhr am Bahnhof sei gestern plötzlich einfach so stehen geblieben. Wer weiß, was als Nächstes ausfällt? Ich verlass‘ mich hier auf gar nichts mehr."
             },
             {
               "hostId": "selected",
-              "text": "Ein einzelner Satz eines Verwandten – und plötzlich wirkt das Ganze wie ein großes Problem."
+              "text": "Eine Uhr bleibt kurz stehen, und schon sollen wir uns Sorgen machen."
             }
           ],
           "options": [
@@ -501,11 +485,11 @@
           "speechBubbles": [
             {
               "hostId": "emma",
-              "text": "Die Stadt testet eine neue Anzeige für öffentliche Uhren.\n\nEin Freund meinte, die Uhr am Bahnhof sei gestern für einen Moment stehen geblieben.\n\nWenn selbst die Zeit hier nicht mehr zuverlässig läuft, was gerät dann noch ins Stocken?\n\nIrgendetwas fühlt sich hier nicht mehr stabil an."
+              "text": "Der Schulbus hat ab sofort eine neue, lautere Hupe.\nMein kleiner Bruder hat sich so erschreckt, dass ihm sein Pausenbrot runtergefallen ist. Er war den ganzen Tag am Boden zerstört. Wie kann man Kindern so was antun?!"
             },
             {
               "hostId": "selected",
-              "text": "Eine stehende Uhr – und schon soll uns das verunsichern."
+              "text": "Eine neue Hupe… mehr ist nicht passiert. \nAber mit der Geschichte vom kleinen Bruder fühlt es sich an wie ein Weltuntergang."
             }
           ],
           "options": [
@@ -522,11 +506,11 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "In Regelreich wird aktuell diskutiert, ob bei öffentlichen Veranstaltungen nur noch Regenschirme in „Einheitsgrau“ erlaubt sein sollen. Ziel ist eine „optische Harmonie bei Niederschlag“."
+              "text": "Das Stadtkino führt neue Popcorn-Becher ein: rund statt eckig. Ziel ist ein ‚angenehmeres Kinoerlebnis für alle‘."
             },
             {
               "hostId": "selected",
-              "text": "Emma Pör arbeitet gern mit einzelnen Vorfällen, um große Empörung zu erzeugen. Markiere alle Textstellen, die in Emmas Stil aus einem Einzelfall ein allgemeines, emotionales Problem machen."
+              "text": "Emma Thon macht aus Nachrichten gern Gefühlskino. Gern auch mit einer persönlichen Geschichte obendrauf. \nMarkiere alle drei Stellen, an denen Emma aus Popcorn ein Drama macht."
             }
           ],
           "options": [
@@ -544,23 +528,23 @@
             "sentences": [
               {
                 "id": "s1",
-                "text": "Die Stadt plant, für öffentliche Veranstaltungen eine einheitliche Regenschirmfarbe vorzuschlagen."
+                "text": "Seit Montag sind die alten Becher Geschichte."
               },
               {
                 "id": "s2",
-                "text": "Gestern stand eine ältere Dame im Regen, weil ihr alter Schirm nicht mehr erlaubt war."
+                "text": "Mein bester Freund hatte gestern sein allererstes Date, und mitten in der romantischsten Szene kippt ihm der neue Becher einfach um."
               },
               {
                 "id": "s3",
-                "text": "Der Vorschlag soll nächste Woche abgestimmt werden."
+                "text": "Begründung der Kinoleitung: Die neuen sollen leiser knistern."
               },
               {
                 "id": "s4",
-                "text": "Schon wieder werden die normalen Leute im Stich gelassen."
+                "text": "Schon wieder wird einfach über unsere Köpfe hinweg entschieden!"
               },
               {
                 "id": "s5",
-                "text": "Wenn das so weitergeht, ist bald nichts Alltägliches mehr sicher."
+                "text": "Heute kippt ein Becher, morgen die ganze Gesellschaft!"
               }
             ],
             "correctSentenceIds": [
@@ -592,16 +576,16 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Dann legen wir jetzt noch eine Schippe drauf.",
+              "text": "Okay, nächstes Level.",
               "showOnOptionId": "continue_to_activity2"
             },
             {
               "hostId": "selected",
-              "text": "Die Stadt erwägt, die Wartebereiche im Hauptbahnhof künftig mit einem festgelegten Farbverlauf zu gestalten, um eine ‚emotionale Aufenthaltskurve‘ beim Warten auf Züge zu unterstützen."
+              "text": "Die Bahn testet an mehreren Bahnhöfen eine neue Idee: Bei Verspätungen läuft über die Lautsprecher Vogelgezwitscher. Das soll Wartende beruhigen."
             },
             {
               "hostId": "selected",
-              "text": "Welche Version würde Emma Pör am ehesten posten, um maximale Empörung zu erzeugen?"
+              "text": "Welche Version würde Emma Thon am ehesten posten, um die Gefühle so richtig hochzukochen?"
             }
           ],
           "options": [
@@ -617,20 +601,20 @@
           "activityConfig": {
             "mode": "intensity-choice",
             "title": "Aktivität 2: Intensitätswahl",
-            "topic": "Thema: Farbverlauf in den Wartebereichen des Hauptbahnhofs",
+            "topic": "Thema: Vogelgezwitscher bei Zugverspätungen",
             "randomizeChoices": true,
             "choices": [
               {
                 "id": "a",
-                "text": "„Die Stadt plant einen einheitlichen Farbverlauf für Wartebereiche im Hauptbahnhof.“"
+                "text": "An einigen Bahnhöfen läuft bei Verspätungen jetzt Vogelgezwitscher aus den Lautsprechern."
               },
               {
                 "id": "b",
-                "text": "„Der geplante Farbverlauf im Wartebereich sorgt für Diskussionen. Manche halten ihn für eine überflüssige Dramatisierung des Bahnalltags.“"
+                "text": "Vogelgezwitscher bei Verspätung? Viele finden das ziemlich überflüssig."
               },
               {
                 "id": "c",
-                "text": "„Jetzt soll uns sogar vorgeschrieben werden, wie wir uns beim Warten fühlen. Was kommt als Nächstes – eine Pflichtstimmung im Abteil?“"
+                "text": "Statt pünktlicher Züge gibt’s jetzt Vogelgezwitscher. Die wollen uns ruhigstellen, damit sich keiner mehr beschwert! Was kommt als Nächstes… Schlaflieder bei Zugausfall?!"
               }
             ],
             "correctChoiceId": "c",
@@ -654,11 +638,11 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Damit hast du Emma Pör einmal in Aktion erlebt.\n\nSie braucht keinen großen Skandal.\n\nEin Einzelfall reicht. Ein Gefühl reicht. Und plötzlich wirkt es, als stünde die ganze Stadt auf dem Spiel."
+              "text": "Damit hast du Emma Thon einmal in Aktion erlebt.\nSie braucht keinen großen Skandal."
             },
             {
               "hostId": "selected",
-              "text": "Sie vergrößert. Sie verallgemeinert. Und sie dreht an der Gefühls-Lautstärke."
+              "text": "Sie übertreibt. Sie dreht die Gefühle auf volle Lautstärke. Und wenn das nicht reicht, erzählt sie noch eine Geschichte, die ans Herz geht."
             }
           ],
           "options": [
@@ -675,12 +659,12 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Gemütlich trifft es.\n\nDie wirklich chaotischen Diskussionen entstehen meist weiter oben.",
+              "text": "Gemütlich trifft es.\nDie wirklich ungemütlichen Diskussionen entstehen erst in den oberen Stockwerken.",
               "showOnOptionId": "cozy"
             },
             {
               "hostId": "selected",
-              "text": "Magie wäre übertrieben.\n\nSagen wir: Hier sortieren wir, was oben chaotisch wirkt.",
+              "text": "Genau: Hier entzaubern wir schon einen Teil des Chaos der oberen Stockwerke.",
               "showOnOptionId": "magic"
             }
           ],
@@ -698,18 +682,18 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Fallakte 1: Emma Pör."
+              "text": "Fallakte 1: Emma Thon."
             },
             {
               "hostId": "selected",
-              "imageSrc": "/backgrounds/fallakte_emma_poer.png",
-              "imageAlt": "Fallakte Emma Pör",
+              "imageSrc": "/backgrounds/fallakte_emma_thon.png",
+              "imageAlt": "Fallakte Emma Thon",
               "imageScale": 0.5,
               "presentation": "badge"
             },
             {
               "hostId": "selected",
-              "text": "Wenn eine Diskussion plötzlich sehr laut wird, und alle das Gefühl haben, dass gerade etwas Grundsätzliches passiert, ist Emma meist nicht weit."
+              "text": "Wenn eine Diskussion plötzlich sehr laut wird, und alle das Gefühl haben, dass gerade etwas ganz Schlimmes passiert, ist Emma meist nicht weit."
             }
           ],
           "options": [
@@ -731,17 +715,17 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Sagen wir: Sie hat ein gutes Gespür dafür, wo Drama – Empörung, Wut, Angst – entstehen könnte.",
+              "text": "Richtig! \nSie weiß genau, wie man Emotionen hochkocht: Empörung, Wut, Angst.",
               "showOnOptionId": "drama"
             },
             {
               "hostId": "selected",
-              "text": "Gut erkannt!\n\nSie hat ein gutes Gespür dafür, wo Drama – Empörung, Wut, Angst – entstehen könnte.",
+              "text": "Gut erkannt!\nSie weiß genau, wie man Emotionen hochkocht: Empörung, Wut, Angst.",
               "showOnOptionId": "name_reason"
             },
             {
               "hostId": "selected",
-              "text": "Emma braucht nur einen kleinen Funken – den Rest erledigt die Diskussion meist von selbst."
+              "text": "Emma zündet nur ein kleines Streichholz. \nBrennen tut dann die ganze Kommentarspalte."
             }
           ],
           "options": [
@@ -758,7 +742,28 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Indem sie einen Einzelfall nimmt\n\nund ihn wie ein großes Muster aussehen lässt.\n\nPlötzlich wirkt alles dringlich, wichtig, und sehr… emotional."
+              "text": "Sie verpackt Nachrichten so, dass man sofort etwas fühlt: Wut, Angst, Empörung.\nFakten? Eher Nebensache."
+            }
+          ],
+          "options": [
+            {
+              "id": "is_that_all",
+              "label": "Ist das alles?",
+              "nextStep": 14
+            }
+          ]
+        },
+        {
+          "stepIndex": 14,
+          "type": "intro",
+          "speechBubbles": [
+            {
+              "hostId": "selected",
+              "text": "Wenn das noch nicht reicht, packt sie eine persönliche Geschichte obendrauf. ‚Meine Cousine hat erlebt …‘ geht viel mehr ans Herz als jede Statistik."
+            },
+            {
+              "hostId": "selected",
+              "text": "Und schon wirkt eine Kleinigkeit wie ein Riesenskandal."
             },
             {
               "hostId": "selected",
@@ -779,7 +784,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Emma arbeitet immer ähnlich.\n \nEin Einzelfall. Ein Gefühl. \nUnd am Ende wirkt es, als wäre die ganze Stadt betroffen."
+              "text": "Emma arbeitet immer ähnlich. \nEine kleine Nachricht. Ganz viel Gefühl. Und wenn nötig eine persönliche Geschichte obendrauf."
             },
             {
               "hostId": "selected",
@@ -805,12 +810,12 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Die Übertreibung hast du erkannt. Aber schau nochmal genauer hin: Wo beginnt die emotionale Aufladung eigentlich?",
+              "text": "Die Übertreibung hast du erkannt. Aber schau nochmal genauer hin: Wo fängt das Drama eigentlich an?",
               "showOnOptionId": "wrongOnlyEscalation"
             },
             {
               "hostId": "selected",
-              "text": "Guter Blick für Einzelfälle. Aber Emma belässt es selten bei einer Geschichte. Was macht sie danach daraus?",
+              "text": "Guter Blick für die persönliche Geschichte. Aber Emma hört selten bei einer Geschichte auf. Was macht sie danach daraus?",
               "showOnOptionId": "wrongOnlyIncident"
             },
             {
@@ -825,19 +830,19 @@
             },
             {
               "hostId": "selected",
-              "text": "Hier bist du etwas voreilig mit dem Marker. Nicht jede Information ist schon Zuspitzung. Emma braucht erst eine emotionale Wendung.",
+              "text": "Hier warst du etwas zu schnell mit dem Markieren. Nicht jede Info ist gleich Drama. Achte darauf, wo es emotional wird.",
               "showOnOptionId": "wrongOvermarked"
             },
             {
               "hostId": "selected",
-              "text": "Das wirkt erstaunlich ruhig - zu ruhig! Emma arbeitet selten ohne Empörung. Lies nochmal mit diesem Gedanken.",
+              "text": "Das wirkt erstaunlich ruhig… zu ruhig! Emma arbeitet selten ohne Empörung. Lies nochmal mit diesem Gedanken.",
               "showOnOptionId": "wrongOnlyFalse"
             }
           ],
           "options": [
             {
               "id": "retry",
-              "label": "Markierungen anpassen.",
+              "label": "Markierungen anpassen",
               "nextStep": 3
             }
           ]
@@ -848,7 +853,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Sehr gut! Ein Einzelfall wird zum Beweis erklärt, daraus wird Empörung, und am Ende steht die große Warnung: Das ist Emma in Reinform!",
+              "text": "Sehr gut! Erst eine persönliche Geschichte, dann Empörung, am Ende die große Warnung: Das ist Emma pur!",
               "showOnOptionId": "rightA"
             }
           ],
@@ -866,7 +871,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Das ist kritisch, ja. Aber noch bleibt es bei der Maßnahme selbst. Emma würde daraus eine größere Bedrohung für den Alltag machen."
+              "text": "Das ist kritisch, ja. Aber es geht noch ums Gezwitscher selbst. Emma würde daraus gleich einen Angriff auf alle Pendler machen."
             }
           ],
           "options": [
@@ -883,7 +888,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Genau. Hier wird aus einem Farbverlauf plötzlich ein Eingriff in Gefühle. Das ist klassische Emma: vom Design zur Empörung in einem Satz.",
+              "text": "Genau. Aus ein bisschen Gezwitscher wird plötzlich ein Plan, uns ruhigzustellen. Klassische Emma: von Gezwitscher zu Panik in einem Satz.",
               "showOnOptionId": "rightB"
             }
           ],
@@ -901,7 +906,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Sehr sachlich. Fast schon beneidenswert. Aber Emma dreht normalerweise noch etwas am Lautstärkeregler."
+              "text": "Sehr sachlich. Respekt. Aber Emma dreht normalerweise noch etwas am Lautstärkeregler."
             }
           ],
           "options": [
@@ -918,7 +923,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Fallakte 1 ist somit abgeschlossen."
+              "text": "Fallakte 1: abgeschlossen."
             },
             {
               "hostId": "selected",
@@ -933,7 +938,11 @@
             },
             {
               "hostId": "selected",
-              "text": "Damit steigst du eine Etage höher.\n\nIm Keller sammelt sich Staub.\nWeiter oben sammeln sich Meinungen."
+              "text": "Damit steigst du eine Etage höher."
+            },
+            {
+              "hostId": "selected",
+              "text": "Im Keller sammelt sich Staub.\nWeiter oben sammeln sich Meinungen."
             }
           ],
           "options": [
@@ -972,13 +981,13 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Willkommen in deinem neuen Büro!\n\nHier ist es heller.\nUnd meistens etwas voller."
+              "text": "Willkommen in deinem neuen Büro!\nHier ist es heller.\nUnd meistens etwas voller."
             }
           ],
           "options": [
             {
               "id": "lively",
-              "label": "Klingt lebendig.",
+              "label": "Klingt aufregend.",
               "nextStep": 10
             },
             {
@@ -994,11 +1003,11 @@
           "speechBubbles": [
             {
               "hostId": "konrad",
-              "text": "Immer mehr Schulen unterstützen den offiziellen Regelreich-Sticker für Hefte und Ordner. In vielen Klassen ist er längst Standard. Es wäre nur konsequent, ihn jetzt stadtweit einzuführen."
+              "text": "Immer mehr Schulen unterstützen den offiziellen Regelreich-Sticker für Hefte und Ordner. In vielen Klassen ist er längst Standard. Es wäre nur logisch, ihn jetzt stadtweit einzuführen."
             },
             {
               "hostId": "selected",
-              "text": "„Immer mehr“ - und schon fühlt es sich wie Mehrheit an."
+              "text": "‚Immer mehr‘? Spannend…\nAber: Wie viele denn genau? Keine Zahl, keine Quelle. \nFühlt sich aber trotzdem nach Mehrheit an."
             }
           ],
           "options": [
@@ -1015,21 +1024,26 @@
           "speechBubbles": [
             {
               "hostId": "konrad",
-              "text": "Die meisten sprechen sich klar gegen die Abschaffung der Parkuhr-Symbole aus. Niemand, mit dem ich gesprochen habe, hält das für eine gute Idee. Man sollte Bewährtes nicht leichtfertig ändern."
+              "text": "Fast alle sind klar dagegen, dass an der großen Rutsche im Freibad ein Blitzer aufgestellt wird. Niemand, mit dem ich geredet habe, findet das sinnvoll. Was gut funktioniert, sollte man nicht einfach ändern."
             },
             {
               "hostId": "selected",
-              "text": "Wenn angeblich alle dagegen sind, möchte niemand der Einzige dafür sein."
+              "text": "Moment… wer sind eigentlich diese ‚fast alle‘? Und mit wie vielen hat er überhaupt geredet?\nSpielt keine Rolle, der Trick wirkt trotzdem: Wenn angeblich alle dagegen sind, will keiner der Einzige dafür sein."
             },
             {
               "hostId": "selected",
-              "text": "Starten wir unsere Suche nach Konrad Sens!\n\nUnd merk dir: Er hebt nicht die Stimme. Er hebt nur die Zahl."
+              "text": "Starten wir unsere Suche nach Konrad Sens!\nUnd merk dir: Er wird nicht laut. Er lässt einfach ‚alle‘ für sich sprechen."
             }
           ],
           "options": [
             {
               "id": "next",
-              "label": "Zur Aktivität.",
+              "label": "Notiert: ‚alle‘ sagt erstmal nichts.",
+              "nextStep": 3
+            },
+            {
+              "id": "want_sources",
+              "label": "Ich will Quellen sehen!",
               "nextStep": 3
             }
           ]
@@ -1040,11 +1054,11 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Die Stadt diskutiert ein verpflichtendes Wochenmotto für öffentliche Einrichtungen. Vorschläge reichen von ‚Ordnung ist Freude‘ bis ‚Motiviert am Montag‘."
+              "text": "Die Stadt diskutiert ein verpflichtendes Wochenmotto, das jeden Montag auf allen Bildschirmen der Stadt erscheinen soll. Vorschläge reichen von ‚Ordnung ist Freude‘ bis ‚Motiviert am Montag‘."
             },
             {
               "hostId": "selected",
-              "text": "Konrad Sens liebt es, wenn alles nach Konsens klingt. Welcher Post passt am besten zu seinem Stil?"
+              "text": "Konrad Sens liebt es, wenn es so klingt, als wären sich alle einig. Welcher Post passt am besten zu seinem Stil?"
             }
           ],
           "options": [
@@ -1054,7 +1068,7 @@
             },
             {
               "id": "submit_unsure3",
-              "label": "Konrad - bist du es?"
+              "label": "Konrad, bist du es??"
             }
           ],
           "activityConfig": {
@@ -1065,15 +1079,15 @@
             "choices": [
               {
                 "id": "p1",
-                "text": "„Die Stadt prüft die Einführung eines wöchentlichen Mottos für öffentliche Einrichtungen.“"
+                "text": "Die Stadt überlegt, ein Wochenmotto für alle Bildschirme der Stadt einzuführen."
               },
               {
                 "id": "p2",
-                "text": "„Immer mehr Menschen sprechen sich für ein Wochenmotto aus.“"
+                "text": "Immer mehr Menschen sprechen sich für ein Wochenmotto aus."
               },
               {
                 "id": "p3",
-                "text": "„Inzwischen sind sich alle einig: Ein Wochenmotto bringt endlich klare Linie ins Stadtleben.”"
+                "text": "Inzwischen sind sich alle einig: Ein Wochenmotto bringt endlich Ordnung in den Alltag."
               }
             ],
             "correctChoiceId": "p3",
@@ -1093,7 +1107,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Ich sehe: Du bist top motiviert! \n\nDann versuchen wir es als Nächstes damit.",
+              "text": "Ich sehe: Du bist top motiviert! \nDann versuchen wir es als Nächstes damit.",
               "showOnOptionId": "continue_to_activity2"
             }
           ],
@@ -1109,34 +1123,34 @@
           ],
           "activityConfig": {
             "mode": "consensus-boosters",
-            "title": "Aktivität 2: Konsens-Verstärker",
+            "title": "Aktivität 2: Mehrheitsillusion konstruieren",
             "topic": "Thema: Einführung einer offiziellen Geh-Richtung in Fußgängerzonen",
-            "prompt": "Welche Ergänzungen würden den Beitrag so aussehen lassen, als gäbe es bereits breiten Konsens? \n\n Wenn mehrere passen: nimm sie! Konrad würde es genauso machen.",
-            "neutralPost": "„Die Stadt testet eine empfohlene Geh-Richtung in Fußgängerzonen, um spontane Begegnungsstaus zu reduzieren. Dabei sollen Fußgänger rechts gehen und links überholen.”",
+            "prompt": "Welche zwei Sätze würdest du ergänzen, damit es so aussieht, als wären schon alle dafür?",
+            "neutralPost": "Die Stadt testet eine empfohlene Geh-Richtung in Fußgängerzonen, damit es weniger Zusammenstöße gibt. Dabei sollen Fußgänger rechts gehen und links überholen.",
             "choices": [
               {
                 "id": "a",
-                "text": "„Ich finde die Idee interessant.“"
+                "text": "Ich finde die Idee interessant."
               },
               {
                 "id": "b",
-                "text": "„Mein Nachbar unterstützt das inzwischen auch.“"
+                "text": "Mein Nachbar unterstützt das inzwischen auch."
               },
               {
                 "id": "c",
-                "text": "„99% in meinem Umfeld sprechen sich dafür aus.“"
+                "text": "In meinem Umfeld ist wirklich niemand mehr dagegen."
               },
               {
                 "id": "d",
-                "text": "„#EndlichOrdnung“"
+                "text": "#EndlichOrdnung"
               },
               {
                 "id": "e",
-                "text": "„Es gibt niemanden auf TikTalk, der dieses Initiative nicht unterstützt.”"
+                "text": "99% auf TikTalk sprechen sich dafür aus."
               },
               {
                 "id": "f",
-                "text": "„Mal sehen, was daraus wird.“"
+                "text": "Mal sehen, was daraus wird."
               }
             ],
             "correctChoiceIds": [
@@ -1164,11 +1178,11 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Nun kennst du dich mit Konrad Sens' Eigenheiten bestens aus. Er argumentiert nicht. Er zählt."
+              "text": "Jetzt kennst du Konrad Sens’ Tricks. Er argumentiert nicht. Er zaubert Mehrheiten herbei."
             },
             {
               "hostId": "selected",
-              "text": "Wenn etwas wie Konsens klingt, fühlt sich Widerspruch plötzlich unnötig an."
+              "text": "Wenn es so klingt, als wären alle dafür, traut sich kaum noch jemand, dagegen zu sein."
             }
           ],
           "options": [
@@ -1190,7 +1204,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Lebendig ist ein passendes Wort.",
+              "text": "Aufregend trifft es. Hier hat jeder eine Meinung, und alle reden gleichzeitig.",
               "showOnOptionId": "lively"
             },
             {
@@ -1200,7 +1214,7 @@
             },
             {
               "hostId": "selected",
-              "text": "Im Keller ging es um Lautstärke. Hier geht es um Zustimmung."
+              "text": "Im Keller ging es um Gefühle. Hier geht es um Zustimmung."
             }
           ],
           "options": [
@@ -1217,7 +1231,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Fallakte 2: Konrad Sens."
+              "text": "Darf ich vorstellen? Fallakte 2: Konrad Sens."
             },
             {
               "hostId": "selected",
@@ -1228,7 +1242,7 @@
             },
             {
               "hostId": "selected",
-              "text": "Er braucht keine Empörung. \nEr braucht nur den Eindruck, dass alle schon überzeugt sind."
+              "text": "Er braucht keine großen Emotionen. \nEr braucht nur den Eindruck, dass alle schon all in sind."
             }
           ],
           "options": [
@@ -1245,22 +1259,18 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Konrad nutzt ein einfaches Prinzip: \n\nWenn etwas klingt, als seien alle schon überzeugt, wird es schwer, dagegen zu sein."
-            },
-            {
-              "hostId": "selected",
-              "text": "Alle wissen doch ... Immer mehr sagen ... Das ist längst klar."
+              "text": "Ist es auch! Und genau deshalb funktioniert es. \nWenn es so klingt, als wären schon alle überzeugt, traut sich kaum noch jemand, dagegen zu sein. \nGruppendruck, nur eben online."
             }
           ],
           "options": [
             {
               "id": "all_really",
-              "label": "Alle? Wirklich alle?",
+              "label": "Kenn ich vom Schulhof.",
               "nextStep": 13
             },
             {
               "id": "group_pressure",
-              "label": "Klingt nach Gruppendruck.",
+              "label": "Und wie fliegt er auf?",
               "nextStep": 13
             }
           ]
@@ -1271,17 +1281,11 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Genau. Je größer das alle, desto kleiner der Widerspruch.",
-              "showOnOptionId": "all_really"
+              "text": "Seine Lieblingssätze:\n‚Alle wissen doch …‘ Aber wer ist ‚alle‘?\n‚Immer mehr sagen …‘ Wie viele denn?\n‚Niemand in meinem Umfeld …‘ Und die anderen?\n‚Die deutliche Mehrheit meint …‘ Laut welcher Quelle denn?"
             },
             {
               "hostId": "selected",
-              "text": "Und genau so fühlt es sich an.",
-              "showOnOptionId": "group_pressure"
-            },
-            {
-              "hostId": "selected",
-              "text": "Konrad Sens ist also ein Mehrheitsmagier. \n\nEine Meinung wirkt schließlich stärker, wenn sie wie Konsens aussieht."
+              "text": "Konrad Sens ist also ein Mehrheitsmagier. \nEr tut so, als gäbe es längst einen Konsens, also als wären sich alle einig. Nur Belege dafür hat er keine."
             }
           ],
           "options": [
@@ -1298,7 +1302,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Nicht schlecht. ‚Immer mehr‘ ist schon Mitläufer-Vokabular. Aber Konrad ist selten so vorsichtig. Er will, dass es nach feststehendem Konsens klingt."
+              "text": "Nicht schlecht. ‚Immer mehr‘ klingt schon nach Mitlaufen. Aber Konrad ist selten so vorsichtig. Bei ihm sind sich gleich alle einig."
             }
           ],
           "options": [
@@ -1315,7 +1319,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Treffer. ‚Alle sind sich einig‘ – das ist kein Hinweis mehr, das ist eine Abkürzung zur Mehrheit. Genau Konrad.",
+              "text": "Treffer. ‚Alle sind sich einig‘: Hier wird die Mehrheit nicht gezeigt, sondern einfach behauptet. Genau Konrad.",
               "showOnOptionId": "rightA"
             }
           ],
@@ -1333,7 +1337,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Das ist fast schon seriöser Journalismus. Konrad würde hier mindestens eine Mehrheit einbauen – sonst läuft niemand mit."
+              "text": "Das klingt ja fast wie die Fernseh-Nachrichten. Konrad würde hier mindestens eine Mehrheit einbauen, sonst läuft niemand mit."
             }
           ],
           "options": [
@@ -1368,7 +1372,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Sehr gut! Jetzt wirkt es nicht wie eine Meinung – sondern wie eine Bewegung. Genau Konrads Handschrift.",
+              "text": "Sehr gut! Jetzt wirkt es nicht wie eine Meinung, sondern wie eine ganze Bewegung. \nGenau Konrads Handschrift.",
               "showOnOptionId": "rightB"
             }
           ],
@@ -1386,7 +1390,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Das wirkt eher wie Einzelmeinungen.\n\nKonrad Sens will, dass es nach Mehrheit klingt – nicht nach Nachbarschaftsplauderei."
+              "text": "Das wirkt eher wie Einzelmeinungen. \nKonrad Sens will, dass es nach Mehrheit klingt. Nicht nach drei Leuten im Klassenchat."
             }
           ],
           "options": [
@@ -1403,7 +1407,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Schon nicht schlecht. Aber der soziale Rückenwind könnte noch etwas stärker wehen."
+              "text": "Schon nicht schlecht. Aber der Rückenwind könnte noch etwas stärker wehen."
             }
           ],
           "options": [
@@ -1474,17 +1478,17 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Willkommen in deinem eigenen Büro!\n\nEin Schreibtisch.\n\nUnd – ganz wichtig – nur eine Person pro Raum."
+              "text": "Willkommen in deinem eigenen Büro!\nNur ein Schreibtisch.\nUnd ganz wichtig: nur eine Person pro Raum."
             },
             {
               "hostId": "selected",
-              "text": "Passend, denn in dieser Fallakte geht es genau darum:\n\nWenn aus einem Thema plötzlich eine einzelne Person gemacht wird."
+              "text": "Passend, denn in dieser Fallakte geht es genau darum:\nWenn es plötzlich nicht mehr um ein Thema geht, sondern um eine einzelne Person."
             }
           ],
           "options": [
             {
               "id": "less_discussion",
-              "label": "Also weniger Diskussion, mehr Demontage?",
+              "label": "Uff, das klingt persönlich.",
               "nextStep": 10
             },
             {
@@ -1500,11 +1504,11 @@
           "speechBubbles": [
             {
               "hostId": "didi",
-              "text": "Die Stadt testet neue, leisere Müllwagen. \n\nWer so etwas priorisiert, hat offenbar noch nie echte Probleme gesehen."
+              "text": "Die Stadt testet neue, leisere Müllwagen. \nWer so etwas für wichtig hält, hat offenbar noch nie echte Probleme gesehen."
             },
             {
               "hostId": "selected",
-              "text": "Der Müllwagen wird kurz erwähnt. Aber der eigentliche Treffer gilt den Entscheidenden."
+              "text": "Der Müllwagen wird kurz erwähnt. Aber eigentlich zielt er auf die Leute, die das entschieden haben."
             }
           ],
           "options": [
@@ -1521,15 +1525,15 @@
           "speechBubbles": [
             {
               "hostId": "didi",
-              "text": "Die Verwaltung schlägt vor, Parkbänke ergonomisch anzupassen. \n\nTypisch für Leute, die vermutlich noch nie länger als fünf Minuten draußen waren."
+              "text": "Die Verwaltung schlägt vor, Parkbänke rückenfreundlicher zu machen.  \nTypisch für Leute, die vermutlich noch nie länger als fünf Minuten ihr Büro verlassen haben."
             },
             {
               "hostId": "selected",
-              "text": "Die Maßnahme ist nebensächlich. Wichtig ist die Botschaft: Diese Menschen taugen nichts."
+              "text": "Um die Bänke geht es gar nicht. Die Botschaft ist: Diese Menschen taugen nichts."
             },
             {
               "hostId": "selected",
-              "text": "Didi diskutiert nicht – er diskreditiert."
+              "text": "Didi diskutiert nicht. Er disst."
             }
           ],
           "options": [
@@ -1551,11 +1555,11 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "In mehreren Verwaltungsgebäuden wurde eine neue, einheitliche Aufzugmusik eingeführt. Laut Pressemitteilung soll sie die ‘emotionale Übergangsqualität zwischen Etagen’ verbessern."
+              "text": "Der Stadtsportverein führt ein Torjubel-Limit ein: Nach einem Tor darf nur noch 10 Sekunden gejubelt werden. Danach ertönt ein Gong."
             },
             {
               "hostId": "selected",
-              "text": "Didi Fam verlässt gern die Sachebene. Verschiebe jede Aussage in den passenden Bereich: Geht es um die Musik – oder um die Menschen dahinter?"
+              "text": "Didi Famier redet lieber über Menschen statt über die Sache. Verschiebe jede Aussage in den passenden Bereich: Geht es um die Regel oder um die Menschen dahinter?"
             }
           ],
           "options": [
@@ -1570,9 +1574,9 @@
           ],
           "activityConfig": {
             "mode": "bucket-sort",
-            "title": "Aktivität 1: Sache oder Angriff",
-            "topic": "Thema: Einführung einer einheitlichen Aufzugmusik",
-            "prompt": "Ordne alle Aussagen in die zwei Buckets ein.",
+            "title": "Aktivität 1: Argument oder Angriff?",
+            "topic": "Thema: Torjubel-Limit im Stadtsportverein",
+            "prompt": "Didi Famier redet lieber über Menschen statt über die Sache. Verschiebe jede Aussage in den passenden Bereich: Geht es um die Regel oder um die Menschen dahinter?",
             "unassignedLabel": "Beiträge",
             "bucketDefinitions": [
               {
@@ -1587,19 +1591,19 @@
             "items": [
               {
                 "id": "a1",
-                "text": "„Die neue Aufzugmusik ist deutlich lauter als bisher und überdeckt Gespräche.“"
+                "text": "Zehn Sekunden sind viel zu kurz. Bei einem Tor in letzter Minute will man richtig feiern."
               },
               {
                 "id": "a2",
-                "text": "„Wer diese Musik gut findet, sollte keine Entscheidungen treffen dürfen.“"
+                "text": "Wer so eine Regel erfindet, hat garantiert noch nie im Leben ein Tor geschossen."
               },
               {
                 "id": "a3",
-                "text": "„Die Einführung erfolgte ohne Rückmeldung der Nutzer in den Gebäuden.“"
+                "text": "Spieler und Fans wurden vorher nicht gefragt."
               },
               {
                 "id": "a4",
-                "text": "„Kein Wunder, dass so etwas von Leuten kommt, die vermutlich noch nie selbst in diesem Aufzug standen.“"
+                "text": "Typisch Vereinsvorstand! Die sitzen eh nur auf der Tribüne und essen Bratwurst."
               }
             ],
             "correctAssignments": {
@@ -1615,8 +1619,9 @@
             "failure": {
               "id": "wrongA",
               "branchIds": [
-                "wrongAIncomplete",
+                "wrongAOneMisplaced",
                 "wrongAOnlyContent",
+                "wrongAIncomplete",
                 "wrongAAllWrong",
                 "wrongAMixed"
               ],
@@ -1630,16 +1635,16 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Der Stadtrat plant eine offizielle Stadtfarbe. Ziel ist ein ‘klarer Wiedererkennungswert – auch für zukünftigen Tourismus aus dem Orbit’."
+              "text": "Nicht so schnell! Eine Kleinigkeit gilt es noch zu lösen.",
+              "showOnOptionId": "continue_to_activity2"
             },
             {
               "hostId": "selected",
-              "text": "Wo kippt die Debatte am stärksten von der Idee zur Person?"
+              "text": "Der Stadtrat stellt das neue offizielle Stadt-Maskottchen vor: eine Taube mit Sonnenbrille namens ‚Regi‘."
             },
             {
               "hostId": "selected",
-              "text": "Retry: Wähle jetzt erneut den Beitrag mit klarer Diskreditierung.",
-              "showOnOptionId": "retry"
+              "text": "Welcher Beitrag zielt am stärksten auf die Person statt auf die Idee?"
             }
           ],
           "options": [
@@ -1654,21 +1659,21 @@
           ],
           "activityConfig": {
             "mode": "intensity-choice",
-            "title": "Aktivität 2: Wo kippt es zur Person?",
-            "topic": "Thema: Offizielle Stadtfarbe",
+            "title": "Aktivität 2: Reputations-Shift",
+            "topic": "Thema: Stadt-Maskottchen Regi",
             "randomizeChoices": true,
             "choices": [
               {
                 "id": "a",
-                "text": "„Ich bezweifle, dass man Beige aus dem All wirklich gut erkennt.“"
+                "text": "Ich glaube nicht, dass eine Taube Leute dazu bringt, Regelreich zu besuchen."
               },
               {
                 "id": "b",
-                "text": "„Beige als Leuchtsignal für Außerirdische - das muss man sich erstmal trauen.“"
+                "text": "Eine Taube mit Sonnenbrille? Mutig! Die meisten verscheuchen Tauben eher."
               },
               {
                 "id": "c",
-                "text": "„Kein Wunder, dass so ein Vorschlag von jemandem kommt, der offensichtlich keine Ahnung von Gestaltung hat.“"
+                "text": "Kein Wunder, dass so eine Idee von jemandem kommt, der in Kunst offensichtlich jede Stunde verpennt hat."
               }
             ],
             "correctChoiceId": "c",
@@ -1691,15 +1696,15 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Du hast gesehen, wie subtil – oder auch gar nicht subtil – eine Debatte kippen kann."
+              "text": "Du hast gesehen, wie schnell aus Kritik ein Angriff wird."
             },
             {
               "hostId": "selected",
-              "text": "Sobald nicht mehr über Inhalte gesprochen wird, sondern über angebliche Charakterfehler, Motive oder Kompetenzen, befinden wir uns im Terrain der Diskreditierung."
+              "text": "Ob ‚Der hat doch keine Ahnung‘ oder ‚Die will sich nur wichtig machen‘: Sobald es um die Person statt um die Idee geht, ist das kein Argument mehr, sondern ein Angriff."
             },
             {
               "hostId": "selected",
-              "text": "Kritik prüft Argumente. Diffamierung prüft Personen – und fällt meist durch."
+              "text": "Kritik sagt: ‚Die Idee ist schlecht.‘ Diffamierung sagt: ‚Du bist schlecht.‘ Kleiner Unterschied, große Wirkung."
             }
           ],
           "options": [
@@ -1716,24 +1721,18 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Exakt! \n\nHier widmen wir uns Fallakte 3: Didi Fam.",
-              "showOnOptionId": "less_discussion"
+              "text": "Exakt! \nBühne frei für Fallakte 3: Didi Famier."
             },
             {
               "hostId": "selected",
-              "text": "Exakt! Hier widmen wir uns Fallakte 3: Didi Fam.",
-              "showOnOptionId": "single_office_attacks"
-            },
-            {
-              "hostId": "selected",
-              "imageSrc": "/backgrounds/fallakte_didi_fam.jpg",
-              "imageAlt": "Fallakte Didi Fam",
+              "imageSrc": "/backgrounds/fallakte_didi_famier.png",
+              "imageAlt": "Fallakte Didi Famier",
               "imageScale": 0.5,
               "presentation": "badge"
             },
             {
               "hostId": "selected",
-              "text": "Didi diskutiert ungern auf der Sachebene.\n\nArgumente kann man prüfen. Personen kann man beschädigen."
+              "text": "Didi redet ungern über die Sache selbst.\nArgumente prüfen? Viel zu anstrengend. Über Leute lästern geht schneller und bringt mehr Likes."
             }
           ],
           "options": [
@@ -1750,15 +1749,15 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Er verschiebt den Fokus.\n\nWeg von der Frage: Ist das sinnvoll? \nHin zur Frage: Was stimmt mit dieser Person nicht?"
+              "text": "Er lenkt ab.\nWeg von der Frage: Ist das sinnvoll? \nHin zur Frage: Was stimmt mit dieser Person nicht?"
             },
             {
               "hostId": "selected",
-              "text": "Kritik am Inhalt – Fehlanzeige.\n\nStattdessen unterstellt er Motive, streut Zweifel an Kompetenz und arbeitet mit Spott."
+              "text": "Kritik am Inhalt? Fehlanzeige.\nStattdessen unterstellt er anderen miese Absichten, tut so, als hätten sie keine Ahnung, und macht sich über sie lustig."
             },
             {
               "hostId": "selected",
-              "text": "Kurz: Er betreibt Diffamierung."
+              "text": "Kurz: Er betreibt Diffamierung. Heißt: Er macht Menschen gezielt schlecht."
             }
           ],
           "options": [
@@ -1780,7 +1779,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Du hast es erfasst.\n\nSchauen wir uns das in freier Wildbahn an."
+              "text": "Bingo.\nSchauen wir uns das in freier Wildbahn an."
             }
           ],
           "options": [
@@ -1802,7 +1801,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Und genau deshalb braucht diese Fallakte ein Einzelbüro.\n\nMan muss hier sehr sauber trennen: Zwischen legitimer Kritik und persönlichem Angriff."
+              "text": "Und genau deshalb braucht diese Fallakte ein Einzelbüro.\nMan muss hier sehr sauber trennen: Zwischen fairer Kritik und persönlichem Angriff."
             }
           ],
           "options": [
@@ -1819,37 +1818,48 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Didi wäre beeindruckt – aber hier wurde etwas zu viel als Angriff gesehen. Manche Aussagen sind Kritik am Inhalt, nicht an Menschen.",
-              "showOnOptionId": "wrongAIncomplete"
+              "text": "Fast perfekt. Eine Aussage ist dir in die falsche Kategorie gerutscht. Tipp: Sobald es um Geschmack, Können oder ‘typisch für die’ geht, wird es persönlich.",
+              "showOnOptionId": "wrongAOneMisplaced"
             },
             {
               "hostId": "selected",
-              "text": "Schön sachlich gedacht – aber Didi hätte jetzt gelächelt. Gewisse Aussagen zielen klar auf Personen.",
+              "text": "Schön sachlich gedacht! Aber Didi wäre jetzt enttäuscht. Manche Aussagen zielen klar auf Personen.",
               "showOnOptionId": "wrongAOnlyContent"
             },
             {
               "hostId": "selected",
-              "text": "Konsequent – nur leider genau falsch herum. Dreh die Kategorien einmal um, dann bist du sehr nah dran.",
+              "text": "Didi wäre beeindruckt! Aber hier wurde etwas zu viel als Angriff gesehen. Manche Aussagen sind Kritik am Inhalt, nicht an Menschen.",
+              "showOnOptionId": "wrongAIncomplete"
+            },
+            {
+              "hostId": "selected",
+              "text": "Konsequent! Nur leider genau falsch herum. Dreh die Kategorien einmal um, dann bist du sehr nah dran.",
               "showOnOptionId": "wrongAAllWrong"
             },
             {
               "hostId": "selected",
-              "text": "Fast – aber hier sind Inhalt und Person noch vermischt.",
+              "text": "Fast! Aber hier sind Inhalt und Person noch vermischt.",
               "showOnOptionId": "wrongAMixed"
             }
           ],
           "options": [
             {
-              "id": "retry_content",
-              "label": "Zurück zur Sache",
+              "id": "retry_one",
+              "label": "Nochmal sortieren",
               "nextStep": 3,
-              "showOnOptionId": "wrongAIncomplete"
+              "showOnOptionId": "wrongAOneMisplaced"
             },
             {
               "id": "retry_person",
               "label": "Didi enttarnen",
               "nextStep": 3,
               "showOnOptionId": "wrongAOnlyContent"
+            },
+            {
+              "id": "retry_content",
+              "label": "Zurück zur Sache",
+              "nextStep": 3,
+              "showOnOptionId": "wrongAIncomplete"
             },
             {
               "id": "retry_swap",
@@ -1889,25 +1899,27 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Das bleibt auf der Sachebene. Hier wird über Gebäude gesprochen, nicht über Menschen. Für Didi wäre das zu harmlos.",
+              "text": "Das bleibt bei der Sache. Hier geht es ums Maskottchen, nicht um Menschen. Für Didi wäre das zu harmlos.",
               "showOnOptionId": "wrongBLow"
             },
             {
               "hostId": "selected",
-              "text": "Das ist schon spöttisch, ja. Aber noch wird die Idee kommentiert – nicht die Person dahinter. Didi würde es noch direkter machen.",
+              "text": "Das ist schon spöttisch, ja. Aber noch wird die Idee kommentiert, nicht die Person dahinter. Didi würde es noch direkter machen.",
               "showOnOptionId": "wrongB"
             }
           ],
           "options": [
             {
               "id": "retry_low",
-              "label": "Okay, noch mal – mit mehr Biss.",
-              "nextStep": 4
+              "label": "Okay, noch mal mit mehr Biss.",
+              "nextStep": 4,
+              "showOnOptionId": "wrongBLow"
             },
             {
               "id": "retry",
-              "label": "Ich leg noch eine Schippe drauf.",
-              "nextStep": 4
+              "label": "Okay, jetzt wird’s persönlich.",
+              "nextStep": 4,
+              "showOnOptionId": "wrongB"
             }
           ]
         },
@@ -1917,7 +1929,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Genau. Ab hier geht es nicht mehr um Farbpaletten, sondern um Charakterfragen. Und da fühlt sich Didi wohl."
+              "text": "Genau. Ab hier geht es nicht mehr ums Maskottchen, sondern darum, was mit der Person angeblich nicht stimmt. Und da fühlt sich Didi wohl."
             }
           ],
           "options": [
@@ -1934,11 +1946,11 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Fallakte Didi Fam: abgeschlossen."
+              "text": "Fallakte Didi Famier: abgeschlossen."
             },
             {
               "hostId": "selected",
-              "text": "Du hast Reputationsangriffe durchschaut. \n\nDamit erreichst du die höchste Karrierestufe im Praktikum: Zertifizierter Debattenarchitekt."
+              "text": "Du hast persönliche Angriffe durchschaut. Damit erreichst du die höchste Karrierestufe im Praktikum: Zertifizierter Debattenarchitekt."
             },
             {
               "hostId": "selected",
@@ -1962,7 +1974,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Und ob!\n\nGanz oben wartet ein besonderer Ausblick. Und ein Gespräch, das man nicht jedem Praktikanten anbietet."
+              "text": "Aber sowas von!\nGanz oben wartet ein besonderer Ausblick. Und ein Gespräch, das man nicht jedem Praktikanten anbietet."
             },
             {
               "hostId": "selected",
@@ -2005,11 +2017,11 @@
           "speechBubbles": [
             {
               "hostId": "clara",
-              "text": "Willkommen ganz oben!\n\nVon hier aus sieht Regelreich erstaunlich friedlich aus."
+              "text": "Willkommen ganz oben!\nVon hier aus sieht Regelreich erstaunlich friedlich aus."
             },
             {
               "hostId": "uwe",
-              "text": "Keine eskalierenden Kommentarspalten. Keine angeblichen Mehrheiten. Keine persönlichen Angriffe."
+              "text": "Kein Gefühlschaos in den Kommentaren. Keine künstlichen Mehrheiten. Keine persönlichen Angriffe."
             }
           ],
           "options": [
@@ -2030,22 +2042,22 @@
             },
             {
               "hostId": "clara",
-              "text": "Aber du weißt inzwischen: Unter der Oberfläche rumort es."
+              "text": "Aber du weißt inzwischen: Unter der Oberfläche brodelt es."
             },
             {
               "hostId": "uwe",
-              "text": "Emma verstärkt Emotionen. Konrad konstruiert Konsens. Didi setzt auf Diffamierung."
+              "text": "Emma Thon spielt mit Emotionen. Konrad Sens erfindet Konsens. Und Didi Famier setzt auf Diffamierung."
             }
           ],
           "options": [
             {
               "id": "three_strategies",
-              "label": "Drei Muster. Drei Stockwerke.",
+              "label": "Drei Namen. Drei Tricks. Drei Stockwerke.",
               "nextStep": 2
             },
             {
               "id": "each_differs",
-              "label": "Und jede funktioniert anders.",
+              "label": "Moment mal … die Namen?!",
               "nextStep": 2
             }
           ]
@@ -2056,12 +2068,12 @@
           "speechBubbles": [
             {
               "hostId": "clara",
-              "text": "Sehr architektonisch gedacht. Struktur hilft beim Durchblick, um verschobene Debatten wieder gerade zu rücken.",
+              "text": "Gut kombiniert! Wer die Tricks kennt, kann schiefe Diskussionen wieder geraderücken.",
               "showOnOptionId": "three_strategies"
             },
             {
               "hostId": "uwe",
-              "text": "Unterschiedliche Werkzeuge – gleiche Wirkung: Debatten verschieben.",
+              "text": "Gut aufgepasst. Manche verraten sich eben schon selbst.",
               "showOnOptionId": "each_differs"
             }
           ],
@@ -2087,7 +2099,7 @@
             },
             {
               "hostId": "uwe",
-              "text": "Du erkennst rhetorische Konstruktionen – und weißt, wo tragende Wände fehlen."
+              "text": "Du erkennst, wie solche Beiträge gebaut sind… und weißt, wo tragende Wände fehlen."
             }
           ],
           "options": [
@@ -2112,7 +2124,7 @@
             },
             {
               "hostId": "clara",
-              "text": "Die Frage ist nicht, OB diskutiert wird.\n\nSondern WIE."
+              "text": "Die Frage ist nicht, OB diskutiert wird.\nSondern WIE."
             }
           ],
           "options": [
@@ -2129,15 +2141,15 @@
           "speechBubbles": [
             {
               "hostId": "uwe",
-              "text": "Genau darum geht es.\n\nNicht jede laute Stimme ist wichtig. Nicht jede Mehrheit ist real. Und nicht jede Kritik ist sachlich."
+              "text": "Genau darum geht es.\nNicht jede laute Stimme ist wichtig. Nicht jede Mehrheit gibt es wirklich. Und nicht jede Kritik ist sachlich."
             },
             {
               "hostId": "uwe",
-              "text": "Aber wer die Muster kennt, bleibt handlungsfähig."
+              "text": "Aber wer die Tricks kennt, fällt nicht so leicht darauf rein."
             },
             {
               "hostId": "clara",
-              "text": "Willkommen als fester Bestandteil des Media Labs! \n\nDiesmal nicht als Praktikant. Sondern als Mitgestalter der Diskussionskultur in Regelreich."
+              "text": "Willkommen als fester Bestandteil des Media Labs!\nDiesmal nicht als Praktikant. Sondern als Regelreichs Geheimwaffe gegen chaotische Kommentarspalten."
             }
           ],
           "options": [

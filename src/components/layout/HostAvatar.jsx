@@ -38,11 +38,11 @@ function KonradAvatar() {
 }
 
 function EmmaAvatar() {
-  return <img src="/backgrounds/emma-poer.png" className="host-avatar__img" alt={'Emma P\u00f6r'} />
+  return <img src="/backgrounds/emma-poer.png" className="host-avatar__img" alt="Emma Thon" />
 }
 
 function DidiAvatar() {
-  return <img src="/backgrounds/didi-fam.png" className="host-avatar__img" alt="Didi Fam" />
+  return <img src="/backgrounds/didi-fam.png" className="host-avatar__img" alt="Didi Famier" />
 }
 
 function GenericHostAvatar() {
