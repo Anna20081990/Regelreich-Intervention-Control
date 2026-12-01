@@ -229,7 +229,7 @@ function getInternshipProgress({
 
   if (milestones.length <= 1) {
     return {
-      label: 'Praktikums-Fortschritt',
+      label: 'Fortschritt',
       percent: 0,
     }
   }
@@ -257,7 +257,7 @@ function getInternshipProgress({
   )
 
   return {
-    label: 'Praktikums-Fortschritt:',
+    label: 'Fortschritt',
     percent,
   }
 }

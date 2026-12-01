@@ -6,7 +6,7 @@ export const PART1_CONVERSATION = [
       {
         characterId: 'uwe',
         speakerName: 'Uwe-R. Sicht',
-        text: 'Ah. Du musst fürs Sommerpraktikum hier sein.\n\nIch bin Uwe-R. Sicht. Ich beobachte, was zwischen den Zeilen passiert.',
+        text: 'Willkommen im Media Lab!\nIch bin Uwe-R. Sicht. Ich beobachte hier, was zwischen den Zeilen passiert.',
         anchor: 'right',
       },
       {
@@ -24,53 +24,8 @@ export const PART1_CONVERSATION = [
     ],
     options: [
       {
-        id: 'workload',
-        label: 'Das klingt nach viel Arbeit.',
-        nextStep: 1,
-      },
-      {
-        id: 'coffee',
-        label: 'Ich hoffe, es gibt wenigstens guten Kaffee.',
-        nextStep: 1,
-      },
-    ],
-  },
-  {
-    stepIndex: 1,
-    speechBubbles: [
-      {
-        characterId: 'uwe',
-        speakerName: 'Uwe-R. Sicht',
-        text: 'Arbeit ja. Aber keine Sorge: Wir haben ein System.',
-        showOnOptionId: 'workload',
-        anchor: 'right',
-      },
-      {
-        characterId: 'clara',
-        speakerName: 'Klara Blick',
-        text: 'Und mit System lässt sich selbst das größte Kommentar-Chaos sortieren.',
-        showOnOptionId: 'workload',
-        anchor: 'left',
-      },
-      {
-        characterId: 'uwe',
-        speakerName: 'Uwe-R. Sicht',
-        text: 'Der Kaffee? Glatte 10 von 10.',
-        showOnOptionId: 'coffee',
-        anchor: 'right',
-      },
-      {
-        characterId: 'clara',
-        speakerName: 'Klara Blick',
-        text: 'Die Diskussionen auf TikTalk dagegen? Gerade eher 5 von 10. Deshalb sind wir hier.',
-        showOnOptionId: 'coffee',
-        anchor: 'left',
-      },
-    ],
-    options: [
-      {
         id: 'what_media_lab',
-        label: 'Was genau macht das Media Lab?',
+        label: 'Was macht dieses Media Lab?',
         nextStep: 2,
       },
     ],
@@ -99,7 +54,7 @@ export const PART1_CONVERSATION = [
       {
         characterId: 'clara',
         speakerName: 'Klara Blick',
-        text: 'Intern nennen wir sie nur: das Chaos-Trio.',
+        text: 'Intern nennen wir sie: das Trio Infernale. Die berüchtigten Drei.',
         anchor: 'left',
       },
     ],
@@ -117,28 +72,11 @@ export const PART1_CONVERSATION = [
       {
         characterId: 'uwe',
         speakerName: 'Uwe-R. Sicht',
-        text: 'Fanclub eher nicht.\n\nAber sie haben eines gemeinsam: Sie wissen genau, wie man Diskussionen unnötig kompliziert macht.',
+        text: 'Sie arbeiten verdeckt. Und sie haben ein ziemlich fieses Talent.',
         anchor: 'right',
       },
-      {
-        characterId: 'clara',
-        speakerName: 'Klara Blick',
-        text: 'Und genau deshalb gibt es zu jedem von ihnen eine eigene Fallakte.',
-        anchor: 'left',
-      },
     ],
-    options: [
-      {
-        id: 'solve_cases',
-        label: 'Und ich soll die lösen?',
-        nextStep: 4,
-      },
-      {
-        id: 'detective_work',
-        label: 'Das klingt fast wie Detektivarbeit.',
-        nextStep: 4,
-      },
-    ],
+    options: [{ id: 'welches_talent', label: 'Welches Talent?', nextStep: 9 }],
   },
   {
     stepIndex: 4,
@@ -146,21 +84,21 @@ export const PART1_CONVERSATION = [
       {
         characterId: 'uwe',
         speakerName: 'Uwe-R. Sicht',
-        text: 'Ganz so dramatisch ist es nicht.',
+        text: 'Richtig, Sherlock!',
         showOnOptionId: 'solve_cases',
         anchor: 'right',
       },
       {
         characterId: 'clara',
         speakerName: 'Klara Blick',
-        text: 'Aber ja. Du wirst ihre Tricks genauer unter die Lupe nehmen.',
+        text: 'Du sollst ihre Tricks genauer unter die Lupe nehmen.',
         showOnOptionId: 'solve_cases',
         anchor: 'left',
       },
       {
         characterId: 'uwe',
         speakerName: 'Uwe-R. Sicht',
-        text: 'Ja, du wirst ihre Tricks genauer unter die Lupe nehmen.',
+        text: 'Ja, du sollst ihre Tricks genauer unter die Lupe nehmen.',
         showOnOptionId: 'detective_work',
         anchor: 'right',
       },
@@ -173,11 +111,7 @@ export const PART1_CONVERSATION = [
       },
     ],
     options: [
-      {
-        id: 'what_do_i_get',
-        label: 'Und was bekomme ich dafür?',
-        nextStep: 5,
-      },
+      { id: 'what_do_i_get', label: 'Und was bekomme ich dafür?', nextStep: 5 },
     ],
   },
   {
@@ -203,11 +137,7 @@ export const PART1_CONVERSATION = [
       },
     ],
     options: [
-      {
-        id: 'real_progress',
-        label: 'Also ein echter Aufstieg?',
-        nextStep: 6,
-      },
+      { id: 'real_progress', label: 'Also ein echter Aufstieg?', nextStep: 6 },
       {
         id: 'to_corner_office',
         label: 'Vom Keller in die Chefetage?',
@@ -232,11 +162,7 @@ export const PART1_CONVERSATION = [
       },
     ],
     options: [
-      {
-        id: 'who_guides_me',
-        label: 'Und wer begleitet mich?',
-        nextStep: 7,
-      },
+      { id: 'who_guides_me', label: 'Und wer begleitet mich?', nextStep: 7 },
     ],
   },
   {
@@ -256,16 +182,8 @@ export const PART1_CONVERSATION = [
       },
     ],
     options: [
-      {
-        id: 'clara',
-        label: 'Klara Blick',
-        nextStep: 8,
-      },
-      {
-        id: 'uwe',
-        label: 'Uwe-R. Sicht',
-        nextStep: 8,
-      },
+      { id: 'clara', label: 'Klara Blick', nextStep: 8 },
+      { id: 'uwe', label: 'Uwe-R. Sicht', nextStep: 8 },
     ],
   },
   {
@@ -279,15 +197,32 @@ export const PART1_CONVERSATION = [
       },
     ],
     options: [
+      { id: 'finally', label: 'Na endlich!', nextPart: 2 },
+      { id: 'what_awaits_me', label: 'Wo bleibt der Kaffee?!', nextPart: 2 },
+    ],
+  },
+  {
+    stepIndex: 9,
+    speechBubbles: [
       {
-        id: 'finally',
-        label: 'Na endlich!',
-        nextPart: 2,
+        characterId: 'uwe',
+        speakerName: 'Uwe-R. Sicht',
+        text: 'Diskussionen in einen Irrgarten zu verwandeln: Wie ein Navi, das keinen Empfang hat.',
+        anchor: 'right',
       },
       {
-        id: 'what_awaits_me',
-        label: 'Was mich wohl erwartet…',
-        nextPart: 2,
+        characterId: 'clara',
+        speakerName: 'Klara Blick',
+        text: 'Und genau deshalb gibt es zu jedem von ihnen eine eigene Fallakte.',
+        anchor: 'left',
+      },
+    ],
+    options: [
+      { id: 'solve_cases', label: 'Und ich soll die lösen?', nextStep: 4 },
+      {
+        id: 'detective_work',
+        label: 'Das klingt fast wie Detektivarbeit.',
+        nextStep: 4,
       },
     ],
   },

@@ -94,45 +94,7 @@
           "speechBubbles": [
             {
               "hostId": "ambassador",
-              "text": "Im Media Lab von Regelreich spricht man inzwischen von drei besonders aktiven Profilen.\n\nSie posten unter falschen Namen.\n\nSie behaupten, sie würden Diskussionen nur ‚beschleunigen‘."
-            }
-          ],
-          "options": [
-            {
-              "id": "wer_sie",
-              "label": "Wer sind sie?",
-              "nextStep": 4
-            }
-          ]
-        },
-        {
-          "stepIndex": 4,
-          "type": "intro",
-          "speechBubbles": [
-            {
-              "hostId": "ambassador",
-              "text": "Conni Plex. Konsti Tekst. Lee Ott.\n\nSie arbeiten verdeckt. Und sie haben ein ziemlich fieses Talent."
-            }
-          ],
-          "options": [
-            {
-              "id": "welches_talent",
-              "label": "Welches Talent?",
-              "nextStep": 5
-            }
-          ]
-        },
-        {
-          "stepIndex": 5,
-          "type": "intro",
-          "speechBubbles": [
-            {
-              "hostId": "ambassador",
-              "text": "Diskussionen in einen Irrgarten zu verwandeln: Wie ein Navi, das keinen Empfang hat."
-            },
-            {
-              "hostId": "ambassador",
-              "text": "Du bist hier, um ein Sommerpraktikum im Media Lab zu machen und hilfst uns, die drei zu durchschauen.\n\nDamit Diskussionen hier nicht jedes Mal in Chaos enden."
+              "text": "Zufall? Eher nicht.\nDeshalb bist du hier: Du kennst TikTalk besser als die meisten in Regelreich.\nUnd genau deshalb holen wir dich als Verstärkung in unser Media Lab."
             }
           ],
           "options": [
@@ -143,7 +105,7 @@
             },
             {
               "id": "hoffe_unbekannt",
-              "label": "Ich hoffe, sie wissen nicht, dass ich komme.",
+              "label": "Ich hoffe, sie erwarten nicht zu viel.",
               "nextStep": 6
             }
           ]
@@ -159,7 +121,7 @@
             },
             {
               "hostId": "ambassador",
-              "text": "Keine Sorge.\n\nPraktikum heißt: Für die bist du noch komplett unter dem Radar.",
+              "text": "Keine Sorge.\nMit deiner Erfahrung kannst du nur punkten.",
               "showOnOptionId": "hoffe_unbekannt"
             }
           ],
@@ -182,7 +144,7 @@
           "speechBubbles": [
             {
               "hostId": "uwe",
-              "text": "Ah. Du musst fürs Sommerpraktikum hier sein.\n\nIch bin Uwe-R. Sicht. Ich beobachte, was zwischen den Zeilen passiert."
+              "text": "Willkommen im Media Lab!\nIch bin Uwe-R. Sicht. Ich beobachte hier, was zwischen den Zeilen passiert."
             },
             {
               "hostId": "clara",
@@ -195,46 +157,8 @@
           ],
           "options": [
             {
-              "id": "workload",
-              "label": "Das klingt nach viel Arbeit.",
-              "nextStep": 1
-            },
-            {
-              "id": "coffee",
-              "label": "Ich hoffe, es gibt wenigstens guten Kaffee.",
-              "nextStep": 1
-            }
-          ]
-        },
-        {
-          "stepIndex": 1,
-          "type": "intro",
-          "speechBubbles": [
-            {
-              "hostId": "uwe",
-              "text": "Arbeit ja. Aber keine Sorge: Wir haben ein System.",
-              "showOnOptionId": "workload"
-            },
-            {
-              "hostId": "clara",
-              "text": "Und mit System lässt sich selbst das größte Kommentar-Chaos sortieren.",
-              "showOnOptionId": "workload"
-            },
-            {
-              "hostId": "uwe",
-              "text": "Der Kaffee? Glatte 10 von 10.",
-              "showOnOptionId": "coffee"
-            },
-            {
-              "hostId": "clara",
-              "text": "Die Diskussionen auf TikTalk dagegen? Gerade eher 5 von 10. Deshalb sind wir hier.",
-              "showOnOptionId": "coffee"
-            }
-          ],
-          "options": [
-            {
               "id": "what_media_lab",
-              "label": "Was genau macht das Media Lab?",
+              "label": "Was macht dieses Media Lab?",
               "nextStep": 2
             }
           ]
@@ -257,7 +181,7 @@
             },
             {
               "hostId": "clara",
-              "text": "Intern nennen wir sie nur: das Chaos-Trio."
+              "text": "Intern nennen wir sie: das Trio Infernale. Die berüchtigten Drei."
             }
           ],
           "options": [
@@ -274,23 +198,14 @@
           "speechBubbles": [
             {
               "hostId": "uwe",
-              "text": "Fanclub eher nicht.\n\nAber sie haben eines gemeinsam: Sie wissen genau, wie man Diskussionen unnötig kompliziert macht."
-            },
-            {
-              "hostId": "clara",
-              "text": "Und genau deshalb gibt es zu jedem von ihnen eine eigene Fallakte."
+              "text": "Sie arbeiten verdeckt. Und sie haben ein ziemlich fieses Talent."
             }
           ],
           "options": [
             {
-              "id": "solve_cases",
-              "label": "Und ich soll die lösen?",
-              "nextStep": 4
-            },
-            {
-              "id": "detective_work",
-              "label": "Das klingt fast wie Detektivarbeit.",
-              "nextStep": 4
+              "id": "welches_talent",
+              "label": "Welches Talent?",
+              "nextStep": 9
             }
           ]
         },
@@ -300,17 +215,17 @@
           "speechBubbles": [
             {
               "hostId": "uwe",
-              "text": "Ganz so dramatisch ist es nicht.",
+              "text": "Richtig, Sherlock!",
               "showOnOptionId": "solve_cases"
             },
             {
               "hostId": "clara",
-              "text": "Aber ja. Du wirst ihre Tricks genauer unter die Lupe nehmen.",
+              "text": "Du sollst ihre Tricks genauer unter die Lupe nehmen.",
               "showOnOptionId": "solve_cases"
             },
             {
               "hostId": "uwe",
-              "text": "Ja, du wirst ihre Tricks genauer unter die Lupe nehmen.",
+              "text": "Ja, du sollst ihre Tricks genauer unter die Lupe nehmen.",
               "showOnOptionId": "detective_work"
             },
             {
@@ -421,8 +336,34 @@
             },
             {
               "id": "what_awaits_me",
-              "label": "Was mich wohl erwartet…",
+              "label": "Wo bleibt der Kaffee?!",
               "nextPart": 2
+            }
+          ]
+        },
+        {
+          "stepIndex": 9,
+          "type": "intro",
+          "speechBubbles": [
+            {
+              "hostId": "uwe",
+              "text": "Diskussionen in einen Irrgarten zu verwandeln: Wie ein Navi, das keinen Empfang hat."
+            },
+            {
+              "hostId": "clara",
+              "text": "Und genau deshalb gibt es zu jedem von ihnen eine eigene Fallakte."
+            }
+          ],
+          "options": [
+            {
+              "id": "solve_cases",
+              "label": "Und ich soll die lösen?",
+              "nextStep": 4
+            },
+            {
+              "id": "detective_work",
+              "label": "Das klingt fast wie Detektivarbeit.",
+              "nextStep": 4
             }
           ]
         }
@@ -474,7 +415,12 @@
           "options": [
             {
               "id": "next",
-              "label": "Verstanden, nächstes Beispiel.",
+              "label": "Hab ich sofort verstanden.",
+              "nextStep": 2
+            },
+            {
+              "id": "next_alternative",
+              "label": "Ich musste es zweimal lesen.",
               "nextStep": 2
             }
           ]
@@ -496,6 +442,11 @@
             {
               "id": "next",
               "label": "Wie übertrieben!",
+              "nextStep": 20
+            },
+            {
+              "id": "next_alternative",
+              "label": "Genial!",
               "nextStep": 20
             }
           ]
@@ -547,7 +498,11 @@
                 "text": "Spillover-Effekte auf weitere gesellschaftlich-relevante Bereiche sind nicht auszuschließen."
               }
             ],
-            "correctSentenceIds": ["s2", "s4", "s5"],
+            "correctSentenceIds": [
+              "s2",
+              "s4",
+              "s5"
+            ],
             "success": {
               "id": "rightA",
               "nextStep": 32
@@ -619,7 +574,10 @@
             },
             "failure": {
               "id": "wrongB",
-              "branchIds": ["wrongBMedium", "wrongBLow"],
+              "branchIds": [
+                "wrongBMedium",
+                "wrongBLow"
+              ],
               "nextStep": 41
             }
           }
@@ -707,12 +665,12 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Richtig! \n\nSie weiß genau, wie man einfache Dinge kompliziert klingen lässt: Fachwörter, Schachtelsätze, Umwege.",
+              "text": "Richtig!\nSie verpackt Nachrichten so, dass man sie mehrmals lesen muss: lange Sätze, viele Fachwörter.\nDer eigentliche Punkt? Irgendwo versteckt.",
               "showOnOptionId": "drama"
             },
             {
               "hostId": "selected",
-              "text": "Gut erkannt!\n\nSie weiß genau, wie man einfache Dinge kompliziert klingen lässt: Fachwörter, Schachtelsätze, Umwege.",
+              "text": "Gut erkannt!\nSie verpackt Nachrichten so, dass man sie mehrmals lesen muss: lange Sätze, viele Fachwörter.\nDer eigentliche Punkt? Irgendwo versteckt.",
               "showOnOptionId": "name_reason"
             },
             {
@@ -723,24 +681,7 @@
           "options": [
             {
               "id": "how_does_she",
-              "label": "Wie macht sie das?",
-              "nextStep": 13
-            }
-          ]
-        },
-        {
-          "stepIndex": 13,
-          "type": "intro",
-          "speechBubbles": [
-            {
-              "hostId": "selected",
-              "text": "Sie verpackt Nachrichten so, dass man sie mehrmals lesen muss: lange Sätze, viele Fachwörter.\nDer eigentliche Punkt? Irgendwo versteckt."
-            }
-          ],
-          "options": [
-            {
-              "id": "is_that_all",
-              "label": "Ist das alles?",
+              "label": "Ist das schon alles?",
               "nextStep": 14
             }
           ]
@@ -979,12 +920,12 @@
           "options": [
             {
               "id": "lively",
-              "label": "Klingt aufregend.",
+              "label": "Klingt aufregend!",
               "nextStep": 10
             },
             {
               "id": "stressful",
-              "label": "Klingt anstrengend.",
+              "label": "Wie anstrengend!",
               "nextStep": 10
             }
           ]
@@ -999,13 +940,18 @@
             },
             {
               "hostId": "selected",
-              "text": "‚Eine neue Regelung‘? Spannend…\n\nAber: Was denn genau? Keine Erklärung, keine Details. \n\nFühlt sich aber trotzdem so an, als müsste man es wissen."
+              "text": "‚Eine neue Regelung‘? Das ist spannend…\nAber: Was denn genau? Keine Erklärung, keine Details.\nFühlt sich aber trotzdem so an, als müsste man es wissen."
             }
           ],
           "options": [
             {
               "id": "next",
-              "label": "Sneaky.",
+              "label": "Klingt wichtig!",
+              "nextStep": 2
+            },
+            {
+              "id": "next_alternative",
+              "label": "Bleib mir weg damit!",
               "nextStep": 2
             }
           ]
@@ -1020,17 +966,17 @@
             },
             {
               "hostId": "selected",
-              "text": "Moment… wer sind eigentlich ‚die‘? Und was ist ‚dieses Teil‘? \n\nSpielt keine Rolle, der Trick wirkt trotzdem: Wenn der Kontext fehlt, denkt sich jeder seinen eigenen dazu."
+              "text": "Moment… wer sind eigentlich ‚die‘? Was ist ‚dieses Teil‘?\nSpielt keine Rolle, der Trick wirkt trotzdem: Wenn der Kontext fehlt, denkt sich jeder seinen eigenen dazu."
             },
             {
               "hostId": "selected",
-              "text": "Starten wir unsere Suche nach Konsti Tekst!\n\nUnd merk dir: Er wird nicht kompliziert. Er sagt einfach nicht, worum es geht."
+              "text": "Starten wir unsere Suche nach Konsti Tekst!"
             }
           ],
           "options": [
             {
               "id": "noted",
-              "label": "Notiert: ‚das‘ sagt erstmal nichts.",
+              "label": "Gib mir Kontext!",
               "nextStep": 3
             },
             {
@@ -1145,7 +1091,10 @@
                 "text": "„‚Dabei sollen…‘ → streichen”"
               }
             ],
-            "correctChoiceIds": ["c", "e"],
+            "correctChoiceIds": [
+              "c",
+              "e"
+            ],
             "success": {
               "id": "rightB",
               "nextStep": 42
@@ -1182,7 +1131,7 @@
             },
             {
               "id": "much_work",
-              "label": "Ganz schön viel Arbeit hier.",
+              "label": "Ganz schön viel Arbeit hier…",
               "nextStep": 51
             }
           ]
@@ -1254,7 +1203,7 @@
           "options": [
             {
               "id": "all_really",
-              "label": "Kenn ich vom Schulhof.",
+              "label": "Kenn ich!",
               "nextStep": 13
             },
             {
@@ -1439,7 +1388,7 @@
             },
             {
               "id": "want_quiet",
-              "label": "Ich will meine Ruhe.",
+              "label": "Ich will meine Ruhe!",
               "nextStep": 52
             }
           ]
@@ -1467,17 +1416,17 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Willkommen in deinem eigenen Büro!\n\nNur ein Schreibtisch.\n\nUnd ganz wichtig: nur eine Person pro Raum."
+              "text": "Willkommen in deinem eigenen Büro!\nUnd wie du siehst: nur ein Schreibtisch und nur eine Person pro Raum."
             },
             {
               "hostId": "selected",
-              "text": "Passend, denn in dieser Fallakte geht es genau darum:\n\nWenn aus mehreren Gedanken plötzlich eine einzige Textwand wird: ein riesiger Block ohne Punkt und Komma."
+              "text": "Das passt perfekt zur nächsten Fallakte.\nDenn hier wird aus mehreren Gedanken plötzlich eine einzige Textwand: ein riesiger Block ohne Punkt und Komma."
             }
           ],
           "options": [
             {
               "id": "less_discussion",
-              "label": "Uff, das klingt anstrengend.",
+              "label": "Klingt anstrengend.",
               "nextStep": 10
             },
             {
@@ -1528,7 +1477,7 @@
           "options": [
             {
               "id": "unpleasant",
-              "label": "Klingt unangenehm.",
+              "label": "Wie unangenehm!",
               "nextStep": 20
             },
             {
@@ -1671,7 +1620,9 @@
             },
             "failure": {
               "id": "wrongB",
-              "branchIds": ["wrongBLow"],
+              "branchIds": [
+                "wrongBLow"
+              ],
               "nextStep": 41
             }
           }
@@ -1683,10 +1634,6 @@
             {
               "hostId": "selected",
               "text": "Du hast gesehen, wie schnell aus einem Gedanken eine Textwand wird."
-            },
-            {
-              "hostId": "selected",
-              "text": "Ob CAPS ohne Grund oder #Hashtags mitten im Satz: Sobald man den Punkt suchen muss, ist das kein Text mehr, sondern eine Textwand."
             },
             {
               "hostId": "selected",
@@ -1736,14 +1683,6 @@
             {
               "hostId": "selected",
               "text": "Er macht Chaos.\n\nWeg von allem, was einen Text lesbar macht. \nHin zu CAPS, Hashtags und Sätzen ohne Ende."
-            },
-            {
-              "hostId": "selected",
-              "text": "Ein Gedanke pro Satz? Fehlanzeige.\n\nStattdessen landet alles in einem Block, dazu wilde Großbuchstaben, und am Ende fragst du dich: Was wollte er eigentlich sagen?"
-            },
-            {
-              "hostId": "selected",
-              "text": "Kurz: Er erzeugt Layout-Chaos. Heißt: Er macht Texte gezielt unlesbar."
             }
           ],
           "options": [
@@ -1765,7 +1704,15 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Bingo.\n\nSchauen wir uns das in freier Wildbahn an."
+              "text": "Bingo! Ein Gedanke pro Satz? Fehlanzeige.\nStattdessen landet alles in einem Block, dazu wilde Großbuchstaben, und am Ende fragst du dich: Was wollte er eigentlich sagen?"
+            },
+            {
+              "hostId": "selected",
+              "text": "Kurz: Er erzeugt Layout-Chaos. Heißt: Er macht Texte gezielt unlesbar."
+            },
+            {
+              "hostId": "selected",
+              "text": "Schauen wir uns das in freier Wildbahn an."
             }
           ],
           "options": [
@@ -1936,7 +1883,7 @@
             },
             {
               "hostId": "selected",
-              "text": "Du hast Textwände durchschaut. Damit erreichst du die höchste Karrierestufe im Praktikum: Zertifizierter Debattenarchitekt."
+              "text": "Du hast Textwände durchschaut. Damit erreichst du die höchste Karrierestufe: Zertifizierter Debattenarchitekt."
             },
             {
               "hostId": "selected",
@@ -1960,7 +1907,7 @@
           "speechBubbles": [
             {
               "hostId": "selected",
-              "text": "Aber sowas von!\n\nGanz oben wartet ein besonderer Ausblick. Und ein Gespräch, das man nicht jedem Praktikanten anbietet."
+              "text": "Aber sowas von!\nGanz oben wartet ein besonderer Ausblick. Und ein Gespräch, das man nicht jedem anbietet."
             },
             {
               "hostId": "selected",
@@ -2066,7 +2013,7 @@
           "options": [
             {
               "id": "what_for_internship",
-              "label": "Was heißt das für mein Praktikum?",
+              "label": "Was heißt das für mich?",
               "nextStep": 3
             }
           ]
@@ -2077,15 +2024,11 @@
           "speechBubbles": [
             {
               "hostId": "clara",
-              "text": "Es heißt: Du bist nicht mehr Praktikant."
-            },
-            {
-              "hostId": "clara",
-              "text": "Du bist jetzt offiziell Zertifizierter Debattenarchitekt."
+              "text": "Es heißt: Du bist keine reine Aushilfe mehr."
             },
             {
               "hostId": "uwe",
-              "text": "Du erkennst, wie solche Beiträge gebaut sind… und weißt, wo tragende Wände fehlen."
+              "text": "Du bist jetzt offiziell Zertifizierter Debattenarchitekt."
             }
           ],
           "options": [
@@ -2116,7 +2059,7 @@
           "options": [
             {
               "id": "watch_how",
-              "label": "Und ich achte jetzt auf das Wie.",
+              "label": "Ist klar!",
               "nextStep": 5
             }
           ]
@@ -2127,26 +2070,18 @@
           "speechBubbles": [
             {
               "hostId": "uwe",
-              "text": "Genau darum geht es.\n\nNicht jeder komplizierte Satz ist klug. Nicht jeder Post verrät, worum es geht. Und nicht jeder Text ist gut lesbar."
-            },
-            {
-              "hostId": "uwe",
-              "text": "Aber wer die Tricks kennt, fällt nicht so leicht darauf rein."
-            },
-            {
-              "hostId": "clara",
-              "text": "Willkommen als fester Bestandteil des Media Labs!\n\nDiesmal nicht als Praktikant. Sondern als Regelreichs Geheimwaffe gegen chaotische Kommentarspalten."
+              "text": "Willkommen als fester Bestandteil des Media Labs!\nDiesmal nicht als Aushilfe. Sondern als Regelreichs Geheimwaffe gegen chaotische Kommentarspalten."
             }
           ],
           "options": [
             {
               "id": "to_work",
-              "label": "Dann mal an die Arbeit.",
+              "label": "Endlich!",
               "nextStep": 6
             },
             {
               "id": "keep_overview",
-              "label": "Ich behalte den Überblick.",
+              "label": "Genug gearbeitet. Ich kündige!",
               "nextStep": 6
             }
           ]

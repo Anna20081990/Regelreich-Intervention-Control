@@ -11,18 +11,9 @@ const PART0_FALLBACK_STEPS = [
     stepIndex: 0,
     type: 'intro',
     speechBubbles: [
-      {
-        hostId: 'ambassador',
-        text: 'Willkommen in Regelreich!',
-      },
+      { hostId: 'ambassador', text: 'Willkommen in Regelreich!' },
     ],
-    options: [
-      {
-        id: 'regelreich',
-        label: 'Regelreich?',
-        nextStep: 1,
-      },
-    ],
+    options: [{ id: 'regelreich', label: 'Regelreich?', nextStep: 1 }],
   },
   {
     stepIndex: 1,
@@ -42,16 +33,8 @@ const PART0_FALLBACK_STEPS = [
       },
     ],
     options: [
-      {
-        id: 'plausible',
-        label: 'Klingt vernünftig.',
-        nextStep: 2,
-      },
-      {
-        id: 'tiktalk_ernst',
-        label: 'TikTalk?! Dein Ernst?!',
-        nextStep: 2,
-      },
+      { id: 'plausible', label: 'Klingt vernünftig.', nextStep: 2 },
+      { id: 'tiktalk_ernst', label: 'TikTalk?! Dein Ernst?!', nextStep: 2 },
     ],
   },
   {
@@ -67,13 +50,7 @@ const PART0_FALLBACK_STEPS = [
         text: 'Doch seit ein paar Monaten ist etwas anders.\n\nBestimmte Diskussionen werden unnötig kompliziert.\n\nEinige Beiträge verbreiten sich, obwohl unklar ist, worum es eigentlich geht.\n\nUnd manchmal besteht ein Beitrag nur noch aus einem riesigen Textblock ohne Punkt und Komma.',
       },
     ],
-    options: [
-      {
-        id: 'zufall',
-        label: 'Zufall?',
-        nextStep: 3,
-      },
-    ],
+    options: [{ id: 'zufall', label: 'Zufall?', nextStep: 3 }],
   },
   {
     stepIndex: 3,
@@ -81,56 +58,14 @@ const PART0_FALLBACK_STEPS = [
     speechBubbles: [
       {
         hostId: 'ambassador',
-        text: 'Im Media Lab von Regelreich spricht man inzwischen von drei besonders aktiven Profilen.\n\nSie posten unter falschen Namen.\n\nSie behaupten, sie würden Diskussionen nur ‚beschleunigen‘.',
+        text: 'Zufall? Eher nicht.\nDeshalb bist du hier: Du kennst TikTalk besser als die meisten in Regelreich.\nUnd genau deshalb holen wir dich als Verstärkung in unser Media Lab.',
       },
     ],
     options: [
-      {
-        id: 'wer_sie',
-        label: 'Wer sind sie?',
-        nextStep: 4,
-      },
-    ],
-  },
-  {
-    stepIndex: 4,
-    type: 'intro',
-    speechBubbles: [
-      {
-        hostId: 'ambassador',
-        text: 'Conni Plex. Konsti Tekst. Lee Ott.\n\nSie arbeiten verdeckt. Und sie haben ein ziemlich fieses Talent.',
-      },
-    ],
-    options: [
-      {
-        id: 'welches_talent',
-        label: 'Welches Talent?',
-        nextStep: 5,
-      },
-    ],
-  },
-  {
-    stepIndex: 5,
-    type: 'intro',
-    speechBubbles: [
-      {
-        hostId: 'ambassador',
-        text: 'Diskussionen in einen Irrgarten zu verwandeln: Wie ein Navi, das keinen Empfang hat.',
-      },
-      {
-        hostId: 'ambassador',
-        text: 'Du bist hier, um ein Sommerpraktikum im Media Lab zu machen und hilfst uns, die drei zu durchschauen.\n\nDamit Diskussionen hier nicht jedes Mal in Chaos enden.',
-      },
-    ],
-    options: [
-      {
-        id: 'spannend',
-        label: 'Klingt spannend.',
-        nextStep: 6,
-      },
+      { id: 'spannend', label: 'Klingt spannend.', nextStep: 6 },
       {
         id: 'hoffe_unbekannt',
-        label: 'Ich hoffe, sie wissen nicht, dass ich komme.',
+        label: 'Ich hoffe, sie erwarten nicht zu viel.',
         nextStep: 6,
       },
     ],
@@ -146,19 +81,14 @@ const PART0_FALLBACK_STEPS = [
       },
       {
         hostId: 'ambassador',
-        text: 'Keine Sorge.\n\nPraktikum heißt: Für die bist du noch komplett unter dem Radar.',
+        text: 'Keine Sorge.\nMit deiner Erfahrung kannst du nur punkten.',
         showOnOptionId: 'hoffe_unbekannt',
       },
     ],
-    options: [
-      {
-        id: 'continue',
-        label: 'Zum Media Lab gehen',
-        nextPart: 1,
-      },
-    ],
+    options: [{ id: 'continue', label: 'Zum Media Lab gehen', nextPart: 1 }],
   },
 ]
+
 const PART2_ACTIVITY1_FALLBACK_CONFIG = {
   mode: 'sentence-marking',
   sentences: [

@@ -51,7 +51,7 @@ export const SCENES = [
       {
         characterId: 'uwe',
         speakerName: 'Uwe-R. Sicht',
-        text: 'Ah. Du musst fürs Sommerpraktikum hier sein.\n\nIch bin Uwe-R. Sicht. Ich beobachte, was zwischen den Zeilen passiert.',
+        text: "Willkommen im Media Lab!\nIch bin Uwe-R. Sicht. Ich beobachte hier, was zwischen den Zeilen passiert.",
         anchor: 'right',
       },
       {
@@ -68,19 +68,14 @@ export const SCENES = [
       },
     ],
     interaction: {
-      options: [
-        {
-          id: 'workload',
-          label: 'Das klingt nach viel Arbeit.',
-          nextStep: 1,
-        },
-        {
-          id: 'coffee',
-          label: 'Ich hoffe, es gibt wenigstens guten Kaffee.',
-          nextStep: 1,
-        },
-      ],
-    },
+  "options": [
+    {
+      "id": "what_media_lab",
+      "label": "Was macht dieses Media Lab?",
+      "nextStep": 2
+    }
+  ]
+},
   },
   {
     id: 2,
@@ -177,13 +172,13 @@ export const SCENES = [
       {
         characterId: 'host',
         speakerName: 'Host',
-        text: 'Willkommen in deinem eigenen Büro!\n\nNur ein Schreibtisch.\n\nUnd ganz wichtig: nur eine Person pro Raum.',
+        text: "Willkommen in deinem eigenen Büro!\nUnd wie du siehst: nur ein Schreibtisch und nur eine Person pro Raum.",
         anchor: 'left',
       },
       {
         characterId: 'host',
         speakerName: 'Host',
-        text: 'Passend, denn in dieser Fallakte geht es genau darum:\n\nWenn aus mehreren Gedanken plötzlich eine einzige Textwand wird: ein riesiger Block ohne Punkt und Komma.',
+        text: "Das passt perfekt zur nächsten Fallakte.\nDenn hier wird aus mehreren Gedanken plötzlich eine einzige Textwand: ein riesiger Block ohne Punkt und Komma.",
         anchor: 'left',
       },
     ],
@@ -191,7 +186,7 @@ export const SCENES = [
       options: [
         {
           id: 'less_discussion',
-          label: 'Uff, das klingt anstrengend.',
+          label: 'Klingt anstrengend.',
           nextStep: 10,
         },
         {
