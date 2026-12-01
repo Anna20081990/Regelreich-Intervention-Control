@@ -81,45 +81,7 @@ const PART0_FALLBACK_STEPS = [
     speechBubbles: [
       {
         hostId: 'ambassador',
-        text: 'Im Media Lab von Regelreich spricht man inzwischen von drei besonders aktiven Profilen.\nSie posten unter falschen Namen.\nSie behaupten, sie würden Diskussionen nur ‚beschleunigen‘.',
-      },
-    ],
-    options: [
-      {
-        id: 'wer_sie',
-        label: 'Wer sind sie?',
-        nextStep: 4,
-      },
-    ],
-  },
-  {
-    stepIndex: 4,
-    type: 'intro',
-    speechBubbles: [
-      {
-        hostId: 'ambassador',
-        text: 'Emma Thon. Konrad Sens. Didi Famier.\nSie arbeiten verdeckt. Und sie haben ein ziemlich fieses Talent.',
-      },
-    ],
-    options: [
-      {
-        id: 'welches_talent',
-        label: 'Welches Talent?',
-        nextStep: 5,
-      },
-    ],
-  },
-  {
-    stepIndex: 5,
-    type: 'intro',
-    speechBubbles: [
-      {
-        hostId: 'ambassador',
-        text: 'Diskussionen umzulenken: Wie ein Navi, das absichtlich falsch abbiegt.',
-      },
-      {
-        hostId: 'ambassador',
-        text: 'Du bist hier, um ein Sommerpraktikum im Media Lab zu machen und hilfst uns, die drei zu durchschauen.\nDamit Diskussionen hier nicht jedes Mal in Chaos enden.',
+        text: 'Zufall? Eher nicht.\nDeshalb bist du hier: Du kennst TikTalk besser als die meisten in Regelreich.\nUnd genau deshalb holen wir dich als Verstärkung in unser Media Lab.',
       },
     ],
     options: [
@@ -130,7 +92,7 @@ const PART0_FALLBACK_STEPS = [
       },
       {
         id: 'hoffe_unbekannt',
-        label: 'Ich hoffe, sie wissen nicht, dass ich komme.',
+        label: 'Ich hoffe, sie erwarten nicht zu viel.',
         nextStep: 6,
       },
     ],
@@ -146,7 +108,7 @@ const PART0_FALLBACK_STEPS = [
       },
       {
         hostId: 'ambassador',
-        text: 'Keine Sorge.\nPraktikum heißt: Für die bist du noch komplett unter dem Radar.',
+        text: 'Keine Sorge.\nMit deiner Erfahrung kannst du nur punkten.',
         showOnOptionId: 'hoffe_unbekannt',
       },
     ],

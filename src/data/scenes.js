@@ -36,7 +36,7 @@ export const SCENES = [
       { id: 'uwe', name: 'Uwe-R. Sicht', avatarUrl: null, position: { x: '72%', y: '62%' }, align: 'right' },
     ],
     speechBubbles: [
-      { characterId: 'uwe', speakerName: 'Uwe-R. Sicht', text: 'Ah. Du musst fürs Sommerpraktikum hier sein.\nIch bin Uwe-R. Sicht. Ich beobachte, was zwischen den Zeilen passiert.', anchor: 'right' },
+      { characterId: 'uwe', speakerName: 'Uwe-R. Sicht', text: 'Willkommen im Media Lab!\nIch bin Uwe-R. Sicht. Ich beobachte hier, was zwischen den Zeilen passiert.', anchor: 'right' },
       { characterId: 'clara', speakerName: 'Klara Blick', text: 'Und ich bin Klara Blick. Ich prüfe, was davon am Ende wirklich stimmt.', anchor: 'left' },
       { characterId: 'clara', speakerName: 'Klara Blick', text: 'Wir haben schon auf Verstärkung gehofft! \nTikTalk produziert schneller Debatten, als wir Kaffee kochen können.', anchor: 'left' },
     ],
@@ -92,8 +92,8 @@ export const SCENES = [
       { id: 'host', name: 'Host', avatarUrl: null, position: { x: '65%', y: '64%' }, align: 'right' },
     ],
     speechBubbles: [
-      { characterId: 'host', speakerName: 'Host', text: 'Willkommen in deinem eigenen Büro!\nNur ein Schreibtisch.\nUnd ganz wichtig: nur eine Person pro Raum.', anchor: 'right' },
-      { characterId: 'host', speakerName: 'Host', text: 'Passend, denn in dieser Fallakte geht es genau darum:\nWenn es plötzlich nicht mehr um ein Thema geht, sondern um eine einzelne Person.', anchor: 'right' },
+      { characterId: 'host', speakerName: 'Host', text: 'Willkommen in deinem eigenen Büro!\nUnd wie du siehst: nur ein Schreibtisch und nur eine Person pro Raum.', anchor: 'right' },
+      { characterId: 'host', speakerName: 'Host', text: 'Das passt perfekt zur nächsten Fallakte.\nDenn hier geht es plötzlich nicht mehr um das Thema, sondern um eine einzelne Person.', anchor: 'right' },
     ],
     interaction: {
       options: [

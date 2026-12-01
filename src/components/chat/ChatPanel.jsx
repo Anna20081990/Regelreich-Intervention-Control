@@ -52,7 +52,7 @@ export function renderMessageParagraphs(
   { className = 'chat-message__paragraph', style } = {}
 ) {
   const normalized = String(text ?? '').replace(/\r\n?/g, '\n')
-  const paragraphs = normalized.split(/\n\s*\n+/)
+  const paragraphs = normalized.split(/\n+/)
 
   return paragraphs.map((paragraph, index) => (
     <p

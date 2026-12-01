@@ -10,7 +10,7 @@ export const PART1_CONVERSATION = [
         characterId: 'uwe',
         speakerName: 'Uwe-R. Sicht',
         anchor: 'right',
-        text: 'Ah. Du musst fürs Sommerpraktikum hier sein.\nIch bin Uwe-R. Sicht. Ich beobachte, was zwischen den Zeilen passiert.',
+        text: 'Willkommen im Media Lab!\nIch bin Uwe-R. Sicht. Ich beobachte hier, was zwischen den Zeilen passiert.',
       },
       {
         characterId: 'clara',
@@ -27,53 +27,8 @@ export const PART1_CONVERSATION = [
     ],
     options: [
       {
-        id: 'workload',
-        label: 'Das klingt nach viel Arbeit.',
-        nextStep: 1,
-      },
-      {
-        id: 'coffee',
-        label: 'Ich hoffe, es gibt wenigstens guten Kaffee.',
-        nextStep: 1,
-      },
-    ],
-  },
-  {
-    stepIndex: 1,
-    speechBubbles: [
-      {
-        characterId: 'uwe',
-        speakerName: 'Uwe-R. Sicht',
-        anchor: 'right',
-        text: 'Arbeit ja. Aber keine Sorge: Wir haben ein System.',
-        showOnOptionId: 'workload',
-      },
-      {
-        characterId: 'clara',
-        speakerName: 'Klara Blick',
-        anchor: 'left',
-        text: 'Und mit System lässt sich selbst das größte Kommentar-Chaos sortieren.',
-        showOnOptionId: 'workload',
-      },
-      {
-        characterId: 'uwe',
-        speakerName: 'Uwe-R. Sicht',
-        anchor: 'right',
-        text: 'Der Kaffee? Glatte 10 von 10.',
-        showOnOptionId: 'coffee',
-      },
-      {
-        characterId: 'clara',
-        speakerName: 'Klara Blick',
-        anchor: 'left',
-        text: 'Die Diskussionen auf TikTalk dagegen? Gerade eher 5 von 10. Deshalb sind wir hier.',
-        showOnOptionId: 'coffee',
-      },
-    ],
-    options: [
-      {
         id: 'what_media_lab',
-        label: 'Was genau macht das Media Lab?',
+        label: 'Was macht dieses Media Lab?',
         nextStep: 2,
       },
     ],
@@ -103,7 +58,7 @@ export const PART1_CONVERSATION = [
         characterId: 'clara',
         speakerName: 'Klara Blick',
         anchor: 'left',
-        text: 'Intern nennen wir sie nur: das Chaos-Trio.',
+        text: 'Intern nennen wir sie: das Trio Infernale. Die berüchtigten Drei.',
       },
     ],
     options: [
@@ -121,25 +76,14 @@ export const PART1_CONVERSATION = [
         characterId: 'uwe',
         speakerName: 'Uwe-R. Sicht',
         anchor: 'right',
-        text: 'Fanclub eher nicht.\nAber sie haben eines gemeinsam: Sie wissen genau, wie man Diskussionen in die falsche Richtung lenkt.',
-      },
-      {
-        characterId: 'clara',
-        speakerName: 'Klara Blick',
-        anchor: 'left',
-        text: 'Und genau deshalb gibt es zu jedem von ihnen eine eigene Fallakte.',
+        text: 'Sie arbeiten verdeckt. Und sie haben ein ziemlich fieses Talent.',
       },
     ],
     options: [
       {
-        id: 'solve_cases',
-        label: 'Und ich soll die lösen?',
-        nextStep: 4,
-      },
-      {
-        id: 'detective_work',
-        label: 'Das klingt fast wie Detektivarbeit.',
-        nextStep: 4,
+        id: 'welches_talent',
+        label: 'Welches Talent?',
+        nextStep: 9,
       },
     ],
   },
@@ -150,21 +94,21 @@ export const PART1_CONVERSATION = [
         characterId: 'uwe',
         speakerName: 'Uwe-R. Sicht',
         anchor: 'right',
-        text: 'Ganz so dramatisch ist es nicht.',
+        text: 'Richtig, Sherlock!',
         showOnOptionId: 'solve_cases',
       },
       {
         characterId: 'clara',
         speakerName: 'Klara Blick',
         anchor: 'left',
-        text: 'Aber ja. Du wirst ihre Tricks genauer unter die Lupe nehmen.',
+        text: 'Du sollst ihre Tricks genauer unter die Lupe nehmen.',
         showOnOptionId: 'solve_cases',
       },
       {
         characterId: 'uwe',
         speakerName: 'Uwe-R. Sicht',
         anchor: 'right',
-        text: 'Ja, du wirst ihre Tricks genauer unter die Lupe nehmen.',
+        text: 'Ja, du sollst ihre Tricks genauer unter die Lupe nehmen.',
         showOnOptionId: 'detective_work',
       },
       {
@@ -289,13 +233,45 @@ export const PART1_CONVERSATION = [
       },
       {
         id: 'what_awaits_me',
-        label: 'Was mich wohl erwartet…',
+        label: 'Wo bleibt der Kaffee?!',
         nextPart: 2,
+      },
+    ],
+  },
+  {
+    stepIndex: 9,
+    speechBubbles: [
+      {
+        characterId: 'uwe',
+        speakerName: 'Uwe-R. Sicht',
+        anchor: 'right',
+        text: 'Diskussionen in die falsche Richtung zu lenken: Wie ein Navi, das absichtlich falsch abbiegt.',
+      },
+      {
+        characterId: 'clara',
+        speakerName: 'Klara Blick',
+        anchor: 'left',
+        text: 'Und genau deshalb gibt es zu jedem von ihnen eine eigene Fallakte.',
+      },
+    ],
+    options: [
+      {
+        id: 'solve_cases',
+        label: 'Und ich soll die lösen?',
+        nextStep: 4,
+      },
+      {
+        id: 'detective_work',
+        label: 'Das klingt fast wie Detektivarbeit.',
+        nextStep: 4,
       },
     ],
   },
 ]
 
 export function getPart1Step(stepIndex) {
-  return PART1_CONVERSATION[stepIndex] ?? PART1_CONVERSATION[0]
+  return (
+    PART1_CONVERSATION.find((step) => step.stepIndex === stepIndex) ??
+    PART1_CONVERSATION[0]
+  )
 }
